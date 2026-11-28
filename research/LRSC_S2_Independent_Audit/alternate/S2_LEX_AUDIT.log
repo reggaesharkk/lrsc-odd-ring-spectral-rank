@@ -1,0 +1,26 @@
+q=26 K=24 nodes=5619054 field_prunes=4553416 output_prunes=241308 covered=121548660036300 expected=121548660036300 survivors=0 status=EXCLUDED
+q=27 K=23 nodes=2836544 field_prunes=2302579 output_prunes=116358 covered=108043253365600 expected=108043253365600 survivors=0 status=EXCLUDED
+q=28 K=22 nodes=1330545 field_prunes=1081298 output_prunes=51525 covered=88749815264600 expected=88749815264600 survivors=0 status=EXCLUDED
+q=29 K=21 nodes=579118 field_prunes=471120 output_prunes=20800 covered=67327446062800 expected=67327446062800 survivors=0 status=EXCLUDED
+q=30 K=20 nodes=233396 field_prunes=189894 output_prunes=7679 covered=47129212243960 expected=47129212243960 survivors=0 status=EXCLUDED
+q=31 K=19 nodes=88084 field_prunes=71568 output_prunes=2631 covered=30405943383200 expected=30405943383200 survivors=0 status=EXCLUDED
+q=32 K=18 nodes=31122 field_prunes=25244 output_prunes=811 covered=18053528883775 expected=18053528883775 survivors=0 status=EXCLUDED
+q=33 K=17 nodes=10514 field_prunes=8515 output_prunes=232 covered=9847379391150 expected=9847379391150 survivors=0 status=EXCLUDED
+q=34 K=16 nodes=3331 field_prunes=2676 output_prunes=68 covered=4923689695575 expected=4923689695575 survivors=0 status=EXCLUDED
+q=35 K=15 nodes=1163 field_prunes=928 output_prunes=17 covered=2250829575120 expected=2250829575120 survivors=0 status=EXCLUDED
+q=36 K=14 nodes=411 field_prunes=320 output_prunes=9 covered=937845656300 expected=937845656300 survivors=0 status=EXCLUDED
+q=37 K=13 nodes=177 field_prunes=137 output_prunes=3 covered=354860518600 expected=354860518600 survivors=0 status=EXCLUDED
+q=38 K=12 nodes=81 field_prunes=62 output_prunes=2 covered=121399651100 expected=121399651100 survivors=0 status=EXCLUDED
+q=39 K=11 nodes=39 field_prunes=30 output_prunes=1 covered=37353738800 expected=37353738800 survivors=0 status=EXCLUDED
+q=40 K=10 nodes=18 field_prunes=14 output_prunes=1 covered=10272278170 expected=10272278170 survivors=0 status=EXCLUDED
+q=41 K=9 nodes=11 field_prunes=9 output_prunes=1 covered=2505433700 expected=2505433700 survivors=0 status=EXCLUDED
+q=42 K=8 nodes=10 field_prunes=9 output_prunes=0 covered=536878650 expected=536878650 survivors=0 status=EXCLUDED
+q=43 K=7 nodes=9 field_prunes=8 output_prunes=0 covered=99884400 expected=99884400 survivors=0 status=EXCLUDED
+q=44 K=6 nodes=8 field_prunes=7 output_prunes=0 covered=15890700 expected=15890700 survivors=0 status=EXCLUDED
+q=45 K=5 nodes=7 field_prunes=6 output_prunes=0 covered=2118760 expected=2118760 survivors=0 status=EXCLUDED
+q=46 K=4 nodes=6 field_prunes=5 output_prunes=0 covered=230300 expected=230300 survivors=0 status=EXCLUDED
+q=47 K=3 nodes=1 field_prunes=1 output_prunes=0 covered=19600 expected=19600 survivors=0 status=EXCLUDED
+q=48 K=2 nodes=1 field_prunes=1 output_prunes=0 covered=1225 expected=1225 survivors=0 status=EXCLUDED
+q=49 K=1 nodes=1 field_prunes=1 output_prunes=0 covered=50 expected=50 survivors=0 status=EXCLUDED
+q=50 K=0 nodes=1 field_prunes=1 output_prunes=0 covered=1 expected=1 survivors=0 status=EXCLUDED
+total_covered=499744650202436 total_nodes=10733652 STATUS=ALL_K_0_TO_24_EXCLUDED

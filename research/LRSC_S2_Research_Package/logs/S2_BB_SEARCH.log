@@ -1,0 +1,17 @@
+scale=10^15; field_threshold_upper_scaled_squared=25005446991397287990542026; output_threshold_upper_scaled_squared=49947051483904026873100266
+branch_order=49,0,1,2,3,48,4,5,6,47,46,7,8,44,45,9,10,43,42,11,12,40,41,13,38,39,14,36,37,15,16,34,35,17,18,32,33,20,30,19,31,28,22,21,26,24,29,27,23,25
+q=26; retained=24; nodes=2372863; pruned_field=927466; pruned_output=258966; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=27; retained=23; nodes=1168605; pruned_field=458522; pruned_output=125781; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=28; retained=22; nodes=538325; pruned_field=213075; pruned_output=56088; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=29; retained=21; nodes=231281; pruned_field=92792; pruned_output=22849; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=30; retained=20; nodes=92761; pruned_field=37843; pruned_output=8538; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=31; retained=19; nodes=35069; pruned_field=14632; pruned_output=2903; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=32; retained=18; nodes=12641; pruned_field=5402; pruned_output=919; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=33; retained=17; nodes=4401; pruned_field=1928; pruned_output=273; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=34; retained=16; nodes=1511; pruned_field=683; pruned_output=73; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=35; retained=15; nodes=573; pruned_field=263; pruned_output=24; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=36; retained=14; nodes=231; pruned_field=103; pruned_output=13; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=37; retained=13; nodes=121; pruned_field=57; pruned_output=4; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=38; retained=12; nodes=65; pruned_field=31; pruned_output=2; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+q=39; retained=11; nodes=37; pruned_field=18; pruned_output=1; impossible=0; leaves=0; ambiguous=0; certified_pass_leaves=0; status=CERTIFIED_NO_PASS
+STATUS=CERTIFIED_NO_PASS_FOR_K_11_TO_24; node_limit_per_q=20000000

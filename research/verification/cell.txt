@@ -1,0 +1,4 @@
+CERTIFIED A INTERVAL: [0.475795, 0.529975] at theta=0.08
+CERTIFIED RECTANGLE: A in [0.49, 0.51], theta in [0.074084, 0.084848]
+In the wider sufficient region, require 4*A^2*inactive_hi/SCALE <= theta < 4*A^2*active_lo/SCALE
+MASK SAME; all target/channel vectors scale by A; K_0.001=11 throughout

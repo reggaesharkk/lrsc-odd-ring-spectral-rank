@@ -1,0 +1,2 @@
+PASS: interval coefficients, counts, thresholds, and all reported winner scores independently checked
+CAVEAT: checking winners does not independently repeat the full traversal

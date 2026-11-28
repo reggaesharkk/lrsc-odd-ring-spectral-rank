@@ -1,3 +1,40 @@
+# LRSC research index
+
+LRSC studies how much information a family of Fourier channels retains after masking and applying a local redistribution stencil on an odd ring. Three quantities answer different questions on the benchmark with $M=99$, $A=1/2$ and $\theta=0.08$.
+
+| Question | Certified value | Evidence |
+|---|---:|---|
+| Dimension spanned by the post-stencil channels | 41 active reflection orbits | [Frozen rank theorem](odd-ring-rank-theorem/v1.2/) · [Archival DOI](https://doi.org/10.17605/OSF.IO/NM5BW) |
+| Fewest channels approximating stencil output to relative L2 error 0.001 | 11 | [Finite certificate](finite-benchmark/k001-certificate/) |
+| Fewest channels approximating both the masked field and output to the same tolerance | 25 of 50 | [S2 certificate](research/LRSC_S2_Research_Package/) · [Independent exclusion](research/LRSC_S2_Independent_Audit/) |
+
+```mermaid
+flowchart LR
+  J[Selected Fourier channels J] --> W[Masked field approximation]
+  W --> E[Post-stencil approximation]
+  W --> F[Field error gate]
+  E --> G[Output error gate]
+  F --> S2[Joint S2 certificate]
+  G --> S2
+```
+
+### Recovery and joint approximation
+
+[S1](research/LRSC_S1_Masked_Field_Recovery/) gives an inverse for the known mask with an inactive anchor. For longest active run $L$, the sharp active-output infinity-norm amplification is $\lfloor(L+1)^2/4\rfloor$. At the benchmark it equals 1,681. The published eleven-channel witness gives relative output error 0.00096237 and field error 0.05163109. A small output residual can therefore coexist with a substantial field residual.
+
+[S2](research/LRSC_S2_Research_Package/LRSC_S2_RESEARCH_REPORT.md) retains channels 0–16 and 42–49. The field error is enclosed in [0.000998203625614, 0.000998203625615] and the output error in [0.000909025075580, 0.000909025075581]. The alternate integer traversal excluded all 499,744,650,202,436 subsets of sizes 0–24 in 10,733,652 visited nodes. Positive amplitude rescales both targets and channels equally throughout the [certified same-mask region](finite-benchmark/AMPLITUDE_REGION.md). Channel count measures support size. Storage cost also depends on indices, coefficients and framing.
+
+### Reproduction
+
+Use a scratch copy for scripts that regenerate artifacts. Run the S1 package's `python s1_verify.py`. In the S2 package run `bash reproduce.sh` under Linux or WSL with Python 3 and a C++17 compiler. Follow the [alternate audit instructions](research/LRSC_S2_Independent_Audit/README.md) to independently regenerate the integer boxes, run the lexicographic traversal and compare its transcript. [Fresh Windows and WSL records](research/verification/) include the S1, theorem companion, output-certificate transcript checks, parameter-cell check, S2 tests and independent search.
+
+### Compression and applications
+
+The [P2–P10 report](research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) traces the operator-output and raw-signal experiments. Generic support packing reduced 142 archived streams from 12,251 to 11,125 bytes. On 176 industrial telemetry objects, adding sparse curvature saved zero bytes and gave zero strict wins under the primary joint gate. This closed the tested codec branch. The linked report gives both source totals and the predeclared decision rule.
+
+The finite certificates illustrate how to reduce a numerical representation subject to simultaneous observable and latent-field constraints. Open problems include how the optimum varies across mask transitions, whether stronger admissible bounds reduce the search cost, and which geometries admit sharp recovery bounds. SharkByte provides a separate setting for testing actual byte costs. Riemann and Navier–Stokes investigations could use similar interval accounting for finite approximations. Their analytic conjectures remain separate from these finite certificates. [Portfolio research map](https://github.com/reggaesharkk/Reggae-shark-universe-)
+
+
 <p align="center"><a href="https://github.com/reggaesharkk/Reggae-shark-universe-"><img src="https://raw.githubusercontent.com/reggaesharkk/Reggae-shark-universe-/main/assets/universe_bar.svg" alt="Reggae Shark Universe — public research map" width="100%" /></a></p>
 
 <p align="center"><a href="https://github.com/reggaesharkk/Reggae-shark-universe-">Public research map</a> &nbsp;·&nbsp; <a href="https://github.com/reggaesharkk?tab=repositories">All public repositories</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0002-1170-4487">ORCID</a></p>

@@ -1,0 +1,85 @@
+WROTE_BB_INTERVALS S2_BB_INTERVALS.txt SHA256 214d3e3faa83a6b8b6c2aa42f72b9f5d4683247696360f99653e1169f67d8589
+{
+  "implementation": "independent fixed-point integer interval verifier; no imports from s2_certify.py",
+  "scale": 1000000000000000000000000000000000000000000000,
+  "mask_active_nodes": 81,
+  "independent_safe_theta_over_A2_cell": [
+    "2225198228859566400757214904485106620693703/7812500000000000000000000000000000000000000",
+    "5521675460823558522235904292377693128357297/15625000000000000000000000000000000000000000"
+  ],
+  "selected_channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "omitted_channels": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "field_residual_squared_interval_scaled": [
+    "24915689394045197907774270637340634119824",
+    "24915689394045197907774270637340634119933"
+  ],
+  "field_target_squared_interval_scaled": [
+    "25005446991397287990542025343555290249581059678",
+    "25005446991397287990542025343555290249581060719"
+  ],
+  "output_residual_squared_interval_scaled": [
+    "41272576635095711724852233393792943974675",
+    "41272576635095711724852233393792943974831"
+  ],
+  "output_target_squared_interval_scaled": [
+    "49947051483904026873100265684931450541770639288",
+    "49947051483904026873100265684931450541770641403"
+  ],
+  "field_squared_error_lt_1e_minus_6": true,
+  "output_squared_error_lt_1e_minus_6": true,
+  "both_ratios_enclosed_by_primary_certificate": true,
+  "status": "PASS_INDEPENDENT_INTERVAL_RECOMPUTATION"
+}
+WROTE S2_INDEPENDENT_CHECK_K25.json SHA256 6afcffa3f07f7019db9a5a040663f0eb751b97da90edc93ca448be63b3c9a44a
