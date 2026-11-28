@@ -1,0 +1,36 @@
+{
+  "identifier": "LRSC_V3_P2AB_DOMAIN_POLICY_DRAFT_v1",
+  "status": "OFFLINE_SOURCE_DOMAIN_AND_TRANSPORT_REHEARSAL_NOT_FINAL",
+  "parent_policies": ["P2Z_POLICY_DRAFT_v1", "P2AA_DOMAIN_POLICY_DRAFT_v1"],
+  "sources": {
+    "appliance_energy_374": {
+      "target": "Appliances",
+      "unit": "Wh",
+      "uci_type": "Integer",
+      "allowed": "finite, nonnegative, integer-valued readings",
+      "fractional_reading": "exclude original fixed 99-row window without rounding"
+    },
+    "bike_hourly_275": {
+      "target": "cnt",
+      "unit": "rental bicycles per hour",
+      "uci_type": "count",
+      "allowed": "finite, nonnegative, integer-valued readings"
+    },
+    "metro_traffic_492": {
+      "target": "traffic_volume",
+      "unit": "vehicles per hour",
+      "uci_type": "Integer",
+      "allowed": "finite, nonnegative, integer-valued readings"
+    }
+  },
+  "sentinels": "P2Z -999 and -99.99 remain unchanged as historical engineering behavior; they are not documented UCI missing-value conventions. Scientific signoff pending.",
+  "short_source": "Reject under 3168 data rows",
+  "fixed_slots": "32 consecutive nonoverlapping 99-row positions per source, no reordering or imputation",
+  "effective_archive_byte_limit": 50000000,
+  "effective_expanded_csv_byte_limit": 100000000,
+  "new_transport_component": "Caller-injected synthetic chunk stream, no sockets, no GET. Strict response metadata and raw 50MB cap; staged same-volume directory publish with archive and metadata.",
+  "independent_transport_or_timing_benchmark": false,
+  "server_authenticity_verified": false,
+  "acquisition_authorized": false,
+  "final_preregistration_frozen": false
+}

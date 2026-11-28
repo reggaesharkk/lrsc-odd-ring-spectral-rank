@@ -1,0 +1,11 @@
+{
+  "status": "PROPOSED_FOR_REVIEW",
+  "scope": "per-run process tree limits; no persistent WSL or Windows system policy changes",
+  "windows_job_memory_max_bytes": 2147483648,
+  "windows_job_memory_max_mib": 2048,
+  "wsl_cgroup_memory_max_bytes": 1073741824,
+  "wsl_cgroup_memory_max_mib": 1024,
+  "wsl_swap_max_bytes": 0,
+  "wsl_tasks_max": 64,
+  "basis": "Windows host reports 16,758,587,392 total physical bytes, 3,971,567,616 available bytes at inspection, and 8 logical processors. WSL reports 8,106,524,672 bytes total and 7,514,603,520 available at inspection. Separate per-run caps bound Windows controller/classical descendants at 2 GiB and WSL codec descendants at 1 GiB; one WSL task is used for native execution."
+}

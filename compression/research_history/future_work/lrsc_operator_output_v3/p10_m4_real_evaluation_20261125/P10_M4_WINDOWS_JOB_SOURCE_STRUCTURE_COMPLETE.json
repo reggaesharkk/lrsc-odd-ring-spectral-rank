@@ -1,0 +1,20 @@
+{
+  "status": "PROCESS_COMPLETED_UNDER_WINDOWS_JOB_OBJECT",
+  "timestamp_utc": "2026-11-25T10:38:15+00:00",
+  "memory_limit_bytes": 2147483648,
+  "memory_limit_mib": 2048,
+  "configured_job_memory_limit_bytes": 2147483648,
+  "configured_process_memory_limit_bytes": 2147483648,
+  "peak_job_memory_bytes": 19513344,
+  "peak_job_memory_within_limit": true,
+  "peak_process_memory_bytes": 18284544,
+  "peak_process_memory_within_limit": true,
+  "job_limit_flags": 8960,
+  "job_name": "Local\\LRSC_M4_15648_ffbfebccab9e403d9cdfdb4c0bfa4cf7",
+  "process_id": 16516,
+  "process_exit_code": 0,
+  "command": [
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\venv\\Scripts\\python.exe",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_real_evaluation_20261125\\scripts\\inspect_m4_source_structure.py"
+  ]
+}

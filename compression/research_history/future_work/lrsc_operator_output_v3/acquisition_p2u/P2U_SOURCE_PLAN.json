@@ -1,0 +1,64 @@
+{
+  "protocol": "LRSC_V3_P2U_ACQUISITION_CONTRACT_V1_PROPOSED_NOT_FINAL",
+  "status": "OFFLINE_REVIEW_ONLY_NO_HTTP_REQUESTS",
+  "research_target": "99-element float64 derived periodic stress-mask operator output y, NOT original source observations",
+  "source_slots_each": 32,
+  "samples_per_slot": 99,
+  "stride": 99,
+  "start_indices": [0,99,198,297,396,495,594,693,792,891,990,1089,1188,1287,1386,1485,1584,1683,1782,1881,1980,2079,2178,2277,2376,2475,2574,2673,2772,2871,2970,3069],
+  "primary_endpoint": "paired sum of fully serialized P2M bytes minus dense FP16+zlib bytes on all valid fixed slots; report wins/ties/losses and exclusions per source",
+  "relative_l2_tolerance": 0.001,
+  "source_selection_policy": "Do not change datasets, reorder readings, repair invalid values, slide windows, or select alternate streams based on measured outcomes",
+  "archive_security_limits": {
+    "max_download_bytes": 67108864,
+    "max_uncompressed_total_bytes": 268435456,
+    "max_member_bytes": 134217728,
+    "max_archive_entries": 128,
+    "max_compression_ratio": 2000,
+    "allow_external_redirects": false,
+    "require_https": true,
+    "require_exact_member_match": true,
+    "reject_duplicate_members": true,
+    "reject_traversal_or_absolute_members": true,
+    "reject_encrypted_members": true
+  },
+  "sources": [
+    {
+      "id":"appliance_energy_374",
+      "uci_id":374,
+      "doi":"10.24432/C5VC8G",
+      "landing_url":"https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction",
+      "proposed_archive_url":"https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+      "zip_member":"energydata_complete.csv",
+      "numeric_column":"Appliances",
+      "nested_gzip":false,
+      "content_sha256":null,
+      "archive_status":"NOT_ACQUIRED"
+    },
+    {
+      "id":"bike_hourly_275",
+      "uci_id":275,
+      "doi":"10.24432/C5W894",
+      "landing_url":"https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+      "proposed_archive_url":"https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+      "zip_member":"hour.csv",
+      "numeric_column":"cnt",
+      "nested_gzip":false,
+      "content_sha256":null,
+      "archive_status":"NOT_ACQUIRED"
+    },
+    {
+      "id":"metro_traffic_492",
+      "uci_id":492,
+      "doi":"10.24432/C5X60B",
+      "landing_url":"https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+      "proposed_archive_url":"https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip",
+      "zip_member":"Metro_Interstate_Traffic_Volume.csv.gz",
+      "numeric_column":"traffic_volume",
+      "nested_gzip":true,
+      "content_sha256":null,
+      "archive_status":"NOT_ACQUIRED"
+    }
+  ],
+  "origin_notes": "UCI landing metadata confirms source and variable identities. Exact HTTP archive availability, redirect identity, response size, and raw archive SHA256 remain unverified. Do not substitute an alternate URL after observing the data without protocol versioning and independent review."
+}

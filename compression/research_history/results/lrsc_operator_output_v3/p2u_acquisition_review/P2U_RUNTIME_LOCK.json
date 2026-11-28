@@ -1,0 +1,20 @@
+{
+  "data_archives_sha256": null,
+  "data_downloaded": false,
+  "frozen_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "p2r_ingestion_sha256": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "p2t_eval_core_sha256": "189f779e2eac4bce8330b11c307729667a8412accc90a7599cbffa9563ba2e48",
+  "prospective_evaluation_authorized": false,
+  "software_versions": {
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "zstandard": {
+      "backend": "python-zstandard",
+      "version": "0.25.0"
+    }
+  },
+  "source_plan_sha256": "86a10465e6c5964faa43053f1395afcd8eaec79e1b0a70fd765b70a2ff767425",
+  "status": "VERSION_PINNED_LOCALLY_PRE_ACQUISITION",
+  "transport_source_finalized": false
+}

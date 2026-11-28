@@ -1,0 +1,16 @@
+{
+  "contract": "LRSC_OPERATOR_OUTPUT_V3_P2J_ENGINEERING_V1",
+  "status": "candidate_implementation_not_frozen",
+  "input": "99 finite FP64 samples of operator output y",
+  "tolerance_relative_l2": 0.001,
+  "candidate_A": {"module": "p2c_benchmark.py", "function": "encode", "arguments": ["y", 0], "format": "L3C1 version=1 mode=0", "source_sha256": "094ab7147f567e672b1f2b6134d80f609c605105f2dd31b2e8892f482ca97ea7", "decoder_source_sha256": "e4daf073bdd4c3b849cf4005645e7c66f5b17a6e9eadcae925c54ec7708fdff9"},
+  "candidate_B": {"module": "v3p2b_benchmark.py", "functions": ["pack_float(y, 2)", "make_blob(0, 2, 1, payload)"], "format": "P2B1 version=1 mode=0 precision=2 compression=1", "source_sha256": "fa60a6ad3c3fb45d40724dc659c6cdb296f65b7123a2a952a011a9167be1661e", "decoder_source_sha256": "286cf20a8b7631dd799abd249661d14b60ab0a062804fdb62cc3a43e5aa6aa0a"},
+  "fallback": ["P2B1 dense raw FP32", "P2B1 dense raw FP64 exact"],
+  "tiebreak": "min(complete_bytes, priority), priority dense=0, index=1; reproduces P2H P2B-before-P2C label order",
+  "decoder": "new independent P2J decoder, P2B1/L3C1, bounded strict parsing",
+  "scope": "replay 142 historically explored P2F-derived outputs from offline archived CSV snapshots",
+  "historical_p2h_two_mode_bytes": 12251,
+  "historical_p2h_modes": {"P2C:index": 117, "P2B:dense_fp16_zlib": 25},
+  "final_holdout_evaluated": false,
+  "lrsc_specific_compression_claim": false
+}

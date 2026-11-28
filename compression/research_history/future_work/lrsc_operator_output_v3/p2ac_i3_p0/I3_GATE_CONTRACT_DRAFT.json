@@ -1,0 +1,33 @@
+{
+  "identifier":"LRSC_V3_P2AC_I3_P0_OFFLINE_REVIEW_2026_11_23",
+  "status":"OFFLINE_PRODUCTION_READINESS_CANDIDATE_NOT_FINAL",
+  "network_authorized":false,
+  "historical_holdouts_authorized":false,
+  "scientific_preregistration_frozen":false,
+  "release_decision":"NO_GO_FOR_PROSPECTIVE_GET",
+  "source_ids":["appliance_energy_374","bike_hourly_275","metro_traffic_492"],
+  "source_url_authority":"archive.ics.uci.edu",
+  "fixed_slots_per_source":32,
+  "fixed_slot_length":99,
+  "scheduled_slots_total":96,
+  "real_eligible_slots":"UNKNOWN_NOT_FROZEN_OR_OBSERVED",
+  "relative_l2_max":0.001,
+  "primary_candidate":"p2m_frozen",
+  "primary_comparator":"dense_fp16_zlib",
+  "primary_note":"P2M includes dense FP16+zlib as a selectable member. Non-losses versus this member are structural, not evidence of novelty.",
+  "mechanism_attribution":"REQUIRES_SEPARATELY_FROZEN_LRSC_OFF_ABLATION",
+  "numeric_policy":"EXACT_DECIMAL_NONNEGATIVE_INTEGER_SENTINELS_PENDING_APPROVAL",
+  "inference":"DESCRIPTIVE_ONLY_PENDING_INDEPENDENT_SOURCE_CLUSTER_DESIGN",
+  "network_tests":"MOCKED_DNS_AND_INJECTED_HTTP_ONLY; NATIVE_TLS_UNTESTED",
+  "durable_custody":"FAILED_ATTEMPT_REHEARSAL_ONLY; REAL_TLS_FAILURE_JOURNAL_AND_CRASH_RECOVERY_MISSING",
+  "decoder_independence":"UNAPPROVED",
+  "required_signoffs":[
+    "I3-01 independently approve numeric/source units, exact decimal spelling and sentinels",
+    "I3-02 independently audit integrated live TLS and bounded GET against local TLS fault server",
+    "I3-03 implement and test durable trusted-root and complete failed-attempt journal + crash recovery",
+    "I3-04 independently audit and freeze encoder-decoder and native dependency closure",
+    "I3-05 implement matched LRSC-off ablation and freeze full selection overhead rules",
+    "I3-06 freeze scientific inference / reporting design with cluster structure",
+    "I3-07 sign final protocol and explicitly authorize first exact-source prospective acquisition"
+  ]
+}

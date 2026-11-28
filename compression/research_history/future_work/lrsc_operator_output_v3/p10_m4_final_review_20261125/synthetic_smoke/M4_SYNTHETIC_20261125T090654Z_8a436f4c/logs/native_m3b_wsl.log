@@ -1,0 +1,40 @@
+Running as unit: run-p4504-i4795.scope; invocation ID: df7cc63c76164268887fb309717588a4
+NATIVE uci_791__TP2__00 tau=0.001 criterion=joint_relL2_and_range_normalized_Linf completed
+NATIVE uci_791__TP2__00 tau=0.001 criterion=relL2_only completed
+NATIVE uci_447__TS1__00 tau=0.001 criterion=joint_relL2_and_range_normalized_Linf completed
+NATIVE uci_447__TS1__00 tau=0.001 criterion=relL2_only completed
+{
+  "status": "PASS",
+  "phase_taus": [
+    0.001
+  ],
+  "rows": 16,
+  "passed": 16,
+  "failed": 0,
+  "series": 2,
+  "methods": [
+    "zfp_fixed_accuracy",
+    "sz3_abs",
+    "sz3_rel",
+    "fpzip_lossless"
+  ],
+  "criteria": [
+    "joint_relL2_and_range_normalized_Linf",
+    "relL2_only"
+  ],
+  "native_full_series": true,
+  "m2b2_frame_bytes": 44,
+  "source_commits": {
+    "fpzip": "4a539c06d98b1c029b08324a086d4b75689a2b72",
+    "sz3": "0ebe6fa26b0aa2e274d13b78df81a81e2db1b268",
+    "zfp": "f40868a6a1c190c802e7d8b5987064f044bf7812"
+  },
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.43",
+  "machine": "aarch64",
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 16.892204832999596,
+  "case_csv": "P10_M3B_NATIVE_CASES_TAU_1e-03.csv"
+}
+CASE_CSV=/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m4_final_review_20261125/synthetic_smoke/M4_SYNTHETIC_20261125T090654Z_8a436f4c/engine/P10_M3B_NATIVE_CASES_TAU_1e-03.csv
+VERIFICATION_JSON=/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m4_final_review_20261125/synthetic_smoke/M4_SYNTHETIC_20261125T090654Z_8a436f4c/engine/P10_M3B_NATIVE_VERIFICATION_TAU_1e-03.json

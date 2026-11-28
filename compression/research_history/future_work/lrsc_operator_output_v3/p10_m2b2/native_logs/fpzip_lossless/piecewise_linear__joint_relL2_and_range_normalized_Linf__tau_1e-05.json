@@ -1,0 +1,5 @@
+{
+  "decode_stderr": "type=double nx=1025 ny=1 nz=1 nf=1 prec=64\n",
+  "encode_stderr": "outbytes=6817 ratio=1.20\n",
+  "final_decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip -d -t double -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_verify_jgqh0lv_/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_verify_jgqh0lv_/final_decode.f64 -1 1025"
+}

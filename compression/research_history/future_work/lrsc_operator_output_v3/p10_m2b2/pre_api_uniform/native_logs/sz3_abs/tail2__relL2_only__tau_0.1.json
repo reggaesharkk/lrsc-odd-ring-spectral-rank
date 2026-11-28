@@ -1,0 +1,7 @@
+{
+  "decode_stderr": "",
+  "encode_stderr": "",
+  "final_decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper decode --input /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_recover_x1psz_jq/native_payload.bin --output /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_recover_x1psz_jq/decoded.f64",
+  "recovered_after_initial_error": "",
+  "search_candidate_failures": []
+}

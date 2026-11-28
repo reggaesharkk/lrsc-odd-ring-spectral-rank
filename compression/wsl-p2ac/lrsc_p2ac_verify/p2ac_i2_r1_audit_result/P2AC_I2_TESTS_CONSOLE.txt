@@ -1,0 +1,26 @@
+test_14_identical_capture_records (test_i2_audit.CustodyReconciliationTests.test_14_identical_capture_records) ... ok
+test_15_same_csv_different_zip_serialization_disclosed (test_i2_audit.CustodyReconciliationTests.test_15_same_csv_different_zip_serialization_disclosed) ... ok
+test_16_csv_payload_drift_is_fatal (test_i2_audit.CustodyReconciliationTests.test_16_csv_payload_drift_is_fatal) ... ok
+test_17_reject_duplicate_or_missing_source (test_i2_audit.CustodyReconciliationTests.test_17_reject_duplicate_or_missing_source) ... ok
+test_18_reject_changed_exclusions (test_i2_audit.CustodyReconciliationTests.test_18_reject_changed_exclusions) ... ok
+test_19_reject_mismatched_transport_header_policy (test_i2_audit.CustodyReconciliationTests.test_19_reject_mismatched_transport_header_policy) ... ok
+test_20_raw_archive_extract_recomputed (test_i2_audit.CustodyReconciliationTests.test_20_raw_archive_extract_recomputed) ... ok
+test_21_reject_changed_csv_hash_even_when_manifest_updated (test_i2_audit.CustodyReconciliationTests.test_21_reject_changed_csv_hash_even_when_manifest_updated) ... ok
+test_01_valid_manifest (test_i2_audit.SecurityAuditTests.test_01_valid_manifest) ... ok
+test_02_duplicate_manifest_fails (test_i2_audit.SecurityAuditTests.test_02_duplicate_manifest_fails) ... ok
+test_03_path_escape_fails (test_i2_audit.SecurityAuditTests.test_03_path_escape_fails) ... ok
+test_04_symlink_fails (test_i2_audit.SecurityAuditTests.test_04_symlink_fails) ... ok
+test_05_missing_file_fails (test_i2_audit.SecurityAuditTests.test_05_missing_file_fails) ... ok
+test_06_hash_tamper_fails (test_i2_audit.SecurityAuditTests.test_06_hash_tamper_fails) ... ok
+test_07_json_key_order_ignored (test_i2_audit.SecurityAuditTests.test_07_json_key_order_ignored) ... ok
+test_08_json_value_type_matters (test_i2_audit.SecurityAuditTests.test_08_json_value_type_matters) ... ok
+test_09_fully_formed_artificial_audit (test_i2_audit.SecurityAuditTests.test_09_fully_formed_artificial_audit) ... ok
+test_10_missing_case_rejected (test_i2_audit.SecurityAuditTests.test_10_missing_case_rejected) ... ok
+test_11_corrupt_manifest_rejected (test_i2_audit.SecurityAuditTests.test_11_corrupt_manifest_rejected) ... ok
+test_12_metric_tamper_with_updated_manifest_rejected (test_i2_audit.SecurityAuditTests.test_12_metric_tamper_with_updated_manifest_rejected) ... ok
+test_13_capture_metadata_tamper_detected (test_i2_audit.SecurityAuditTests.test_13_capture_metadata_tamper_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.446s
+
+OK

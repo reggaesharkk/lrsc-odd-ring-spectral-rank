@@ -1,0 +1,14 @@
+{
+  "candidate_encoder_source_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "candidate_source_metadata_families": 3,
+  "comparator_implementation_complete": false,
+  "final_preregistration_frozen": false,
+  "next_gate": "P2Q: comparator implementation, immutable acquisition and finalized prospective runner lock",
+  "p2o_snapshot_entries_reverified": 170,
+  "p2o_source_lock_sha256": "90c1245c9b2f392ecc2a1fc828ec67c08aa55804696af5d67140b4a90e5ee2dd",
+  "production_approved": false,
+  "prospective_observations_downloaded_or_accessed_by_p2p": false,
+  "reserved_final_holdouts_accessed_by_p2p": false,
+  "status": "P2P_DESIGN_STAGED_NOT_FINAL_PREREGISTRATION",
+  "target_slots_if_later_approved": 96
+}

@@ -1,0 +1,2 @@
+Running as unit: run-p43051-i43382.scope; invocation ID: 33b70c306893400caefa94c5e28464f5
+{"decoded_bytes": 4800, "decoded_sha256": "14d433d2668cb7d26ab8d5132da5ee7ecc5966a27f0d753b8e4e696d97052d21", "m2b2_parameter": "0.013775745886138099", "method": "sz3_abs", "samples": 600, "status": "PASS"}

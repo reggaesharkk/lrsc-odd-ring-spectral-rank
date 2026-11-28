@@ -1,0 +1,81 @@
+{
+  "experiment": "LRSC_v3_sparse_Fourier_comparison",
+  "status": "experimental_not_certified",
+  "cases": 112,
+  "tolerance": 0.001,
+  "numpy": "2.5.5",
+  "v2_source_sha256": "ef686b62277db2f93770e2d4a49fde59ce7bf443d04b4932da172fba4dbe69af",
+  "important_limits": [
+    "Signals use the same seeded generators as v2.",
+    "This FFT2 comparator is new, not the original v0 codec.",
+    "FFT2 uses FP16 complex coefficients.",
+    "All sizes include serialized metadata and CRC32.",
+    "Comparison is not yet against external datasets.",
+    "Decoders have not been independently implemented."
+  ],
+  "summary": {
+    "LRSC_mix_noise_0.02pct": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_best_bytes": 47.25,
+      "maximum_error": 0.00021063433280273875
+    },
+    "arbitrary_LRSC_3ch": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v1_bytes": 353.75,
+      "mean_best_bytes": 42.75,
+      "maximum_error": 0.0005743414459789589
+    },
+    "arbitrary_LRSC_5ch": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v1_bytes": 373.75,
+      "mean_best_bytes": 47.25,
+      "maximum_error": 1.8725833742485616e-16
+    },
+    "random_control": {
+      "cases": 16,
+      "winner_counts": {
+        "sparse_Fourier": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_best_bytes": 217.0,
+      "maximum_error": 0.00023649397598589903
+    },
+    "shifted_target": {
+      "cases": 16,
+      "winner_counts": {
+        "sparse_Fourier": 16
+      },
+      "mean_v1_bytes": 358.4375,
+      "mean_best_bytes": 193.0,
+      "maximum_error": 0.0009648879204947112
+    },
+    "smooth_multitone": {
+      "cases": 16,
+      "winner_counts": {
+        "sparse_Fourier": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_best_bytes": 33.0,
+      "maximum_error": 0.00036749593235241973
+    },
+    "target_noise_0.02pct": {
+      "cases": 16,
+      "winner_counts": {
+        "v1_fixed": 16
+      },
+      "mean_v1_bytes": 30.0,
+      "mean_best_bytes": 30.0,
+      "maximum_error": 0.0002000092388754477
+    }
+  }
+}

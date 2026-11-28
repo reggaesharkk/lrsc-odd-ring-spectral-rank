@@ -1,0 +1,13 @@
+test_constant_joint_denominator (test_p10_m0.ReconstructionChecks.test_constant_joint_denominator) ... ok
+test_global_budget_proves_rel_l2_aggregate (test_p10_m0.ReconstructionChecks.test_global_budget_proves_rel_l2_aggregate) ... ok
+test_input_rejections (test_p10_m0.ReconstructionChecks.test_input_rejections) ... ok
+test_joint_rejects_single_spike (test_p10_m0.ReconstructionChecks.test_joint_rejects_single_spike) ... ok
+test_known_impulse_green_sign (test_p10_m0.ReconstructionChecks.test_known_impulse_green_sign) ... ok
+test_operator_inverse_family (test_p10_m0.ReconstructionChecks.test_operator_inverse_family) ... ok
+test_reference_stable_digest (test_p10_m0.ReconstructionChecks.test_reference_stable_digest) ... ok
+test_sparse_zero_dict_matches_explicit_zero_dict (test_p10_m0.ReconstructionChecks.test_sparse_zero_dict_matches_explicit_zero_dict) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.117s
+
+OK

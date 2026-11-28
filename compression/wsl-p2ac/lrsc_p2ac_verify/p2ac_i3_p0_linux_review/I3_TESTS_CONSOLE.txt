@@ -1,0 +1,38 @@
+test_01_known_pin (test_i3_transport.TransportTests.test_01_known_pin) ... ok
+test_02_unknown_pin (test_i3_transport.TransportTests.test_02_unknown_pin) ... ok
+test_03_none_pin (test_i3_transport.TransportTests.test_03_none_pin) ... ok
+test_04_good_headers (test_i3_transport.TransportTests.test_04_good_headers) ... ok
+test_05_missing_headers_accepted (test_i3_transport.TransportTests.test_05_missing_headers_accepted) ... ok
+test_06_redirect_rejected (test_i3_transport.TransportTests.test_06_redirect_rejected) ... ok
+test_07_location_on_200_rejected (test_i3_transport.TransportTests.test_07_location_on_200_rejected) ... ok
+test_08_range_rejected (test_i3_transport.TransportTests.test_08_range_rejected) ... ok
+test_09_duplicate_length_rejected (test_i3_transport.TransportTests.test_09_duplicate_length_rejected) ... ok
+test_10_injection_rejected (test_i3_transport.TransportTests.test_10_injection_rejected) ... ok
+test_11_decompression_rejected (test_i3_transport.TransportTests.test_11_decompression_rejected) ... ok
+test_12_ambiguous_framing_rejected (test_i3_transport.TransportTests.test_12_ambiguous_framing_rejected) ... ok
+test_13_mime_rejected (test_i3_transport.TransportTests.test_13_mime_rejected) ... ok
+test_14_large_length_rejected (test_i3_transport.TransportTests.test_14_large_length_rejected) ... ok
+test_15_empty_rejected (test_i3_transport.TransportTests.test_15_empty_rejected) ... ok
+test_16_bounded_body (test_i3_transport.TransportTests.test_16_bounded_body) ... ok
+test_17_body_exact_cap (test_i3_transport.TransportTests.test_17_body_exact_cap) ... ok
+test_18_dns_public_pin (test_i3_transport.TransportTests.test_18_dns_public_pin) ... ok
+test_19_dns_private_rejected (test_i3_transport.TransportTests.test_19_dns_private_rejected) ... ok
+test_20_dns_mixed_rejected (test_i3_transport.TransportTests.test_20_dns_mixed_rejected) ... ok
+test_21_no_dns_rebinding (test_i3_transport.TransportTests.test_21_no_dns_rebinding) ... ok
+test_22_live_blocked (test_i3_transport.TransportTests.test_22_live_blocked) ... ok
+test_23_injected_success_receipt (test_i3_transport.TransportTests.test_23_injected_success_receipt) ... ok
+test_24_injected_bad_hash_keeps_failure (test_i3_transport.TransportTests.test_24_injected_bad_hash_keeps_failure) ... ok
+test_25_injected_length_mismatch_keeps_failure (test_i3_transport.TransportTests.test_25_injected_length_mismatch_keeps_failure) ... ok
+test_26_injected_final_url_mismatch (test_i3_transport.TransportTests.test_26_injected_final_url_mismatch) ... ok
+test_27_symlink_root_rejected (test_i3_transport.TransportTests.test_27_symlink_root_rejected) ... ok
+test_28_no_retries_in_mock_capture (test_i3_transport.TransportTests.test_28_no_retries_in_mock_capture) ... ok
+test_29_missing_root_rejected (test_i3_transport.TransportTests.test_29_missing_root_rejected) ... ok
+test_30_bad_validator_slot_count (test_i3_transport.TransportTests.test_30_bad_validator_slot_count) ... ok
+test_31_bad_transfer_encoding (test_i3_transport.TransportTests.test_31_bad_transfer_encoding) ... ok
+test_32_huge_headers (test_i3_transport.TransportTests.test_32_huge_headers) ... ok
+test_33_bad_content_length (test_i3_transport.TransportTests.test_33_bad_content_length) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.004s
+
+OK

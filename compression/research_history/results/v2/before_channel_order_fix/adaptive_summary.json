@@ -1,0 +1,99 @@
+{
+  "status": "experimental_not_certified",
+  "experiment": "adaptive_LRSC_OMP_vs_fixed_v1",
+  "cases": 112,
+  "seed": 2111,
+  "max_channels": 16,
+  "tolerance": 0.001,
+  "numpy": "2.5.5",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "v1_source_sha256": "9afd073962d9099d77072b20bbbbdb4df65a4dc4aa394c9f68e0e765bf8ca747",
+  "limitations": [
+    "Positive controls are generated from the same dictionary.",
+    "Uses the v1 decoder, not an independent implementation.",
+    "No comparison with the existing v0 Fourier codec yet.",
+    "No externally sourced scientific datasets yet.",
+    "No formal certification of adaptive selection."
+  ],
+  "summary": {
+    "LRSC_mix_noise_0.02pct": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_selected_bytes": 426.0,
+      "maximum_reconstruction_error": 3.141851497572577e-08
+    },
+    "arbitrary_LRSC_3ch": {
+      "cases": 16,
+      "adaptive_candidates_passing": 4,
+      "adaptive_wins": 4,
+      "v1_mode_counts": {
+        "zlib_fp32": 15,
+        "lrsc_channels_fp16": 1
+      },
+      "mean_v1_bytes": 353.75,
+      "mean_selected_bytes": 290.875,
+      "maximum_reconstruction_error": 0.0005743414459789589
+    },
+    "arbitrary_LRSC_5ch": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "zlib_fp32": 16
+      },
+      "mean_v1_bytes": 373.75,
+      "mean_selected_bytes": 373.75,
+      "maximum_reconstruction_error": 4.6902615206989725e-08
+    },
+    "random_control": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_selected_bytes": 426.0,
+      "maximum_reconstruction_error": 2.777302149695812e-08
+    },
+    "shifted_target": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "zlib_fp32": 16
+      },
+      "mean_v1_bytes": 358.4375,
+      "mean_selected_bytes": 358.4375,
+      "maximum_reconstruction_error": 2.841848348609141e-08
+    },
+    "smooth_multitone": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_v1_bytes": 426.0,
+      "mean_selected_bytes": 426.0,
+      "maximum_reconstruction_error": 2.750731828029967e-08
+    },
+    "target_noise_0.02pct": {
+      "cases": 16,
+      "adaptive_candidates_passing": 0,
+      "adaptive_wins": 0,
+      "v1_mode_counts": {
+        "parameter_model": 16
+      },
+      "mean_v1_bytes": 30.0,
+      "mean_selected_bytes": 30.0,
+      "maximum_reconstruction_error": 0.0002000092388754477
+    }
+  }
+}

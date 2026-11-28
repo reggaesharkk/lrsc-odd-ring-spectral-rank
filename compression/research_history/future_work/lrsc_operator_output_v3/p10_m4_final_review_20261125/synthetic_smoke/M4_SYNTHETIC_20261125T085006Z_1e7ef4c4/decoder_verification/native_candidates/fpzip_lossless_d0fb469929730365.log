@@ -1,0 +1,2 @@
+Running as unit: run-p3252-i3530.scope; invocation ID: 7962c2a8f9ad492b8ef315da28eaa13d
+{"decoded_bytes": 2048, "decoded_sha256": "ef61cd719a5cf3c94bffda38b6575eb148a3288beea03f9a59e293117f930c9b", "m2b2_parameter": "0", "method": "fpzip_lossless", "samples": 256, "status": "PASS"}

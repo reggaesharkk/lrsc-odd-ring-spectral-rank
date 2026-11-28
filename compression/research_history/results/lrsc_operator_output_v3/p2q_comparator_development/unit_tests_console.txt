@@ -1,0 +1,35 @@
+test_01_raw64 (test_p2q.TestP2Q.test_01_raw64) ... ok
+test_02_raw32 (test_p2q.TestP2Q.test_02_raw32) ... ok
+test_03_zlib (test_p2q.TestP2Q.test_03_zlib) ... ok
+test_04_zstd (test_p2q.TestP2Q.test_04_zstd) ... ok
+test_05_zstd_library_present (test_p2q.TestP2Q.test_05_zstd_library_present) ... ok
+test_06_zstd_truncated (test_p2q.TestP2Q.test_06_zstd_truncated) ... ok
+test_07_zstd_extra_frame (test_p2q.TestP2Q.test_07_zstd_extra_frame) ... ok
+test_08_zstd_oversized_limit (test_p2q.TestP2Q.test_08_zstd_oversized_limit) ... ok
+test_09_generic_zero_support (test_p2q.TestP2Q.test_09_generic_zero_support) ... ok
+test_10_generic_fp16_support_count (test_p2q.TestP2Q.test_10_generic_fp16_support_count) ... ok
+test_11_generic_topk_deterministic (test_p2q.TestP2Q.test_11_generic_topk_deterministic) ... ok
+test_12_generic_invalid_K (test_p2q.TestP2Q.test_12_generic_invalid_K) ... ok
+test_13_generic_nonsorted_rejected (test_p2q.TestP2Q.test_13_generic_nonsorted_rejected) ... ok
+test_14_generic_oob_rejected (test_p2q.TestP2Q.test_14_generic_oob_rejected) ... ok
+test_15_generic_malformed_length (test_p2q.TestP2Q.test_15_generic_malformed_length) ... ok
+test_16_corrupt_crc (test_p2q.TestP2Q.test_16_corrupt_crc) ... ok
+test_17_wrong_version (test_p2q.TestP2Q.test_17_wrong_version) ... ok
+test_18_excessive_blob (test_p2q.TestP2Q.test_18_excessive_blob) ... ok
+test_19_zlib_trailing_data (test_p2q.TestP2Q.test_19_zlib_trailing_data) ... ok
+test_20_small_fp32_fallback (test_p2q.TestP2Q.test_20_small_fp32_fallback) ... ok
+test_21_huge_fp16_fail_closed (test_p2q.TestP2Q.test_21_huge_fp16_fail_closed) ... ok
+test_22_zero_rule (test_p2q.TestP2Q.test_22_zero_rule) ... ok
+test_23_signed_zero_raw64 (test_p2q.TestP2Q.test_23_signed_zero_raw64) ... ok
+test_24_reject_nan (test_p2q.TestP2Q.test_24_reject_nan) ... ok
+test_25_reject_inf (test_p2q.TestP2Q.test_25_reject_inf) ... ok
+test_26_identity_all_present (test_p2q.TestP2Q.test_26_identity_all_present) ... ok
+test_27_identity_search_zero (test_p2q.TestP2Q.test_27_identity_search_zero) ... ok
+test_28_generic_search_single (test_p2q.TestP2Q.test_28_generic_search_single) ... ok
+test_29_raw64_complete_bytes (test_p2q.TestP2Q.test_29_raw64_complete_bytes) ... ok
+test_30_zstd_crc_corruption (test_p2q.TestP2Q.test_30_zstd_crc_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.006s
+
+OK

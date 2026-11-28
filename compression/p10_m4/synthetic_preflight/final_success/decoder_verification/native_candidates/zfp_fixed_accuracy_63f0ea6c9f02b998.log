@@ -1,0 +1,2 @@
+Running as unit: run-p6070-i6369.scope; invocation ID: b7ea8e97b196467f945ff1421f42ef5c
+{"decoded_bytes": 480, "decoded_sha256": "13657a212f054ed56d704bcd6e4e1c20695bcd9bb0113a651d5d1de5fc71dc2e", "m2b2_parameter": "0.031245022090796565", "method": "zfp_fixed_accuracy", "samples": 60, "status": "PASS"}

@@ -1,0 +1,8 @@
+status=PASS
+memory_max_bytes=134217728
+memory_max_readback=134217728
+child_exit_code=137
+synthetic_allocation_bytes=268435456
+persistent_policy_changed=false
+Running as unit: run-p4982-i5274.scope; invocation ID: 361c030f75f74a12a1c76225f8518da7
+134217728

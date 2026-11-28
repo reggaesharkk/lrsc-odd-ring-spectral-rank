@@ -1,0 +1,87 @@
+{
+  "historical": {
+    "cases": 142,
+    "conventional_total_bytes": 16524,
+    "exhaustive_total_bytes": 12169,
+    "max_relative_l2_reported": 0.0004901638698996472,
+    "median_encode_ms_recorded_conventional": 0.0426,
+    "median_encode_ms_recorded_two_mode": 0.1184,
+    "new_final_holdouts_evaluated": 0,
+    "not_blind": true,
+    "paired_losses": 0,
+    "paired_ties": 25,
+    "paired_wins": 117,
+    "per_source": {
+      "european_stock_indices": {
+        "conventional_bytes": 5800,
+        "p2c_index_selected": 72,
+        "saved_bytes": 2554,
+        "saved_pct_of_baseline": 44.0345,
+        "two_mode_bytes": 3246,
+        "windows": 72
+      },
+      "mauna_loa_co2": {
+        "conventional_bytes": 887,
+        "p2c_index_selected": 14,
+        "saved_bytes": 357,
+        "saved_pct_of_baseline": 40.248,
+        "two_mode_bytes": 530,
+        "windows": 14
+      },
+      "seattle_weather": {
+        "conventional_bytes": 9837,
+        "p2c_index_selected": 31,
+        "saved_bytes": 1362,
+        "saved_pct_of_baseline": 13.8457,
+        "two_mode_bytes": 8475,
+        "windows": 56
+      }
+    },
+    "scope": "142 prior-explored real-derived operator outputs (NOT raw measurements)",
+    "two_mode_saved_bytes": 4273,
+    "two_mode_saved_pct_of_baseline": 25.8594,
+    "two_mode_selected": {
+      "P2B:dense_fp16_zlib": 25,
+      "P2C:index": 117
+    },
+    "two_mode_total_bytes": 12251
+  },
+  "historical_holdouts_touched": false,
+  "lrsc_off_ablation_implemented": false,
+  "new_network_requests": 0,
+  "next_action": "Design and implement a matched LRSC-off control on development data; then approve numerical/source policies and prospective inference design before any GET.",
+  "prospective_get_authorized": false,
+  "scientific_preregistration_frozen": false,
+  "source_hashes_verified": 8,
+  "source_level_finding": {
+    "LRSC_specific_parameter_or_rank_certificate_used_in_P2C_encode": false,
+    "P2C_source_characterization": "inverse periodic difference/Laplacian-like operator plus sparse FP16 index encoding",
+    "full_encoder_independence_certified": false,
+    "interpretation": "P2C code does not invoke the original LRSC channel-rank/K11 certificate; gains cannot be attributed to it without a matched LRSC-off comparison"
+  },
+  "status": "I3_P4_ARCHIVED_SCIENTIFIC_ATTRIBUTION_AUDIT_NOT_PREREGISTERED",
+  "synthetic": {
+    "codec_records": 665,
+    "dense_fp16_zlib_bytes": 3462,
+    "excluded_slots": 1,
+    "generic_identity_sparse_bytes": 6035,
+    "generic_support_matched_bytes": 26246,
+    "no_independent_matched_lrsc_off_ablation": true,
+    "p2m_bytes": 2893,
+    "paired_losses": 0,
+    "paired_ties": 18,
+    "paired_wins": 77,
+    "saved_bytes": 569,
+    "saved_pct_of_baseline": 16.4356,
+    "savings_by_source": {
+      "appliance_energy_374": 416,
+      "bike_hourly_275": 76,
+      "metro_traffic_492": 77
+    },
+    "savings_from_zero_target_slots": 416,
+    "scope": "95 valid, 1 excluded artificial windows; NOT original measurements",
+    "selection_includes_dense_baseline": true,
+    "share_savings_from_zero_target_pct": 73.1107,
+    "valid_slots": 95
+  }
+}

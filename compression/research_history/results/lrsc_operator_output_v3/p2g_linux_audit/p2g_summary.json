@@ -1,0 +1,45 @@
+{
+  "status": "P2G_WSL_READONLY_INDEPENDENT_DECODE_AUDIT",
+  "windows_checked": 142,
+  "windows_matching_reported_windows_results": 142,
+  "historical_evidence_sha256_checked": 156,
+  "corruption_checks_passed": 142,
+  "final_test_windows_evaluated": 0,
+  "any_original_measurements_encoded": false,
+  "winner_format_self_identifying": true,
+  "separate_format_tag_bytes_needed_for_single_stream": 0,
+  "aggregate_direct_bytes": 16220,
+  "aggregate_p2b_bytes": 12408,
+  "aggregate_winner_bytes": 12169,
+  "max_independent_relative_l2_error": 0.0004901638698996472,
+  "source_totals": {
+    "european_stock_indices": {
+      "cases": 72,
+      "direct": 5570,
+      "p2b": 3390,
+      "best": 3246
+    },
+    "seattle_weather": {
+      "cases": 56,
+      "direct": 9822,
+      "p2b": 8460,
+      "best": 8401
+    },
+    "mauna_loa_co2": {
+      "cases": 14,
+      "direct": 828,
+      "p2b": 558,
+      "best": 522
+    }
+  },
+  "mode_counts": {
+    "P2C:index": 103,
+    "P2C:runs": 7,
+    "P2B:sparse_preimage_fp16_zlib": 7,
+    "P2B:dense_fp16_zlib": 19,
+    "P2B:dense_fp16_zstd": 6
+  },
+  "audit_script_sha256": "9800f87ea79142a5f0458dbb29817be287dd41ca7667e1357d411f3fb5f8d08d",
+  "audit_boundary": "Imports only frozen decoders. Independently reconstructs target from exact archived measurement CSV snapshots. Does not invoke encoders, download data, or read holdouts.",
+  "scientific_limit": "Exploratory derived signals only. Format dispatch can use existing magic bytes; encoder mode selection time and generic sparse-Laplacian comparison still require prospective study. Not LRSC-specific proof."
+}

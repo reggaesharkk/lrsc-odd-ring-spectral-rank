@@ -1,0 +1,2 @@
+Wrote 80 SHA-256 entries to /mnt/data/shark_v10_k11_patch_replay/MANIFEST_SHA256.txt
+manifest entries=80 actual=80 missing=[] unlisted=[] mismatched=[]

@@ -1,0 +1,45 @@
+Note: SZ3 command line arguments are backward compatible with SZ2, 
+      use -h2 to show the supported SZ2 command line arguments. 
+Usage: sz3 <options>
+Options:
+* general options:
+	-h: print the help information
+	-h2: print the help information for SZ2 style command line
+	-v: print the version number
+	-a : print compression results such as distortions
+* input and output:
+	-i <path> : original input file in binary format
+	-o <path> : decompressed file in binary format
+	-z <path> : compressed file
+	-t : store decompressed file in text format
+* data type:
+	-f: single precision (float type)
+	-d: double precision (double type)
+	-I <width>: integer type (width = 32 or 64)
+* configuration file: 
+	-c <configuration file> : configuration file sz.config
+* error control: (the error control parameters here will overwrite the setting in sz.config)
+	-M <error control mode> <error bound (optional)> 
+	error control mode as follows: 
+		ABS (absolute error bound)
+		REL (value range based error bound, so a.k.a., VR_REL)
+		PSNR (peak signal-to-noise ratio)
+		NORM (norm2 error : sqrt(sum(xi-xi')^2)
+		ABS_AND_REL (using min{ABS, REL})
+		ABS_OR_REL (using max{ABS, REL})
+	error bound can be set directly after the error control mode, or separately with the following options:
+		-A <absolute error bound>: specifying absolute error bound
+		-R <value_range based relative error bound>: specifying relative error bound
+		-S <PSNR>: specifying PSNR
+		-N <normErr>: specifying normErr
+* dimensions: 
+	-1 <nx> : dimension for 1D data such as data[nx]
+	-2 <nx> <ny> : dimensions for 2D data such as data[ny][nx]
+	-3 <nx> <ny> <nz> : dimensions for 3D data such as data[nz][ny][nx] 
+	-4 <nx> <ny> <nz> <np>: dimensions for 4D data such as data[np][nz][ny][nx] 
+* examples: 
+	sz -f -i test.dat    -z test.dat.sz     -3 8 8 128 -M ABS 1e-3 
+	sz -f -z test.dat.sz -o test.dat.sz.out -3 8 8 128 -M REL 1e-3 -a 
+	sz -f -i test.dat    -o test.dat.sz.out -3 8 8 128 -M ABS_AND_REL -A 1 -R 1e-3 -a 
+	sz -f -i test.dat    -o test.dat.sz.out -3 8 8 128 -c sz.config 
+	sz -f -i test.dat    -o test.dat.sz.out -3 8 8 128 -c sz.config -M ABS 1e-3 -a

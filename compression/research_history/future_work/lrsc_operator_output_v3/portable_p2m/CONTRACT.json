@@ -1,0 +1,23 @@
+{
+  "contract": "LRSC_OPERATOR_OUTPUT_V3_P2M_PORTABLE_DEVELOPMENT_V1",
+  "status": "portable_engineering_candidate_not_frozen",
+  "input": "99 finite FP64 samples of operator output y",
+  "encoder_dependencies": ["python>=3.12", "numpy"],
+  "decoder_library_dependencies": ["python>=3.12_standard_library"],
+  "historical_imports_during_encoding": false,
+  "historical_filesystem_paths_during_encoding": false,
+  "relative_l2_tolerance": 0.001,
+  "candidate_A": "P2C:index L3C1 version1 mode0, FP16 sparse index",
+  "candidate_B": "P2B:dense_fp16_zlib P2B1 version1 mode0 precision2 compression1",
+  "fallbacks": ["P2B:dense_fp32_raw", "P2B:dense_fp64_raw"],
+  "selection": "minimum_complete_serialized_bytes_with_dense_before_index_tie",
+  "decoded_output": "99 IEEE 754 binary64-compatible values",
+  "frozen_p2j_winner_bytes": 12251,
+  "historical_mode_counts": {"P2C:index": 117, "P2B:dense_fp16_zlib": 25},
+  "archived_reference_streams": 142,
+  "historical_input_fp64_hashes_required_for_replay": 142,
+  "final_holdouts_evaluated_by_package": 0,
+  "production_approved": false,
+  "lrsc_specific_compression_claim": false,
+  "p2l_snapshot_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d"
+}

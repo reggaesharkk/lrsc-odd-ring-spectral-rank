@@ -1,0 +1,19 @@
+{
+  "body_length": 6960,
+  "csv_sha256": "7129abf79c3a1b0639f5fd74cf768cf988abbf23f91f79ff5ab8c48ae6a49eec",
+  "excluded_slots": 0,
+  "headers": {
+    "declared_encoding": null,
+    "declared_length": 6960,
+    "declared_mime": null,
+    "transfer_encoding": null
+  },
+  "live_network_used": false,
+  "member_sha256": "87b27395d1035e92d20ee98a9751783b278685d2247f74a1988cf3554cb9781c",
+  "origin": "INJECTED_TEST_RESPONSE_ONLY",
+  "preregistration_frozen": false,
+  "sha256": "c99ddb477aebbbbd2b4f50f09eee09ab3a5159f751cece547d611ddf7272c4e3",
+  "source_id": "metro_traffic_492",
+  "url": "https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip",
+  "valid_slots": 32
+}

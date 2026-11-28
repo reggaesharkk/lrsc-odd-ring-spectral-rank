@@ -1,0 +1,171 @@
+{
+  "LRSC_specific_advantage_established": false,
+  "best_p8_codec_among_installed": {
+    "bytes": 9518,
+    "name": "brotli_q11"
+  },
+  "bytes_are_not_comparable_to_raw_source_file_compression": true,
+  "cases": 142,
+  "codec_results": {
+    "brotli_q11": {
+      "codec": "brotli_q11",
+      "decoded_exact": true,
+      "runtime": "brotli Python 1.2.0",
+      "saved_bytes_p8_vs_p2m": 775,
+      "saved_pct_p8_vs_p2m": 7.52939,
+      "source_byte_count": {
+        "frozen_p2m": 10293,
+        "p8_generic": 9518
+      },
+      "source_sha256": {
+        "frozen_p2m": "71a65fd76de909b68a04240fb6e9a8c523a6806460c1e8adb4df75265ea9d47e",
+        "p8_generic": "86bf3db4f4be0b928d918a780fb4eebaeaed1160ba472af3aebc7a249dbfd487"
+      }
+    },
+    "brotli_q5": {
+      "codec": "brotli_q5",
+      "decoded_exact": true,
+      "runtime": "brotli Python 1.2.0",
+      "saved_bytes_p8_vs_p2m": 876,
+      "saved_pct_p8_vs_p2m": 8.05147,
+      "source_byte_count": {
+        "frozen_p2m": 10880,
+        "p8_generic": 10004
+      },
+      "source_sha256": {
+        "frozen_p2m": "90b9d0974959cecb6f2d25ff8428ff76dc481284751063afdb5be649667576f5",
+        "p8_generic": "622cf6fdd94686f3a501adf4ab5d54dc7a64ce345726fc7036da695a50c39b93"
+      }
+    },
+    "bz2_level9": {
+      "codec": "bz2_level9",
+      "decoded_exact": true,
+      "runtime": "bz2 bundled Python",
+      "saved_bytes_p8_vs_p2m": 640,
+      "saved_pct_p8_vs_p2m": 5.73991,
+      "source_byte_count": {
+        "frozen_p2m": 11150,
+        "p8_generic": 10510
+      },
+      "source_sha256": {
+        "frozen_p2m": "455b0b58e8d1d744324bb675ef02227811059ed82f86cd03d9f7569a785eeb10",
+        "p8_generic": "92435eb3358bef4fa12cd11ec41909125fc4ac5ac27f40b1e20c28e9cfb78439"
+      }
+    },
+    "gzip_level9": {
+      "codec": "gzip_level9",
+      "decoded_exact": true,
+      "runtime": "gzip bundled Python",
+      "saved_bytes_p8_vs_p2m": 813,
+      "saved_pct_p8_vs_p2m": 7.60809,
+      "source_byte_count": {
+        "frozen_p2m": 10686,
+        "p8_generic": 9873
+      },
+      "source_sha256": {
+        "frozen_p2m": "e25d45197e0981e5ea6293fbcb90f33686f0574772ddcacc1686d5c7d5412e39",
+        "p8_generic": "f3275f4d5e78445443518a41a838a850ea64a34706b3acac1a3f523e6f67ac7d"
+      }
+    },
+    "xz_preset6": {
+      "codec": "xz_preset6",
+      "decoded_exact": true,
+      "runtime": "lzma bundled Python",
+      "saved_bytes_p8_vs_p2m": 652,
+      "saved_pct_p8_vs_p2m": 6.22613,
+      "source_byte_count": {
+        "frozen_p2m": 10472,
+        "p8_generic": 9820
+      },
+      "source_sha256": {
+        "frozen_p2m": "0e041f3210fed5408d5c608ca56a6c976c29cd8c12819b82b94040c681c3d7e6",
+        "p8_generic": "51b4b838c084fca9e5cc63e2258827d0dcde9f6a03c983fc70ae3616b3996a5f"
+      }
+    },
+    "zlib_level9": {
+      "codec": "zlib_level9",
+      "decoded_exact": true,
+      "runtime": "zlib bundled Python",
+      "saved_bytes_p8_vs_p2m": 813,
+      "saved_pct_p8_vs_p2m": 7.61664,
+      "source_byte_count": {
+        "frozen_p2m": 10674,
+        "p8_generic": 9861
+      },
+      "source_sha256": {
+        "frozen_p2m": "9b124a65b5e2acd1297513619d0db5bcd92f67ab6e50ad71f9be438daf410cad",
+        "p8_generic": "48ad1243f8d58abef54199f1bddd40405adfb630d9140221a903420a13668927"
+      }
+    },
+    "zstd_level19": {
+      "codec": "zstd_level19",
+      "decoded_exact": true,
+      "runtime": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "saved_bytes_p8_vs_p2m": 796,
+      "saved_pct_p8_vs_p2m": 7.47769,
+      "source_byte_count": {
+        "frozen_p2m": 10645,
+        "p8_generic": 9849
+      },
+      "source_sha256": {
+        "frozen_p2m": "93c80d18eccf89d45a74a8bf816724cbad42a6b710d7acaa16826f3adcbd74ba",
+        "p8_generic": "bcfb7ffe1e80b410bbd3e3e287b70aa87e40ccea8303e494b3eefbc2355872d3"
+      }
+    },
+    "zstd_level3": {
+      "codec": "zstd_level3",
+      "decoded_exact": true,
+      "runtime": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "saved_bytes_p8_vs_p2m": 965,
+      "saved_pct_p8_vs_p2m": 8.80957,
+      "source_byte_count": {
+        "frozen_p2m": 10954,
+        "p8_generic": 9989
+      },
+      "source_sha256": {
+        "frozen_p2m": "f14df9b6cadaa0fb1c932157f6f16d05be796ca91766c000ddaa6db061ca96cb",
+        "p8_generic": "93eb014c9a9bb9da8da6f1319adc8102de36fb6712bf27ef00c07beebfdba842"
+      }
+    },
+    "zstd_level9": {
+      "codec": "zstd_level9",
+      "decoded_exact": true,
+      "runtime": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "saved_bytes_p8_vs_p2m": 953,
+      "saved_pct_p8_vs_p2m": 8.72471,
+      "source_byte_count": {
+        "frozen_p2m": 10923,
+        "p8_generic": 9970
+      },
+      "source_sha256": {
+        "frozen_p2m": "8aab51084913b71ecd9054618fa7d1fd3687e3b265cdc74e953384ff73676e87",
+        "p8_generic": "df584d4e7cb1fcedc14478f66ad7211731ed4fc6a99b609fdb6dc6086ee2a6d4"
+      }
+    }
+  },
+  "container_header_bytes": 6,
+  "container_length_overhead_bytes": 290,
+  "decoder_software_distribution_cost_charged": false,
+  "dense_unchanged": 25,
+  "historical_holdouts_accessed": false,
+  "interpretation": "Secondary lossless batch compression of two already lossy encoded stream formats. Matched framing is counted. P8 generic support coding survives secondary compression but is not LRSC-specific. Optional zstd/brotli are backend/version-dependent; missing optional codecs do not fail the audit.",
+  "network_requests": 0,
+  "optional_unavailable": {},
+  "original_y_values_accessed": false,
+  "per_stream_length_bytes": 2,
+  "preregistration_frozen": false,
+  "prospective_acquisition_authorized": false,
+  "raw_length_delimited_container_bytes": {
+    "frozen_p2m": 12541,
+    "p8_generic": 11415
+  },
+  "raw_per_stream_payload_bytes": {
+    "frozen_p2m": 12251,
+    "p8_generic": 11125
+  },
+  "scope": "142 already-encoded P2M/P8 operator-output streams; not original measurements or raw y",
+  "source_P8_package_sha256": "1510156108d9883d8f2abc62b974c1c090f80d4660309de67e24681c24597f82",
+  "source_pins_verified": 7,
+  "sparse_repacked": 117,
+  "status": "P9_OFFLINE_ARCHIVED_ENCODED_STREAM_SECONDARY_COMPRESSION_NOT_FINAL"
+}

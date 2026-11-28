@@ -1,0 +1,31 @@
+test_01_missing_both_headers_indeterminate (test_p2w.P2WGuardTests.test_01_missing_both_headers_indeterminate) ... ok
+test_02_present_headers_plausible_only (test_p2w.P2WGuardTests.test_02_present_headers_plausible_only) ... ok
+test_03_head_html_denied (test_p2w.P2WGuardTests.test_03_head_html_denied) ... ok
+test_04_head_redirect_denied (test_p2w.P2WGuardTests.test_04_head_redirect_denied) ... ok
+test_05_head_duplicate_rejected (test_p2w.P2WGuardTests.test_05_head_duplicate_rejected) ... ok
+test_06_get_mock_without_headers_validated (test_p2w.P2WGuardTests.test_06_get_mock_without_headers_validated) ... ok
+test_07_get_mock_with_headers_validated (test_p2w.P2WGuardTests.test_07_get_mock_with_headers_validated) ... ok
+test_08_get_html_rejected (test_p2w.P2WGuardTests.test_08_get_html_rejected) ... ok
+test_09_get_error_status_rejected (test_p2w.P2WGuardTests.test_09_get_error_status_rejected) ... ok
+test_10_get_redirect_url_rejected (test_p2w.P2WGuardTests.test_10_get_redirect_url_rejected) ... ok
+test_11_get_declared_length_mismatch (test_p2w.P2WGuardTests.test_11_get_declared_length_mismatch) ... ok
+test_12_get_unapproved_mime (test_p2w.P2WGuardTests.test_12_get_unapproved_mime) ... ok
+test_13_get_invalid_compressed_content (test_p2w.P2WGuardTests.test_13_get_invalid_compressed_content) ... ok
+test_14_get_missing_exact_member (test_p2w.P2WGuardTests.test_14_get_missing_exact_member) ... ok
+test_15_get_path_traversal (test_p2w.P2WGuardTests.test_15_get_path_traversal) ... ok
+test_16_get_zip_duplicate_member (test_p2w.P2WGuardTests.test_16_get_zip_duplicate_member) ... ok
+test_17_get_zip_expansion_cap (test_p2w.P2WGuardTests.test_17_get_zip_expansion_cap) ... ok
+test_18_get_corrupt_crc (test_p2w.P2WGuardTests.test_18_get_corrupt_crc) ... ok
+test_19_get_truncated_body (test_p2w.P2WGuardTests.test_19_get_truncated_body) ... ok
+test_20_get_duplicate_headers (test_p2w.P2WGuardTests.test_20_get_duplicate_headers) ... ok
+test_21_get_http_encoding_denied (test_p2w.P2WGuardTests.test_21_get_http_encoding_denied) ... ok
+test_22_source_substitution_denied (test_p2w.P2WGuardTests.test_22_source_substitution_denied) ... ok
+test_23_empty_body_rejected (test_p2w.P2WGuardTests.test_23_empty_body_rejected) ... ok
+test_24_blank_chunk_rejected (test_p2w.P2WGuardTests.test_24_blank_chunk_rejected) ... ok
+test_25_malformed_head_rejected (test_p2w.P2WGuardTests.test_25_malformed_head_rejected) ... ok
+test_26_no_network_transport_in_module (test_p2w.P2WGuardTests.test_26_no_network_transport_in_module) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.008s
+
+OK

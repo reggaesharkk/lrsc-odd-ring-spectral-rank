@@ -1,0 +1,88 @@
+P2M PACKAGE HASHES VERIFIED: 160/160; 142 reference bitstreams
+test_archived_142_vectors (test_p2m.TestP2M.test_archived_142_vectors) ... ok
+test_bad_input_rejected (test_p2m.TestP2M.test_bad_input_rejected) ... ok
+test_cli_without_local_workspace (test_p2m.TestP2M.test_cli_without_local_workspace) ... ok
+test_corruption_and_unknown_magic (test_p2m.TestP2M.test_corruption_and_unknown_magic) ... ok
+test_dense_constant (test_p2m.TestP2M.test_dense_constant) ... ok
+test_determinism (test_p2m.TestP2M.test_determinism) ... ok
+test_fp32_fallback (test_p2m.TestP2M.test_fp32_fallback) ... ok
+test_huge_fallback_exact (test_p2m.TestP2M.test_huge_fallback_exact) ... ok
+test_metric_threshold (test_p2m.TestP2M.test_metric_threshold) ... ok
+test_p2b_all_locked_decodes (test_p2m.TestP2M.test_p2b_all_locked_decodes) ... ok
+test_p2b_rejects_unsupported_modes (test_p2m.TestP2M.test_p2b_rejects_unsupported_modes) ... ok
+test_p2c_index_rejects_dense_support (test_p2m.TestP2M.test_p2c_index_rejects_dense_support) ... ok
+test_p2c_index_structure (test_p2m.TestP2M.test_p2c_index_structure) ... ok
+test_p2c_malformed_indices (test_p2m.TestP2M.test_p2c_malformed_indices) ... ok
+test_p2c_malformed_version_and_mode (test_p2m.TestP2M.test_p2c_malformed_version_and_mode) ... ok
+test_portable_construction_needs_no_root (test_p2m.TestP2M.test_portable_construction_needs_no_root) ... ok
+test_priority_dense_first (test_p2m.TestP2M.test_priority_dense_first) ... ok
+test_raw64_signed_zero_bits (test_p2m.TestP2M.test_raw64_signed_zero_bits) ... ok
+test_robust_huge_finite (test_p2m.TestP2M.test_robust_huge_finite) ... ok
+test_robust_tiny_nonzero (test_p2m.TestP2M.test_robust_tiny_nonzero) ... ok
+test_tiny_fallback_exact (test_p2m.TestP2M.test_tiny_fallback_exact) ... ok
+test_zero_and_invalid_metric (test_p2m.TestP2M.test_zero_and_invalid_metric) ... ok
+test_zero_selects_index (test_p2m.TestP2M.test_zero_selects_index) ... ok
+test_zlib_bomb_and_trailing_rejected (test_p2m.TestP2M.test_zlib_bomb_and_trailing_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.662s
+
+OK
+P2M TEST GATE: 24/24; failures=0; errors=0
+P2M exact re-encode 25/142
+P2M exact re-encode 50/142
+P2M exact re-encode 75/142
+P2M exact re-encode 100/142
+P2M exact re-encode 125/142
+{
+  "status": "P2M_PORTABLE_ENCODER_DEVELOPMENT_REPLAY_NOT_FINAL",
+  "generated_utc": "2026-11-21T12:25:02.675312+00:00",
+  "cases": 142,
+  "exact_encoded_byte_matches": 142,
+  "decoded_fp64_fingerprint_matches": 142,
+  "corruption_rejections": 142,
+  "encoded_bytes": 12251,
+  "mode_counts": {
+    "P2C:index": 117,
+    "P2B:dense_fp16_zlib": 25
+  },
+  "max_stable_relative_l2": 0.0004901638698996472,
+  "tolerance": 0.001,
+  "p2l_snapshot_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+  "source_snapshots": [
+    {
+      "id": "european_stock_indices",
+      "sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818"
+    },
+    {
+      "id": "seattle_weather",
+      "sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be"
+    },
+    {
+      "id": "mauna_loa_co2",
+      "sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb"
+    }
+  ],
+  "encoder_source_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "decoder_source_sha256": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+  "metric_source_sha256": "c406bd6dc49495dc4937955ab6e1cad0944a97186b3e1d635f8e72b0155f6aad",
+  "source_data_policy": "P2F exploratory archived CSVs, 142 previously inspected windows only",
+  "encoder_requires_historical_paths": false,
+  "audit_harness_requires_archived_source_paths": true,
+  "candidate_frozen": false,
+  "final_holdouts_evaluated": 0,
+  "limits": [
+    "Development replay, not prospective or blind evaluation",
+    "Derived periodic-Laplacian operator outputs, not original measured series",
+    "Generic sparse signal coding, no LRSC-specific compression theorem",
+    "Timings are deliberately not compared in this replay",
+    "Decoded fidelity needs reference output y, checked by the audit harness"
+  ]
+}
+PASS: P2M PORTABLE EXACT ENCODER REPLAY 142/142
+Bitstream bytes: 12251; modes: P2C:index=117 P2B:dense_fp16_zlib=25
+Decoded fingerprints: 142/142; corruption rejected: 142/142
+Final holdouts evaluated: 0; candidate frozen: false
+P2M PORTABLE UBUNTU REPLAY VERIFIED
+Final holdouts: NOT EVALUATED
+Results: /mnt/d/2111/results/lrsc_operator_output_v3/p2m_portable_ubuntu

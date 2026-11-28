@@ -1,0 +1,54 @@
+{
+  "affine": {
+    "samples": 1025,
+    "sha256": "68f08fab9671d47db5ba236a88afcd5c54bf404a7be314a390ff99b2ad6c948b"
+  },
+  "chirp": {
+    "samples": 1025,
+    "sha256": "3fff1c0b48045326a1df55d471ed4346907f4ec2b42258b95b5a18a2c2725ef0"
+  },
+  "decimal_sensor": {
+    "samples": 1025,
+    "sha256": "2349ca0426e7c12805ec943b99b5ea92b0e5b29ccbfea1a1f15aabae363c97aa"
+  },
+  "large_offset": {
+    "samples": 1025,
+    "sha256": "ded6368403cf963e6c472518d9f3c16a829c0f8db10ca467f19b0a2b0e5ed831"
+  },
+  "near_zero_blocks": {
+    "samples": 1025,
+    "sha256": "5c812b34f6f887e9ab24ac4134582b93f8ef0251b751590e6dbde2fe2f996d86"
+  },
+  "piecewise_linear": {
+    "samples": 1025,
+    "sha256": "33ab175b9cbf6311aa077e2b0cce1d78c31b5270893ab93c2f0b1d91a7f5346f"
+  },
+  "random_walk": {
+    "samples": 1025,
+    "sha256": "80d7cfaeb50c7147f2b9adf71e7f3c00159578230f3ea9c7b991315c5b89635c"
+  },
+  "rough_noise": {
+    "samples": 1025,
+    "sha256": "22ab447055df931ad2d861d35893d3a4448e8b7bc237f2c67912c2eeaa77d1c9"
+  },
+  "single_spike": {
+    "samples": 1025,
+    "sha256": "9228278b7081113ce462042d6a2d0c5086f7dec399ddd9c650aea3c0cf2e76c8"
+  },
+  "smooth_sine": {
+    "samples": 1025,
+    "sha256": "1b272bef9642999af5150a65743ab604b931a893e4879c92a8e6d0120e05532c"
+  },
+  "steps": {
+    "samples": 1025,
+    "sha256": "cabea3bcdb5c51281ea77c308535f8357767c7fc387849b8ea3ae30b0fde5b2d"
+  },
+  "tail2": {
+    "samples": 258,
+    "sha256": "566911b5ae9a7f212426d742c2860ca3b4cdc16a3476bcf4c6dded3c0c9f724f"
+  },
+  "zero": {
+    "samples": 1025,
+    "sha256": "b9e4441d2f07bdabc890d642271683007fca1dbb53b340a661ee479c5a03dd6f"
+  }
+}

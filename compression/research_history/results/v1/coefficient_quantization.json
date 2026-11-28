@@ -1,0 +1,31 @@
+{
+  "status": "experimental_not_certified",
+  "sample_count": 99,
+  "channels_selected": 11,
+  "unit_weight_error": 0.0009623691276652709,
+  "fitted_float64_error": 0.00038823261817849154,
+  "coefficient_tests": [
+    {
+      "coefficient_bits": 16,
+      "relative_l2_error": 0.00045150258787804204,
+      "passes_0_001": true,
+      "coefficient_bytes": 22,
+      "estimated_total_bytes": 45
+    },
+    {
+      "coefficient_bits": 32,
+      "relative_l2_error": 0.00038823261906539727,
+      "passes_0_001": true,
+      "coefficient_bytes": 44,
+      "estimated_total_bytes": 67
+    },
+    {
+      "coefficient_bits": 64,
+      "relative_l2_error": 0.00038823261817849154,
+      "passes_0_001": true,
+      "coefficient_bytes": 88,
+      "estimated_total_bytes": 111
+    }
+  ],
+  "note": "Estimated bytes are not an encoded file. The LRSC target is generated from known parameters; a parameter-only model is an important baseline."
+}

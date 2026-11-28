@@ -1,0 +1,33 @@
+{
+  "acquisition_transport_frozen": false,
+  "archive_endpoint_http_verified": false,
+  "final_preregistration_frozen": false,
+  "historical_holdouts_accessed": false,
+  "next_gate": "Independently review and freeze transport, endpoint availability, complete versioned prospective protocol before first data acquisition",
+  "offline_contract_tests_passed": 25,
+  "p2t_method_totals": {
+    "dense_fp16_zlib": 17686,
+    "dense_fp16_zstd": 18335,
+    "generic_identity_sparse": 20691,
+    "generic_support_matched": 38169,
+    "p2m_frozen": 11802,
+    "raw_fp32": 39360,
+    "raw_fp64": 77376
+  },
+  "p2t_replay_records": 672,
+  "p2t_slots": 96,
+  "planned_slots": 96,
+  "production_approved": false,
+  "proposed_source_families": 3,
+  "prospective_observations_accessed": false,
+  "source_archive_sha256_known": false,
+  "status": "P2U_OFFLINE_ACQUISITION_REVIEW_COMPLETED_NOT_FINAL",
+  "verified_prior_evidence": {
+    "P2O": 170,
+    "P2P": 5,
+    "P2Q": 675,
+    "P2R": 8,
+    "P2S": 676,
+    "P2T": 9
+  }
+}

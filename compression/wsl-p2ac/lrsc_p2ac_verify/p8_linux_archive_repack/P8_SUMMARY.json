@@ -1,0 +1,62 @@
+{
+  "accuracy_note": "All changed sparse frames yield binary64 decoded outputs identical including signed zero bits. Dense streams are unchanged. Original relative L2 claims are inherited from archived P2J metadata; original y values not reopened.",
+  "archive_members_verified": {
+    "P2L": 171,
+    "P7": 12
+  },
+  "archived_source_zips_sha256": {
+    "P2L": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+    "P7": "272a677e9d749e02230f7ebf4b9e23f74cddb2bb02e2d4d9f27eea9ac0c74a82"
+  },
+  "byte_totals": {
+    "P7_generic_repacked": 11125,
+    "conventional_dense_comparator": 16524,
+    "frozen_P2M_two_mode": 12251,
+    "percent_saved_against_frozen_P2M": 9.19109,
+    "percent_saved_against_original_dense": 32.67369,
+    "saved_against_frozen_P2M": 1126
+  },
+  "cases": 142,
+  "dense_frames_unchanged": 25,
+  "dense_original_streams_unchanged_sha_count": 25,
+  "distribution_cost_note": "P7 generic decoder software/source distribution cost not charged. Includes each individual stream framing, mode ID, support ranks, FP16 coefficients, CRC32. This is small-window stream storage not file-level compression.",
+  "historical_final_holdouts_accessed": false,
+  "lrsc_specific_superiority_proven": false,
+  "new_decoder_corruption_checks_passed": 117,
+  "new_prospective_data_access": false,
+  "original_measurements_compressed": false,
+  "own_package_hashes_verified": 8,
+  "paired_counts": {
+    "equal": 63,
+    "larger": 0,
+    "smaller": 79
+  },
+  "preregistration_frozen": false,
+  "repacked_sparse_decoded_FP64_exact_equal_count": 117,
+  "scientific_scope": "Repackage previously selected archived P2M compressed streams; do NOT encode original target y anew. No bitwise losslessness of source measurements is claimed.",
+  "source_breakdown": {
+    "european_stock_indices": {
+      "cases": 72,
+      "new_bytes": 2862,
+      "old_bytes": 3246,
+      "p2c_repacked": 72,
+      "saved_bytes": 384
+    },
+    "mauna_loa_co2": {
+      "cases": 14,
+      "new_bytes": 469,
+      "old_bytes": 530,
+      "p2c_repacked": 14,
+      "saved_bytes": 61
+    },
+    "seattle_weather": {
+      "cases": 56,
+      "new_bytes": 7794,
+      "old_bytes": 8475,
+      "p2c_repacked": 31,
+      "saved_bytes": 681
+    }
+  },
+  "sparse_frames_repacked": 117,
+  "status": "P8_ARCHIVED_REAL_DERIVED_REPACKING_EXPLORATORY_NOT_FINAL"
+}

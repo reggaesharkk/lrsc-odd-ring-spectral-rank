@@ -1,0 +1,45 @@
+{
+  "status": "P2M_PORTABLE_ENCODER_DEVELOPMENT_REPLAY_NOT_FINAL",
+  "generated_utc": "2026-11-21T12:25:02.675312+00:00",
+  "cases": 142,
+  "exact_encoded_byte_matches": 142,
+  "decoded_fp64_fingerprint_matches": 142,
+  "corruption_rejections": 142,
+  "encoded_bytes": 12251,
+  "mode_counts": {
+    "P2C:index": 117,
+    "P2B:dense_fp16_zlib": 25
+  },
+  "max_stable_relative_l2": 0.0004901638698996472,
+  "tolerance": 0.001,
+  "p2l_snapshot_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+  "source_snapshots": [
+    {
+      "id": "european_stock_indices",
+      "sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818"
+    },
+    {
+      "id": "seattle_weather",
+      "sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be"
+    },
+    {
+      "id": "mauna_loa_co2",
+      "sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb"
+    }
+  ],
+  "encoder_source_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "decoder_source_sha256": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+  "metric_source_sha256": "c406bd6dc49495dc4937955ab6e1cad0944a97186b3e1d635f8e72b0155f6aad",
+  "source_data_policy": "P2F exploratory archived CSVs, 142 previously inspected windows only",
+  "encoder_requires_historical_paths": false,
+  "audit_harness_requires_archived_source_paths": true,
+  "candidate_frozen": false,
+  "final_holdouts_evaluated": 0,
+  "limits": [
+    "Development replay, not prospective or blind evaluation",
+    "Derived periodic-Laplacian operator outputs, not original measured series",
+    "Generic sparse signal coding, no LRSC-specific compression theorem",
+    "Timings are deliberately not compared in this replay",
+    "Decoded fidelity needs reference output y, checked by the audit harness"
+  ]
+}

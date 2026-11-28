@@ -1,0 +1,4 @@
+﻿"SourceId","Filename","URL","DownloadedUTC","Bytes","SHA256"
+"european_stock_indices","EuStockMarkets.csv","https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/EuStockMarkets.csv","2026-11-21T10:39:01.2899088Z","60865","AA5513F3CA55DAF51294ACCAE9A3F946E957BA53F405DC4FAFB4E125E5C03818"
+"seattle_weather","seattle-weather.csv","https://cdn.jsdelivr.net/npm/vega-datasets@3.2.1/data/seattle-weather.csv","2026-11-21T10:39:02.0664525Z","48219","0845078A290B48E3149AB8639966824110A251DB4E06FC144C06EBB534AF23BE"
+"mauna_loa_co2","co2-concentration.csv","https://cdn.jsdelivr.net/npm/vega-datasets@3.2.1/data/co2-concentration.csv","2026-11-21T10:39:02.1836025Z","18547","C1A4A970864145940A28225CAE288618B156CB32F9A2A1B6606BA7124134FEBB"

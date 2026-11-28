@@ -1,0 +1,33 @@
+﻿{
+  "protocol": "LRSC_PHASE2_v1",
+  "status": "DESIGN_LOCK_PENDING_CODE_FREEZE",
+  "sample_count": 99,
+  "sample_dtype": "float64",
+  "relative_l2_tolerance": 0.001,
+  "development_seed_start": 210000,
+  "development_seed_count": 8,
+  "final_seed_start": 910000,
+  "final_seed_count": 20,
+  "snapshots": [16, 32, 48, 64],
+  "families": [
+    "masked_redistribution",
+    "ungated_transport_control",
+    "phase_randomized_control"
+  ],
+  "required_baselines": [
+    "raw_FP16",
+    "raw_FP32",
+    "zlib_FP16",
+    "zlib_FP32",
+    "sparse_Fourier",
+    "DCT",
+    "Haar_wavelet",
+    "Zstandard"
+  ],
+  "minimum_total_byte_saving": 0.10,
+  "minimum_masked_family_win_fraction": 0.60,
+  "minimum_lrsc_ablation_win_fraction": 0.50,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 7070,
+  "generate_final_test_now": false
+}

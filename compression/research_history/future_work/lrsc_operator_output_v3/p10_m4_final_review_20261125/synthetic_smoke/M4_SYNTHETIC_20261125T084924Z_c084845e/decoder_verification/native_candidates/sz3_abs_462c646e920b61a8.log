@@ -1,0 +1,2 @@
+Running as unit: run-p2799-i3075.scope; invocation ID: af854b7baf3b4536b41e3481a16190e7
+{"decoded_bytes": 2048, "decoded_sha256": "e8a795dd3bbfdc44128791f3e251fc7975e6ce32e517c947a6b4e6dd3c304ffc", "m2b2_parameter": "0.0043169455758800216", "method": "sz3_abs", "samples": 256, "status": "PASS"}

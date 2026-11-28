@@ -1,0 +1,2 @@
+Running as unit: run-p4923-i5215.scope; invocation ID: 5a18a229660343b89c374ae7fdc7a23d
+{"decoded_bytes": 2048, "decoded_sha256": "ef61cd719a5cf3c94bffda38b6575eb148a3288beea03f9a59e293117f930c9b", "m2b2_parameter": "0", "method": "fpzip_lossless", "samples": 256, "status": "PASS"}

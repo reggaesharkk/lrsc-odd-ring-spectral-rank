@@ -1,0 +1,23 @@
+{
+  "case_lengths": [
+    3,
+    7,
+    17,
+    128,
+    256
+  ],
+  "cross_platform_bitwise_parity_proven": false,
+  "decoder_time_complexity": "O(n) arithmetic; no BLAS or matrix inversion",
+  "future_stage": "M1 independent serialized bitstream decoder and corrupted-input tests",
+  "historical_final_holdouts_accessed": false,
+  "independent_wire_decoder_implemented": false,
+  "max_abs_difference_vs_independent_green_oracle": 4.121147867408581e-13,
+  "max_abs_difference_vs_original_toy_x": 1.1920928955078125e-07,
+  "no_new_network_or_prospective_data": true,
+  "numerical_claim": "Toy-case comparison only; no a priori uniform rounding bound",
+  "protocol": "P10_DRAFT_V0_2_NOT_FROZEN",
+  "reference_binary64_hex_sha256": "67e91d0e656780c42ea31a6300315aee7967fccf71024c9c1cbdec588a60772c",
+  "status": "OFFLINE_MATH_PREFLIGHT_ONLY_NOT_A_COMPRESSOR",
+  "synthetic_cases": 45,
+  "unit_tests_passed": 8
+}

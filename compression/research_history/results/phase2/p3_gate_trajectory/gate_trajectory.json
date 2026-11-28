@@ -1,0 +1,55 @@
+{
+  "status": "DEVELOPMENT_DIAGNOSTIC_NOT_P3_LOCK",
+  "seeds": 8,
+  "steps_per_seed": 64,
+  "snapshot_count": 32,
+  "final_test_windows_generated": 0,
+  "overall": {
+    "evaluations": 512,
+    "total_active_edges": 3168,
+    "steps_with_active_gate": 75,
+    "mean_active_edges": 6.1875,
+    "max_active_edges": 93,
+    "mean_relative_masked_ungated_separation": 0.037531384282371176
+  },
+  "by_period": {
+    "steps_1_to_16": {
+      "evaluations": 128,
+      "total_active_edges": 3165,
+      "steps_with_active_gate": 73,
+      "mean_active_edges": 24.7265625,
+      "max_active_edges": 93,
+      "mean_relative_masked_ungated_separation": 0.019370131250785468
+    },
+    "steps_17_to_32": {
+      "evaluations": 128,
+      "total_active_edges": 3,
+      "steps_with_active_gate": 2,
+      "mean_active_edges": 0.0234375,
+      "max_active_edges": 2,
+      "mean_relative_masked_ungated_separation": 0.03883920312051634
+    },
+    "steps_33_to_48": {
+      "evaluations": 128,
+      "total_active_edges": 0,
+      "steps_with_active_gate": 0,
+      "mean_active_edges": 0.0,
+      "max_active_edges": 0,
+      "mean_relative_masked_ungated_separation": 0.04496260743610777
+    },
+    "steps_49_to_64": {
+      "evaluations": 128,
+      "total_active_edges": 0,
+      "steps_with_active_gate": 0,
+      "mean_active_edges": 0.0,
+      "max_active_edges": 0,
+      "mean_relative_masked_ungated_separation": 0.04695359532207515
+    }
+  },
+  "snapshot_active_edges_total": 2,
+  "snapshot_active_edges_mean": 0.0625,
+  "development_data_sha256": "acc08a6f9bbf43f47b370b2d41a283bf4458dbb0bd397c7e374dfc2f6780412d",
+  "generator_source_sha256": "a3397b3b7221ee3e9d2b85d2463009dcf7ab27d0caf507ea9c73566f6e6b459a",
+  "audit_source_sha256": "270a01ea09588c2ee5198dbdde815c46bf559954ad0fa8687387c1618a703a3d",
+  "note": "Gate activity measured before each update. Snapshot activity measured after each update."
+}

@@ -1,0 +1,286 @@
+{
+  "LRSC_specific_gain_claimed": false,
+  "all_whole_file_gates_passed": true,
+  "final_holdouts_accessed": false,
+  "global_fallback_rows": 0,
+  "native_baselines_run": false,
+  "new_prospective_data_access": false,
+  "primary_N": 256,
+  "primary_byte_totals": {
+    "affine_only": 70486,
+    "raw64_wire": 101086,
+    "raw_input": 100464,
+    "sparse_curvature": 50624
+  },
+  "primary_joint_tau": 0.001,
+  "primary_rows": [
+    {
+      "affine_blocks": 4,
+      "bytes": 89,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "affine"
+    },
+    {
+      "affine_blocks": 4,
+      "bytes": 89,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "affine"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "chirp"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "chirp"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "decimal_sensor"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "decimal_sensor"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "large_offset"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "large_offset"
+    },
+    {
+      "affine_blocks": 2,
+      "bytes": 251,
+      "curvature_blocks": 2,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0005095652365885027,
+      "raw_blocks": 1,
+      "relL2": 0.00029256729318886233,
+      "series": "near_zero_blocks"
+    },
+    {
+      "affine_blocks": 2,
+      "bytes": 4169,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 1.1347285991848293e-09,
+      "raw_blocks": 3,
+      "relL2": 1.1545244561684916e-09,
+      "series": "near_zero_blocks"
+    },
+    {
+      "affine_blocks": 1,
+      "bytes": 98,
+      "curvature_blocks": 3,
+      "method": "sparse_curvature",
+      "normalizedLinf": 5.0769204715065844e-05,
+      "raw_blocks": 1,
+      "relL2": 3.56910164672699e-05,
+      "series": "piecewise_linear"
+    },
+    {
+      "affine_blocks": 1,
+      "bytes": 6209,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 2.6107945941751358e-08,
+      "raw_blocks": 4,
+      "relL2": 1.401801472469883e-08,
+      "series": "piecewise_linear"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "random_walk"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "random_walk"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "rough_noise"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "rough_noise"
+    },
+    {
+      "affine_blocks": 3,
+      "bytes": 132,
+      "curvature_blocks": 1,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "single_spike"
+    },
+    {
+      "affine_blocks": 3,
+      "bytes": 2129,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 2,
+      "relL2": 0.0,
+      "series": "single_spike"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "smooth_sine"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "smooth_sine"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 413,
+      "curvature_blocks": 4,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "steps"
+    },
+    {
+      "affine_blocks": 0,
+      "bytes": 8249,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 5,
+      "relL2": 0.0,
+      "series": "steps"
+    },
+    {
+      "affine_blocks": 1,
+      "bytes": 58,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "tail2"
+    },
+    {
+      "affine_blocks": 1,
+      "bytes": 58,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": 0.0,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "tail2"
+    },
+    {
+      "affine_blocks": 4,
+      "bytes": 89,
+      "curvature_blocks": 0,
+      "method": "sparse_curvature",
+      "normalizedLinf": null,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "zero"
+    },
+    {
+      "affine_blocks": 4,
+      "bytes": 89,
+      "curvature_blocks": 0,
+      "method": "affine_only",
+      "normalizedLinf": null,
+      "raw_blocks": 1,
+      "relL2": 0.0,
+      "series": "zero"
+    }
+  ],
+  "protocol_frozen": false,
+  "rows": 624,
+  "series": 13,
+  "source_manifest_sha256": "6d33d64b6e89478ee5b44a53334029ccae6c48e42087f7031227619ca2e310d3",
+  "spectral_baselines_run": false,
+  "status": "M2A_SYNTHETIC_DEVELOPMENT_NOT_COMPETITIVE_BENCHMARK",
+  "unit_tests_passed": 9,
+  "wire_version": 2
+}

@@ -1,0 +1,22 @@
+LRSC v1 - Ubuntu cross-platform binary decoding
+NumPy: 2.5.5
+
+LRSC_fixed_target
+  Windows file bytes: 30
+  Ubuntu decode error: 0
+  Cross-platform identical bytes: True
+  SHA256: 5d3323475e82fd6cc49fb035880d6512dd27b3129101c5ece624df0446fa77e0
+
+synthetic_channel_mixture
+  Windows file bytes: 59
+  Ubuntu decode error: 0
+  Cross-platform identical bytes: True
+  SHA256: 40a93b6dd6072d6e066e9d3293b4601041d432e51ad81161dd40fdce76f99e81
+
+random_control
+  Windows file bytes: 426
+  Ubuntu decode error: 2.51255266092e-08
+  Cross-platform identical bytes: True
+  SHA256: 23f32c3ceb2caeb7ec36d3c29bca86b6709f507f6301d9b2166f0a335b7e0c66
+
+PASS: ALL WINDOWS FILES DECODED IN UBUNTU

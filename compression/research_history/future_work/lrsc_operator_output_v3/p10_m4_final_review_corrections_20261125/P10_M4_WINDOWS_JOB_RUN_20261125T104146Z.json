@@ -1,0 +1,26 @@
+{
+  "status": "PROCESS_COMPLETED_UNDER_WINDOWS_JOB_OBJECT",
+  "timestamp_utc": "2026-11-25T10:47:26+00:00",
+  "memory_limit_bytes": 2147483648,
+  "memory_limit_mib": 2048,
+  "configured_job_memory_limit_bytes": 2147483648,
+  "configured_process_memory_limit_bytes": 2147483648,
+  "peak_job_memory_bytes": 162476032,
+  "peak_job_memory_within_limit": true,
+  "peak_process_memory_bytes": 90042368,
+  "peak_process_memory_within_limit": true,
+  "job_limit_flags": 8960,
+  "job_name": "Local\\LRSC_M4_10352_81941a708d674116a58159e223c20049",
+  "process_id": 26632,
+  "process_exit_code": 1,
+  "command": [
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\venv\\Scripts\\python.exe",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_final_review_corrections_20261125\\scripts\\run_m4_staged.py",
+    "--receipt",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_real_evaluation_20261125\\P10_M4_EVALUATION_RECEIPT.json",
+    "--stage-root",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_real_evaluation_20261125",
+    "--output-parent",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_real_evaluation_20261125\\runs"
+  ]
+}

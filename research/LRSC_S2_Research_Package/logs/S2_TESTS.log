@@ -1,0 +1,12 @@
+test_exact_box_search_log_covers_every_intermediate_cardinality (test_s2_joint.JointApproximationTests.test_exact_box_search_log_covers_every_intermediate_cardinality) ... ok
+test_independent_interval_result_agrees (test_s2_joint.JointApproximationTests.test_independent_interval_result_agrees) ... ok
+test_invalid_duplicate_or_out_of_range_indices_rejected (test_s2_joint.JointApproximationTests.test_invalid_duplicate_or_out_of_range_indices_rejected) ... ok
+test_k25_joint_witness_rebuilds (test_s2_joint.JointApproximationTests.test_k25_joint_witness_rebuilds) ... ok
+test_published_k11_output_witness_is_not_a_joint_witness (test_s2_joint.JointApproximationTests.test_published_k11_output_witness_is_not_a_joint_witness) ... ok
+test_reported_exact_ratio_intervals_are_strict (test_s2_joint.JointApproximationTests.test_reported_exact_ratio_intervals_are_strict) ... ok
+test_safe_mask_cell_contains_benchmark_and_independent_cell (test_s2_joint.JointApproximationTests.test_safe_mask_cell_contains_benchmark_and_independent_cell) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.857s
+
+OK

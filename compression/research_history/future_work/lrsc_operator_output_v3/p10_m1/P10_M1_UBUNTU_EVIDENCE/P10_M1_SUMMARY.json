@@ -1,0 +1,20 @@
+{
+  "OMP_encoder_implemented": false,
+  "baseline_benchmark_performed": false,
+  "candidate_error_gate_implemented_in_M1": false,
+  "corpus": "fixed local synthetic serialized fixtures only",
+  "cross_platform_parity_proven_by_this_single_run": false,
+  "final_holdouts_accessed": false,
+  "fixed_wire_cases": 192,
+  "independent_parser": true,
+  "invalid_descriptor_values_full_block": 217,
+  "matched_reference_output_hashes": 192,
+  "prospective_data_access": false,
+  "protocol_frozen": false,
+  "source_manifest_sha256": "375082f5344b7ce4127b54e994349b2b2decebee71ba880ece47529c5e440c63",
+  "status": "DEVELOPMENT_WIRE_PARSER_PASS_NOT_COMPRESSION_BENCHMARK",
+  "tail_lengths_tested": 256,
+  "unit_tests_passed": 17,
+  "valid_descriptor_values_full_block": 39,
+  "wire_version": 2
+}

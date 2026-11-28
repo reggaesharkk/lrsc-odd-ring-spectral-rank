@@ -1,0 +1,21 @@
+# P10-M4 synthetic-only preflight evidence
+command: powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\2111\future_work\lrsc_operator_output_v3\p10_m4_prefreeze\M4_RUN_PREFLIGHT.ps1
+scope: source syntax, protocol JSON syntax, and synthetic fixtures only; no telemetry files, network, WSL, native codecs, holdouts, or M3b execution
+python: D:\2111\future_work\lrsc_operator_output_v3\p10_m3b_real_regime\venv\Scripts\python.exe
+
+Python syntax and protocol JSON: PASS
+test_coordinate_plan_is_exact (__main__.M4PreflightTests.test_coordinate_plan_is_exact) ... ok
+test_cstar_dstar_envelope_membership_ties_and_decode (__main__.M4PreflightTests.test_cstar_dstar_envelope_membership_ties_and_decode) ... ok
+test_fail_closed_without_freeze_receipt_and_no_acquisition_code (__main__.M4PreflightTests.test_fail_closed_without_freeze_receipt_and_no_acquisition_code) ... ok
+test_hydraulic_parser_selects_one_native_cycle_only (__main__.M4PreflightTests.test_hydraulic_parser_selects_one_native_cycle_only) ... ok
+test_metro_parser_selects_rows_and_does_not_convert_excluded_tokens (__main__.M4PreflightTests.test_metro_parser_selects_rows_and_does_not_convert_excluded_tokens) ... ok
+test_native_runner_adapter_only_redirects_temp_path_to_m4_d_drive (__main__.M4PreflightTests.test_native_runner_adapter_only_redirects_temp_path_to_m4_d_drive) ... ok
+test_safe_archive_extraction_is_allowlisted_and_hash_checked (__main__.M4PreflightTests.test_safe_archive_extraction_is_allowlisted_and_hash_checked) ... ok
+test_saved_evidence_selector_rechecks_metrics_hashes_and_timing (__main__.M4PreflightTests.test_saved_evidence_selector_rechecks_metrics_hashes_and_timing) ... ok
+test_selected_malformed_tokens_fail_closed (__main__.M4PreflightTests.test_selected_malformed_tokens_fail_closed) ... ok
+test_zero_denominator_and_joint_quality_gates (__main__.M4PreflightTests.test_zero_denominator_and_joint_quality_gates) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.181s
+
+OK

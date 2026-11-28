@@ -1,0 +1,599 @@
+{
+  "status": "V2_P1_DEVELOPMENT_ONLY",
+  "protocol": "LRSC_PHASE2_v2",
+  "shape": [
+    96,
+    99
+  ],
+  "dtype": "float64",
+  "data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "generator_sha256": "b801e7e1c5bf6f684bdcbe4687b988535e6166b084a741d2cfacc079b212a785",
+  "v1_dependency_sha256": "a3397b3b7221ee3e9d2b85d2463009dcf7ab27d0caf507ea9c73566f6e6b459a",
+  "contract_sha256": "04ccd04aa4159884dc0a3677bde38d27b7223512ee4a51de2d42ff343ae96200",
+  "numpy_version": "2.5.5",
+  "final_test_windows_generated": 0,
+  "mean_active_edges_by_family": {
+    "masked_redistribution": 55.75,
+    "ungated_transport_control": 52.25,
+    "phase_randomized_control": 53.3125
+  },
+  "rows": [
+    {
+      "index": 0,
+      "seed": 220000,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 1,
+      "seed": 220000,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 2,
+      "seed": 220000,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 3,
+      "seed": 220000,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 4,
+      "seed": 220000,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 5,
+      "seed": 220000,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 6,
+      "seed": 220000,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 7,
+      "seed": 220000,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 8,
+      "seed": 220000,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 9,
+      "seed": 220000,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 10,
+      "seed": 220000,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 11,
+      "seed": 220000,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 12,
+      "seed": 220001,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 13,
+      "seed": 220001,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 14,
+      "seed": 220001,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 15,
+      "seed": 220001,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 16,
+      "seed": 220001,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 17,
+      "seed": 220001,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 18,
+      "seed": 220001,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 19,
+      "seed": 220001,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 20,
+      "seed": 220001,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 21,
+      "seed": 220001,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 22,
+      "seed": 220001,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 23,
+      "seed": 220001,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 24,
+      "seed": 220002,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 25,
+      "seed": 220002,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 26,
+      "seed": 220002,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 27,
+      "seed": 220002,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 28,
+      "seed": 220002,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 29,
+      "seed": 220002,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 30,
+      "seed": 220002,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 31,
+      "seed": 220002,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 32,
+      "seed": 220002,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 33,
+      "seed": 220002,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 34,
+      "seed": 220002,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 35,
+      "seed": 220002,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 36,
+      "seed": 220003,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 37,
+      "seed": 220003,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 38,
+      "seed": 220003,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 39,
+      "seed": 220003,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 40,
+      "seed": 220003,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 41,
+      "seed": 220003,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 42,
+      "seed": 220003,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 43,
+      "seed": 220003,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 44,
+      "seed": 220003,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 45,
+      "seed": 220003,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 46,
+      "seed": 220003,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 47,
+      "seed": 220003,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 48,
+      "seed": 220004,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 49,
+      "seed": 220004,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 50,
+      "seed": 220004,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 51,
+      "seed": 220004,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 52,
+      "seed": 220004,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 53,
+      "seed": 220004,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 54,
+      "seed": 220004,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 55,
+      "seed": 220004,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 56,
+      "seed": 220004,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 57,
+      "seed": 220004,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 58,
+      "seed": 220004,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 59,
+      "seed": 220004,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 60,
+      "seed": 220005,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 61,
+      "seed": 220005,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 62,
+      "seed": 220005,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 63,
+      "seed": 220005,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 64,
+      "seed": 220005,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 65,
+      "seed": 220005,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 66,
+      "seed": 220005,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 67,
+      "seed": 220005,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 68,
+      "seed": 220005,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 69,
+      "seed": 220005,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 70,
+      "seed": 220005,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 71,
+      "seed": 220005,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 72,
+      "seed": 220006,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 73,
+      "seed": 220006,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 74,
+      "seed": 220006,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 75,
+      "seed": 220006,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 76,
+      "seed": 220006,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 77,
+      "seed": 220006,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 78,
+      "seed": 220006,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 79,
+      "seed": 220006,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 80,
+      "seed": 220006,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 81,
+      "seed": 220006,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 82,
+      "seed": 220006,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 83,
+      "seed": 220006,
+      "family": "phase_randomized_control",
+      "step": 16
+    },
+    {
+      "index": 84,
+      "seed": 220007,
+      "family": "masked_redistribution",
+      "step": 2
+    },
+    {
+      "index": 85,
+      "seed": 220007,
+      "family": "masked_redistribution",
+      "step": 4
+    },
+    {
+      "index": 86,
+      "seed": 220007,
+      "family": "masked_redistribution",
+      "step": 8
+    },
+    {
+      "index": 87,
+      "seed": 220007,
+      "family": "masked_redistribution",
+      "step": 16
+    },
+    {
+      "index": 88,
+      "seed": 220007,
+      "family": "ungated_transport_control",
+      "step": 2
+    },
+    {
+      "index": 89,
+      "seed": 220007,
+      "family": "ungated_transport_control",
+      "step": 4
+    },
+    {
+      "index": 90,
+      "seed": 220007,
+      "family": "ungated_transport_control",
+      "step": 8
+    },
+    {
+      "index": 91,
+      "seed": 220007,
+      "family": "ungated_transport_control",
+      "step": 16
+    },
+    {
+      "index": 92,
+      "seed": 220007,
+      "family": "phase_randomized_control",
+      "step": 2
+    },
+    {
+      "index": 93,
+      "seed": 220007,
+      "family": "phase_randomized_control",
+      "step": 4
+    },
+    {
+      "index": 94,
+      "seed": 220007,
+      "family": "phase_randomized_control",
+      "step": 8
+    },
+    {
+      "index": 95,
+      "seed": 220007,
+      "family": "phase_randomized_control",
+      "step": 16
+    }
+  ],
+  "warning": "Seed and step are provenance only. Do not supply them to candidate encoders."
+}

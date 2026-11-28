@@ -1,0 +1,28 @@
+test_01_valid_tls_to_custody_exact_sha (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_01_valid_tls_to_custody_exact_sha) ... ok
+test_02_chunked_to_custody (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_02_chunked_to_custody) ... ok
+test_03_optional_headers_absent (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_03_optional_headers_absent) ... ok
+test_04_wrong_host_cert_rejected_and_logged (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_04_wrong_host_cert_rejected_and_logged) ... ok
+test_05_expired_cert_rejected_and_logged (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_05_expired_cert_rejected_and_logged) ... ok
+test_06_untrusted_ca_rejected_and_logged (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_06_untrusted_ca_rejected_and_logged) ... ok
+test_07_redirect_not_followed_and_logged (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_07_redirect_not_followed_and_logged) ... ok
+test_08_redirect_location_on_200 (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_08_redirect_location_on_200) ... ok
+test_09_gzip_content_encoding_rejected (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_09_gzip_content_encoding_rejected) ... ok
+test_10_duplicate_length_rejected (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_10_duplicate_length_rejected) ... ok
+test_11_te_cl_conflict_rejected (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_11_te_cl_conflict_rejected) ... ok
+test_12_short_response_not_custodied_as_success (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_12_short_response_not_custodied_as_success) ... ok
+test_13_timeout_not_custodied_as_success (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_13_timeout_not_custodied_as_success) ... ok
+test_14_body_cap_enforced_before_success (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_14_body_cap_enforced_before_success) ... ok
+test_15_empty_response_not_success (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_15_empty_response_not_success) ... ok
+test_16_bad_mime_not_success (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_16_bad_mime_not_success) ... ok
+test_17_interruption_before_connect_orphan (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_17_interruption_before_connect_orphan) ... ok
+test_18_interruption_after_buffered_transport_orphan (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_18_interruption_after_buffered_transport_orphan) ... ok
+test_19_tampered_success_byte_fails_closed (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_19_tampered_success_byte_fails_closed) ... ok
+test_20_tampered_failure_receipt_fails_closed (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_20_tampered_failure_receipt_fails_closed) ... ok
+test_21_mixed_attempts_scanned_separately (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_21_mixed_attempts_scanned_separately) ... ok
+test_22_original_public_acquire_stays_off (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_22_original_public_acquire_stays_off) ... ok
+test_23_fake_zip_has_no_scientific_validation (i3_p3_tests.make_suite.<locals>.IntegratedBufferedLocalTLS.test_23_fake_zip_has_no_scientific_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.522s
+
+OK

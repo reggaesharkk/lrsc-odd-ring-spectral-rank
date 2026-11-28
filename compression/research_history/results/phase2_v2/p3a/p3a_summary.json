@@ -1,0 +1,48 @@
+{
+  "status": "P3A_EXPLORATORY_NOT_FROZEN",
+  "development_cases": 96,
+  "final_test_cases_evaluated": 0,
+  "mask_threshold": 0.06,
+  "fp16_quantization": true,
+  "baseline_total_bytes": 18035,
+  "best_with_gated_total_bytes": 17435,
+  "bytes_saved": 600,
+  "percent_saved": 3.3268644302744663,
+  "zstandard_version": "0.25.0",
+  "source_hashes": {
+    "encoder_runner": "3ab0fa63326e9661bd64aa7b07cba79c54cb12116116201d0e68597d3d3c29d8",
+    "independent_decoder": "cc25aac13bb1bcfd020826f3e0975ca3edf21f30f288f8a68c9de6d2ec979cc7",
+    "development_data": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+    "p2_baseline_cases": "1d649a764cf9ab5c1b43e4b2fe1ab8f5f66a0d46774572a00d70ff3bd97560c6"
+  },
+  "scope": "Exploratory threshold-gated causal prediction; not the frozen LRSC spectral theorem or a completed LRSC channel ablation.",
+  "summary": {
+    "masked_redistribution": {
+      "cases": 32,
+      "gated_smaller_than_ablation": 9,
+      "gated_smaller_than_baseline": 18,
+      "ablation_smaller_than_baseline": 16,
+      "mean_baseline_bytes": 198.59375,
+      "mean_gated_bytes": 194.34375,
+      "mean_ablation_bytes": 193.28125
+    },
+    "ungated_transport_control": {
+      "cases": 32,
+      "gated_smaller_than_ablation": 3,
+      "gated_smaller_than_baseline": 8,
+      "ablation_smaller_than_baseline": 8,
+      "mean_baseline_bytes": 166.1875,
+      "mean_gated_bytes": 192.9375,
+      "mean_ablation_bytes": 189.625
+    },
+    "phase_randomized_control": {
+      "cases": 32,
+      "gated_smaller_than_ablation": 17,
+      "gated_smaller_than_baseline": 18,
+      "ablation_smaller_than_baseline": 17,
+      "mean_baseline_bytes": 198.8125,
+      "mean_gated_bytes": 194.34375,
+      "mean_ablation_bytes": 194.84375
+    }
+  }
+}

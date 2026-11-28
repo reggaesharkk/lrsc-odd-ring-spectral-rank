@@ -1,0 +1,57 @@
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\Log: /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m4_prefreeze/P10_M4_WSL_RUNTIME_CHECK_20261125T070017Z.txt
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\Linux LAPTOP-QUNAPFMB 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Oct 26 23:55:39 UTC 2026 aarch64 GNU/Linux
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+Python / NumPy / Blosc2 versions:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\Python 3.14.4 machine aarch64 NumPy 2.3.5 Blosc2 4.3.3
+Runtime versions: PASS
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+Native executable hashes:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS zfp 10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS sz3 7b7d9b59f6117889ac0aafd67ba8126da11cef29de3dfeb11e163978a6c3180a
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS sz3_helper 4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS fpzip 7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+D: shared-library hashes:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libzfp 081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libfpzip 2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS bundled_libzstd 70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+WSL system-library hashes:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libstdc++ d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libc 6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libgcc_s a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\PASS libm b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+Blosc2 environment package-tree pin:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\expected=2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a
+actual  =f9521cef438baad04b827a6e38c97aa054a05e32b183e0ce1a51f63dcea5140c
+files=769
+Pinned WSL site-packages tree: FAIL
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+Linked runtime resolution:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\	linux-vdso.so.1 (0x0000f51a82b8c000)
+	libzfp.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/lib/libzfp.so.1 (0x0000f51a82ab0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f51a829e0000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f51a82810000)
+	/lib/ld-linux-aarch64.so.1 (0x0000f51a82b50000)
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\	linux-vdso.so.1 (0x0000fbbe3db48000)
+	libzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000fbbe3d940000)
+	libstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000fbbe3d6a0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000fbbe3d5d0000)
+	libgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000fbbe3d590000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000fbbe3d3c0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000fbbe3db00000)
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\	linux-vdso.so.1 (0x0000f5691b907000)
+	libfpzip.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1 (0x0000f5691b840000)
+	libstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f5691b5a0000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f5691b3d0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000f5691b8c0000)
+	libgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f5691b390000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f5691b2c0000)
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\
+Compiler/runtime records:
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\cmake version 4.2.3
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\ldd (Ubuntu GLIBC 2.43-2ubuntu2.7) 2.43
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\FINAL STATUS: FAIL — preserve this log and report the failed checks
+]3008;start=5398dca7-9eba-491b-acb5-759862210eb7;machineid=491d65d827eb4596ace0745548c8d5ed;user=reggaeshark;hostname=LAPTOP-QUNAPFMB;bootid=bcb29be1-4d8d-4701-aa77-42549490426c;pid=00000000000000000377;type=command;cwd=/home/reggaeshark\logout

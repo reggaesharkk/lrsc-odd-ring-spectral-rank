@@ -1,0 +1,25 @@
+{
+  "status": "P2M_LOCAL_CONSTRUCTION_VALIDATION_NOT_FINAL",
+  "tested_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux"
+  },
+  "unit_tests": 24,
+  "archived_bitstreams_decoded": 142,
+  "archived_decoded_fp64_sha256_matched": 142,
+  "archived_bitstream_bytes": 12251,
+  "archive_mode_counts": {
+    "P2C:index": 117,
+    "P2B:dense_fp16_zlib": 25
+  },
+  "p2c_original_source_byte_parity_on_96_development_outputs": "96/96",
+  "p2c_original_source_byte_parity_on_100_seeded_random_vectors": "100/100",
+  "p2b_dense_format_parity_on_three_zero_vectors": "3/3",
+  "decoder_standard_library_only_smoke": "passed under python -S",
+  "source_archive_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+  "exact_142_input_encoder_replay": "not yet run: requires Windows archived P2F source snapshots",
+  "final_holdouts_evaluated": 0,
+  "approved_for_production": false,
+  "lrsc_specific_compression_claim": false
+}

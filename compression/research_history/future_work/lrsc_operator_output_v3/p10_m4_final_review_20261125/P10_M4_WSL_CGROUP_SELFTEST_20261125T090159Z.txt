@@ -1,0 +1,8 @@
+status=PASS
+memory_max_bytes=134217728
+memory_max_readback=134217728
+child_exit_code=137
+synthetic_allocation_bytes=268435456
+persistent_policy_changed=false
+Running as unit: run-p3465-i3748.scope; invocation ID: 71c56df54bb642a29cffb8b6440031b8
+134217728

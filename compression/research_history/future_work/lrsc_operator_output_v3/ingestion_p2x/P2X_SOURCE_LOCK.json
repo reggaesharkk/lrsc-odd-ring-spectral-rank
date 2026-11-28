@@ -1,0 +1,20 @@
+{
+  "stage": "LRSC_V3_P2X_OFFLINE_ZIP_GZIP_CSV_INGESTION_REHEARSAL",
+  "status": "SOURCE_SCHEMA_DRAFT_NOT_FINAL_PREREGISTRATION",
+  "proposed_sources": [
+    {"source_id":"appliance_energy_374", "member":"energydata_complete.csv", "numeric_column":"Appliances", "nested_gzip":false},
+    {"source_id":"bike_hourly_275", "member":"hour.csv", "numeric_column":"cnt", "nested_gzip":false},
+    {"source_id":"metro_traffic_492", "member":"Metro_Interstate_Traffic_Volume.csv.gz", "numeric_column":"traffic_volume", "nested_gzip":true}
+  ],
+  "target": "99-sample float64 stress-mask operator output y, created using P2R after fixed-row ingestion; not original measured series x",
+  "window_size": 99,
+  "windows_per_source": 32,
+  "window_stride": 99,
+  "start_row_indices": [0,99,198,297,396,495,594,693,792,891,990,1089,1188,1287,1386,1485,1584,1683,1782,1881,1980,2079,2178,2277,2376,2475,2574,2673,2772,2871,2970,3069],
+  "invalid_value_policy": "exclude original 99-row slot, keep its index, no replacement; row/column structural errors abort full archive",
+  "limits": {"zip_http_max_bytes":67108864,"zip_total_uncompressed_max_bytes":268435456,"single_member_max_bytes":134217728,"nested_gzip_csv_max_bytes":134217728,"zip_members_max":128,"zip_ratio_max":2000,"max_csv_rows":300000},
+  "absolute_archive_digests_known": false,
+  "real_source_acquisition_approved": false,
+  "frozen_final_preregistration": false,
+  "historical_final_holdouts_authorized": false
+}

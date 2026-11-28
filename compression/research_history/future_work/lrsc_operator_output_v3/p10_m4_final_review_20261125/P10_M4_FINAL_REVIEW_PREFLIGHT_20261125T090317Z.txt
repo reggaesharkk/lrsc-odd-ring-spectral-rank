@@ -1,0 +1,29 @@
+**********************
+PowerShell transcript start
+Start time: 20261125143317
+Username: LAPTOP-QUNAPFMB\Asus
+RunAs User: LAPTOP-QUNAPFMB\Asus
+Configuration Name: 
+Machine: LAPTOP-QUNAPFMB (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_arm64__3k8sg7r9htsxt\dependencies\native\powershell\pwsh.dll -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+& 'D:\2111\future_work\lrsc_operator_output_v3\p10_m4_final_review_20261125\M4_RUN_PREFLIGHT.ps1'
+Process ID: 28592
+PSVersion: 7.6.9
+PSEdition: Core
+GitCommitId: 7.6.9
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+
+
+
+
+
+**********************
+PowerShell transcript end
+End time: 20261125143346
+**********************

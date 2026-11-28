@@ -1,0 +1,310 @@
+{
+  "codec_binaries": {
+    "fpzip_lossless": {
+      "scope": "CLI executable plus directly resolved shared libraries; Python interpreter and OS are excluded.",
+      "unique_runtime_bytes": 5629928,
+      "unique_runtime_files": [
+        {
+          "bytes": 71544,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip",
+          "sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee"
+        },
+        {
+          "bytes": 214152,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1",
+          "sha256": "2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc"
+        },
+        {
+          "bytes": 2699072,
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        },
+        {
+          "bytes": 1788240,
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        },
+        {
+          "bytes": 133776,
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 723144,
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        }
+      ]
+    },
+    "sz3_abs": {
+      "scope": "CLI executable plus directly resolved shared libraries; Python interpreter and OS are excluded.",
+      "unique_runtime_bytes": 7321248,
+      "unique_runtime_files": [
+        {
+          "bytes": 942600,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+          "sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+        },
+        {
+          "bytes": 1034416,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so",
+          "sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b"
+        },
+        {
+          "bytes": 2699072,
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        },
+        {
+          "bytes": 723144,
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 133776,
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 1788240,
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        }
+      ]
+    },
+    "sz3_rel": {
+      "scope": "CLI executable plus directly resolved shared libraries; Python interpreter and OS are excluded.",
+      "unique_runtime_bytes": 7321248,
+      "unique_runtime_files": [
+        {
+          "bytes": 942600,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+          "sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+        },
+        {
+          "bytes": 1034416,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so",
+          "sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b"
+        },
+        {
+          "bytes": 2699072,
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        },
+        {
+          "bytes": 723144,
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 133776,
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 1788240,
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        }
+      ]
+    },
+    "zfp_fixed_accuracy": {
+      "scope": "CLI executable plus directly resolved shared libraries; Python interpreter and OS are excluded.",
+      "unique_runtime_bytes": 2935720,
+      "unique_runtime_files": [
+        {
+          "bytes": 72752,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp",
+          "sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30"
+        },
+        {
+          "bytes": 351584,
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1",
+          "sha256": "081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108"
+        },
+        {
+          "bytes": 723144,
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 1788240,
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        }
+      ]
+    }
+  },
+  "github_repository_changes": false,
+  "historical_evidence_modified": false,
+  "historical_final_holdouts_accessed": false,
+  "host": {
+    "byteorder": "little",
+    "machine": "aarch64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.43",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]"
+  },
+  "input_audit": {
+    "fixture_hashes": {
+      "affine": "68f08fab9671d47db5ba236a88afcd5c54bf404a7be314a390ff99b2ad6c948b",
+      "chirp": "3fff1c0b48045326a1df55d471ed4346907f4ec2b42258b95b5a18a2c2725ef0",
+      "decimal_sensor": "2349ca0426e7c12805ec943b99b5ea92b0e5b29ccbfea1a1f15aabae363c97aa",
+      "large_offset": "ded6368403cf963e6c472518d9f3c16a829c0f8db10ca467f19b0a2b0e5ed831",
+      "near_zero_blocks": "5c812b34f6f887e9ab24ac4134582b93f8ef0251b751590e6dbde2fe2f996d86",
+      "piecewise_linear": "33ab175b9cbf6311aa077e2b0cce1d78c31b5270893ab93c2f0b1d91a7f5346f",
+      "random_walk": "80d7cfaeb50c7147f2b9adf71e7f3c00159578230f3ea9c7b991315c5b89635c",
+      "rough_noise": "22ab447055df931ad2d861d35893d3a4448e8b7bc237f2c67912c2eeaa77d1c9",
+      "single_spike": "9228278b7081113ce462042d6a2d0c5086f7dec399ddd9c650aea3c0cf2e76c8",
+      "smooth_sine": "1b272bef9642999af5150a65743ab604b931a893e4879c92a8e6d0120e05532c",
+      "steps": "cabea3bcdb5c51281ea77c308535f8357767c7fc387849b8ea3ae30b0fde5b2d",
+      "tail2": "566911b5ae9a7f212426d742c2860ca3b4cdc16a3476bcf4c6dded3c0c9f724f",
+      "zero": "b9e4441d2f07bdabc890d642271683007fca1dbb53b340a661ee479c5a03dd6f"
+    },
+    "fixtures_verified": 13,
+    "historical_m2a_evidence_manifests": {
+      "ubuntu": {
+        "status": "PASS",
+        "verified_entries": 16
+      },
+      "windows": {
+        "status": "PASS",
+        "verified_entries": 16
+      }
+    },
+    "m2a_archive_sha256": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+    "m2a_expected_sha256": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+    "m2a_frozen_wire_entries_verified": 2,
+    "m2a_source_manifest_entries_verified": 25,
+    "m2b1_archive_sha256": "3dd9b3b27c420c4b27d3a20e50cf6c2aa67404695520a5b09b7865b96b31b32b",
+    "m2b1_evidence_manifest_entries_verified": 106,
+    "m2b1_expected_sha256": "3dd9b3b27c420c4b27d3a20e50cf6c2aa67404695520a5b09b7865b96b31b32b",
+    "source_manifests_status": "PASS"
+  },
+  "native_build": {
+    "binaries": {
+      "fpzip": {
+        "bytes": 71544,
+        "copy_matches_origin": true,
+        "ldd": "linux-vdso.so.1 (0x0000f763e6d6c000)\n\tlibfpzip.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1 (0x0000f763e6cb0000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f763e6a10000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f763e6840000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000f763e6d30000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f763e6800000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f763e6730000)",
+        "origin_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/bin/fpzip",
+        "origin_sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee",
+        "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip",
+        "sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee"
+      },
+      "sz3": {
+        "bytes": 3137104,
+        "copy_matches_origin": true,
+        "ldd": "linux-vdso.so.1 (0x0000f6a2c884c000)\n\tlibzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000f6a2c84e0000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f6a2c8240000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f6a2c8170000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f6a2c8130000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f6a2c7f60000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000f6a2c8810000)",
+        "origin_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/bin/sz3",
+        "origin_sha256": "7b7d9b59f6117889ac0aafd67ba8126da11cef29de3dfeb11e163978a6c3180a",
+        "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3",
+        "sha256": "7b7d9b59f6117889ac0aafd67ba8126da11cef29de3dfeb11e163978a6c3180a"
+      },
+      "sz3_m2b2_helper": {
+        "bytes": 942600,
+        "copy_matches_origin": true,
+        "ldd": "linux-vdso.so.1 (0x0000f718cd669000)\n\tlibzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000f718cd460000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f718cd1c0000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f718cd0f0000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f718cd0b0000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f718ccee0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000f718cd620000)",
+        "origin_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/bin/sz3_m2b2_helper",
+        "origin_sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d",
+        "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+        "sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+      },
+      "zfp": {
+        "bytes": 72752,
+        "copy_matches_origin": true,
+        "ldd": "linux-vdso.so.1 (0x0000ff1879dec000)\n\tlibzfp.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1 (0x0000ff1879d10000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000ff1879c40000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000ff1879a70000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000ff1879db0000)",
+        "origin_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/bin/zfp",
+        "origin_sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30",
+        "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp",
+        "sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30"
+      }
+    },
+    "build": {
+      "CFLAGS": "-O3 -DNDEBUG",
+      "CXXFLAGS": "-O3 -DNDEBUG",
+      "fast_math": false,
+      "fpzip_cmake_policy_version_minimum": "3.5",
+      "max_parallel_jobs": 1,
+      "openmp": false,
+      "sz3_helper_compile_command": "g++ -std=c++17 -O3 -DNDEBUG -I/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/include /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/sz3_m2b2_helper.cpp -L/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib -Wl,-rpath,/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib -lzstd -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/bin/sz3_m2b2_helper",
+      "threads": 1,
+      "type": "Release",
+      "zfp_with_openmp": false
+    },
+    "compiler": {
+      "cmake": "cmake version 4.2.3",
+      "g++": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+      "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+    },
+    "custom_wrappers": {
+      "sz3_m2b2_helper": {
+        "compile_command": "g++ -std=c++17 -O3 -DNDEBUG -I/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/include /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/sz3_m2b2_helper.cpp -L/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib -Wl,-rpath,/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib -lzstd -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/bin/sz3_m2b2_helper",
+        "purpose": "Call the pinned SZ3 public API for full-series ABS/REL streams; use SZ3::SZ_compress allocation based on SZ_compress_size_bound to avoid the upstream CLI 2x-input output buffer limit.",
+        "source_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/sz3_m2b2_helper.cpp",
+        "source_sha256": "1e1f8d541a28e5091db1e99025d250e638426110b17f34a3a1128043521e2bc9"
+      }
+    },
+    "machine": "aarch64",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.43",
+    "sources": {
+      "fpzip": {
+        "commit": "4a539c06d98b1c029b08324a086d4b75689a2b72",
+        "tag": "1.3.0",
+        "url": "https://github.com/LLNL/fpzip.git",
+        "working_tree_clean": true
+      },
+      "sz3": {
+        "commit": "0ebe6fa26b0aa2e274d13b78df81a81e2db1b268",
+        "tag": "v3.3.2",
+        "url": "https://github.com/szcompressor/SZ3.git",
+        "working_tree_clean": true
+      },
+      "zfp": {
+        "commit": "f40868a6a1c190c802e7d8b5987064f044bf7812",
+        "tag": "1.0.1",
+        "url": "https://github.com/LLNL/zfp.git",
+        "working_tree_clean": true
+      }
+    }
+  },
+  "p10_frozen": false,
+  "post_run_recovery": {
+    "action": "Use the same pinned SZ3 public API wrapper and its official allocating compression call; candidate errors and final independent decode are recorded.",
+    "cause": "SZ3 v3.3.2 CLI allocates 2 * input_bytes for compressed output; SZ_compress_size_bound exceeds this for N=258 and the CLI throws 'The buffer for compressed data is not large enough.' before compression.",
+    "first_pass_failed_rows_preserved": 20,
+    "recovered_rows": 20
+  },
+  "prospective_dataset_downloads": false,
+  "run_status": "COMPLETED",
+  "run_timestamp_utc": "2026-11-24T15:32:16Z",
+  "sz3_api_uniformization": {
+    "all_series_and_thresholds_use_same_helper": true,
+    "rows_rerun": 260,
+    "upstream_cli_limitation_recorded": true
+  },
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "uci_acquisition": false,
+  "windows_inventory_observed": {
+    "native_codec_commands": "ZFP/SZ3/FPZIP/Zstandard/Blosc2 not found",
+    "numpy": "2.5.3",
+    "python": "3.12.10 ARM64",
+    "scipy": "1.18.1"
+  },
+  "wsl_inventory_observed": {
+    "blosc2": "not installed; M2b1 evidence retained without rerun",
+    "fpzip": "source build recorded above",
+    "machine": "aarch64",
+    "numpy": "2.3.5",
+    "os": "Ubuntu 26.04.1 LTS",
+    "python": "3.14.4",
+    "scipy": "not installed",
+    "sz3": "v3.3.2 official public API helper for all 260 ABS/REL rows; upstream CLI limitation documented.",
+    "zfp": "source build recorded above",
+    "zstandard_runtime": "1.5.7+dfsg-3"
+  }
+}

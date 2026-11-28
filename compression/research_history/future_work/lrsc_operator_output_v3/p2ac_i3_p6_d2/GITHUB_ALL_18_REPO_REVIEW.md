@@ -1,0 +1,28 @@
+# LRSC D2 — GitHub portfolio source-triage, 2026-11-23
+
+**Scope:** 18 repositories returned by the connected GitHub account. Read the default-branch README of **all 18** and selected relevant technical sources in LRSC odd-ring theorem, SharkByte, The Reggae Shark Protocol, and IntentSeal. This is a **repository-level triage, not a line-by-line audit of every file or commit**. All operations were read-only. No repository, branch, or PR was modified.
+
+| Repository | Relevance to LRSC | Concrete transferable concept / caution |
+|---|---|---|
+| [lrsc-odd-ring-spectral-rank](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank) | **Highest: scientific source** | Use the precise v1.2 / supplements and finite K11 certificate when defining target class and channels. **K11 is a single fixed mathematical benchmark, not a general compression factor.** |
+| [SharkByte](https://github.com/reggaesharkk/SharkByte) | **High: engineering** | Reuse ideas from independently reconstructed numerical certificates, exact bit records, bounded sparse support and evidence-ledgers. Its cumulative error lemma applies to signed permutations, **not automatically to rounded LRSC cosine channels.** |
+| [IntentSeal](https://github.com/reggaesharkk/intentseal) | **High: provenance** | Distinguish reproducibility from publication authority, and use structured proposition/evidence/dependency ledgers. Demonstrator 001 is **theta=0.07 / K14**, different from P5's **theta=0.08 / K11** experiment; never silently mix these models. |
+| [The-Reggae-Shark-Protocol](https://github.com/reggaesharkk/The-Reggae-Shark-Protocol) | **Medium/high: protocol** | Canonical evidence hashes and signed chain design. Its `LRSCCompressor` is a scoped projection/perturbation demonstration, **not** a validated small-file compressor or direct replacement for P6 streams. |
+| [navier-stokes-bridge-audit](https://github.com/reggaesharkk/navier-stokes-bridge-audit) | **Medium: numerical methods** | Independent finite Fourier and interval diagnostics; useful to separate a mathematical inequality from a verified numerical path. Not directly a codec. |
+| [riemann-bandwidth1-verification](https://github.com/reggaesharkk/riemann-bandwidth1-verification) | Medium: exact verification | Exact integer/interval review and explicit unresolved proof obligations. No relevant production compression encoder identified from README. |
+| [riemann-bandwidth1-frontier-audit](https://github.com/reggaesharkk/riemann-bandwidth1-frontier-audit) | Low/medium: scientific audit | Finite-certificate epistemic discipline. Not a compression backend. |
+| [physics-v1-dynamical-sector](https://github.com/reggaesharkk/physics-v1-dynamical-sector) | Low/medium | Numerical dynamical verification patterns; no direct codec implementation identified. |
+| [theory-of-bounded-existence](https://github.com/reggaesharkk/theory-of-bounded-existence) | Low/medium | Source-provenance and finite formal checks; some README references to LRSC are external mathematical context, not verified compression gains. |
+| [sharklang-v2.4.2-release](https://github.com/reggaesharkk/sharklang-v2.4.2-release) | Medium: release control | Release manifest/CI checks and gated network policy. Adds little to compressed-size experiments; no need for API keys. |
+| [sharklang-evidence-desk](https://github.com/reggaesharkk/sharklang-evidence-desk) | Medium: presentation | Evidence desk could later display codec audit verdicts; optional Gemini explanations do not validate bytes. |
+| [strength-interventional-retention-profile](https://github.com/reggaesharkk/strength-interventional-retention-profile) | Medium: numerical caution | Documents unresolved cross-platform trajectory divergence. Do not infer identical math from tests alone. |
+| [STRENGTH-B3-Interceptor-Core](https://github.com/reggaesharkk/STRENGTH-B3-Interceptor-Core) | Low | Static challenge configuration; no deployable model/interceptor to integrate. |
+| [strength-intent-ns-lean](https://github.com/reggaesharkk/strength-intent-ns-lean) | Low | Experimental recurrent forward step; not a trained compressor. |
+| [psi-self-modeling-benchmark](https://github.com/reggaesharkk/psi-self-modeling-benchmark) | Low | Self-modeling benchmark, provenance caution; unrelated data domain. |
+| [self-referential-processing-designlab](https://github.com/reggaesharkk/self-referential-processing-designlab) | Low | LLM design and frozen report; no direct numerical compression mechanism. |
+| [Reggae-shark-universe-](https://github.com/reggaesharkk/Reggae-shark-universe-) | Directory | Links the independent research strands and provides portfolio evidence norms. |
+| [reggaesharkk](https://github.com/reggaesharkk/reggaesharkk) | Profile | Research index; no codec. |
+
+**Triage decision:** Do not copy an existing `LRSCCompressor` from a different research API into the P6 binary format or treat the 11/99 fixed witness as a universal stream-size compression result. The concrete steps that can help are (i) strict model/target matching from LRSC theorem and finite certificate, (ii) independently checked complete bitstreams and cumulative error budgets from SharkByte's verified subset, and (iii) externally anchored research-claim manifests from IntentSeal/Reggae Shark Protocol at publication time.
+
+**Rights/version note:** Several repositories explicitly distinguish newer all-rights-reserved material from older licensed content. This audit only *reads* the repositories, links to them, and describes transferable ideas; it does not redistribute their source code. Reuse requires checking each source's current license/version before incorporation into a public release.

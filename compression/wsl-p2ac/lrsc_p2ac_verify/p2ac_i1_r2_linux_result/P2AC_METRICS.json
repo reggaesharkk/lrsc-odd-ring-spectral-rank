@@ -1,0 +1,60 @@
+{
+  "allocated_slots": 96,
+  "eligible_slots": 95,
+  "excluded_slots": 1,
+  "independent_decoder_implementation": "NOT_CERTIFIED",
+  "per_source": {
+    "appliance_energy_374": {
+      "allocated_slots": 32,
+      "eligible_slots": 32,
+      "excluded_slots": 0,
+      "losses": 0,
+      "paired_saved_bytes": 416,
+      "ties": 0,
+      "wins": 32
+    },
+    "bike_hourly_275": {
+      "allocated_slots": 32,
+      "eligible_slots": 31,
+      "excluded_slots": 1,
+      "losses": 0,
+      "paired_saved_bytes": 76,
+      "ties": 9,
+      "wins": 22
+    },
+    "metro_traffic_492": {
+      "allocated_slots": 32,
+      "eligible_slots": 32,
+      "excluded_slots": 0,
+      "losses": 0,
+      "paired_saved_bytes": 77,
+      "ties": 9,
+      "wins": 23
+    }
+  },
+  "primary_saved_bytes": 569,
+  "primary_saved_fraction_of_baseline": 0.16435586366262275,
+  "scope": "artificial deterministic fixtures, no scientific generalization",
+  "selection_overhead": "NOT_INCLUDED; requires separate preregistered protocol accounting",
+  "serialized_bytes_by_method": {
+    "dense_fp16_zlib": 3462,
+    "dense_fp16_zstd": 4017,
+    "generic_identity_sparse": 6035,
+    "generic_support_matched": 26246,
+    "p2m_frozen": 2893,
+    "raw_fp32": 38950,
+    "raw_fp64": 76570
+  },
+  "status": "P2AC_SYNTHETIC_DESCRIPTIVE_NOT_FINAL",
+  "streams": 665,
+  "zero_target_strata": {
+    "false": {
+      "savings": 153,
+      "slots": 63
+    },
+    "true": {
+      "savings": 416,
+      "slots": 32
+    }
+  }
+}

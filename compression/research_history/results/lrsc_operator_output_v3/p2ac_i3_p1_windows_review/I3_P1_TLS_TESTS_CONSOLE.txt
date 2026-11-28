@@ -1,0 +1,27 @@
+test_01_verified_local_tls_get (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_01_verified_local_tls_get) ... ok
+test_02_valid_sha256_of_received_bytes (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_02_valid_sha256_of_received_bytes) ... ok
+test_03_wrong_hostname_cert_fails (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_03_wrong_hostname_cert_fails) ... ok
+test_04_expired_cert_fails (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_04_expired_cert_fails) ... ok
+test_05_untrusted_ca_fails (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_05_untrusted_ca_fails) ... ok
+test_06_redirect_rejected_no_follow (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_06_redirect_rejected_no_follow) ... ok
+test_07_location_even_on_200_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_07_location_even_on_200_rejected) ... ok
+test_08_content_encoding_gzip_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_08_content_encoding_gzip_rejected) ... ok
+test_09_duplicate_length_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_09_duplicate_length_rejected) ... ok
+test_10_te_cl_conflict_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_10_te_cl_conflict_rejected) ... ok
+test_11_partial_body_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_11_partial_body_rejected) ... ok
+test_12_body_stall_times_out (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_12_body_stall_times_out) ... ok
+test_13_chunked_body_accepted (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_13_chunked_body_accepted) ... ok
+test_14_missing_optional_headers_accepted (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_14_missing_optional_headers_accepted) ... ok
+test_15_body_cap_enforced (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_15_body_cap_enforced) ... ok
+test_16_empty_body_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_16_empty_body_rejected) ... ok
+test_17_wrong_mime_rejected (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_17_wrong_mime_rejected) ... ok
+test_18_proxy_env_ignored_by_direct_socket (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_18_proxy_env_ignored_by_direct_socket) ... ok
+test_19_original_acquire_live_stays_disabled (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_19_original_acquire_live_stays_disabled) ... ok
+test_20_reject_private_numeric_target (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_20_reject_private_numeric_target) ... ok
+test_21_reject_unknown_source (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_21_reject_unknown_source) ... ok
+test_22_test_socket_rejects_unexpected_egress (test_i3_p1_local_tls.LoopbackTLSIntegrationTests.test_22_test_socket_rejects_unexpected_egress) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.143s
+
+OK

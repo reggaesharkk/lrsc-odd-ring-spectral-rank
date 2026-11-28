@@ -1,0 +1,59 @@
+[
+  {
+    "body_length": 7728,
+    "csv_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+    "excluded_slots": 0,
+    "headers": {
+      "declared_encoding": null,
+      "declared_length": 7728,
+      "declared_mime": null,
+      "transfer_encoding": null
+    },
+    "live_network_used": false,
+    "member_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+    "origin": "INJECTED_TEST_RESPONSE_ONLY",
+    "preregistration_frozen": false,
+    "sha256": "fbfac478d2e272300fc78973c4f2a278345a3f3e4edfc17cd479d4e1dc7cca9a",
+    "source_id": "appliance_energy_374",
+    "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+    "valid_slots": 32
+  },
+  {
+    "body_length": 9909,
+    "csv_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+    "excluded_slots": 1,
+    "headers": {
+      "declared_encoding": null,
+      "declared_length": 9909,
+      "declared_mime": null,
+      "transfer_encoding": null
+    },
+    "live_network_used": false,
+    "member_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+    "origin": "INJECTED_TEST_RESPONSE_ONLY",
+    "preregistration_frozen": false,
+    "sha256": "9ba09d5bd2587eaffb0a987a96caaf7efd47274bda5dc7c5f87ea3841da68eed",
+    "source_id": "bike_hourly_275",
+    "url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+    "valid_slots": 31
+  },
+  {
+    "body_length": 6960,
+    "csv_sha256": "7129abf79c3a1b0639f5fd74cf768cf988abbf23f91f79ff5ab8c48ae6a49eec",
+    "excluded_slots": 0,
+    "headers": {
+      "declared_encoding": null,
+      "declared_length": 6960,
+      "declared_mime": null,
+      "transfer_encoding": null
+    },
+    "live_network_used": false,
+    "member_sha256": "87b27395d1035e92d20ee98a9751783b278685d2247f74a1988cf3554cb9781c",
+    "origin": "INJECTED_TEST_RESPONSE_ONLY",
+    "preregistration_frozen": false,
+    "sha256": "c99ddb477aebbbbd2b4f50f09eee09ab3a5159f751cece547d611ddf7272c4e3",
+    "source_id": "metro_traffic_492",
+    "url": "https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip",
+    "valid_slots": 32
+  }
+]

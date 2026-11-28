@@ -1,0 +1,29 @@
+﻿{
+    "status":  "P2D_ANALYTICAL_MATCHED_GEOMETRY",
+    "development_cases_checked":  64,
+    "final_cases_evaluated":  0,
+    "actual_matched_control_generated":  false,
+    "identity":  "run_bytes = 13 + 2*support + 2*runs",
+    "fixed_width_coefficient_bytes":  2,
+    "families":  [
+                     {
+                         "Family":  "lrsc_sparse",
+                         "Cases":  32,
+                         "Coefficients":  549,
+                         "Runs":  160,
+                         "IndexBytes":  2063,
+                         "RunBytes":  1834
+                     },
+                     {
+                         "Family":  "generic_sparse",
+                         "Cases":  32,
+                         "Coefficients":  549,
+                         "Runs":  433,
+                         "IndexBytes":  2063,
+                         "RunBytes":  2380
+                     }
+                 ],
+    "result":  "Same support and run counts imply identical serialized size.",
+    "limitation":  "This is an exact byte-cost counterfactual, not an empirical test of independently generated clustered signals or their reconstruction errors.",
+    "candidate_frozen":  false
+}

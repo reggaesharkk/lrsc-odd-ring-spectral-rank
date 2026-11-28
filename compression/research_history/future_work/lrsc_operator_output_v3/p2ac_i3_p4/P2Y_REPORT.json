@@ -1,0 +1,75 @@
+{
+  "all_method_streams": 665,
+  "archive_get_attempts": 0,
+  "by_source": {
+    "appliance_energy_374": {
+      "excluded": 0,
+      "losses": 0,
+      "paired_saved_bytes": 416,
+      "ties": 0,
+      "valid": 32,
+      "wins": 32
+    },
+    "bike_hourly_275": {
+      "excluded": 1,
+      "losses": 0,
+      "paired_saved_bytes": 76,
+      "ties": 9,
+      "valid": 31,
+      "wins": 22
+    },
+    "metro_traffic_492": {
+      "excluded": 0,
+      "losses": 0,
+      "paired_saved_bytes": 77,
+      "ties": 9,
+      "valid": 32,
+      "wins": 23
+    }
+  },
+  "candidate_frozen": false,
+  "corruption_rejections": 665,
+  "excluded": 1,
+  "final_holdouts_evaluated": 0,
+  "final_preregistration_frozen": false,
+  "method_bytes": {
+    "dense_fp16_zlib": 3462,
+    "dense_fp16_zstd": 4017,
+    "generic_identity_sparse": 6035,
+    "generic_support_matched": 26246,
+    "p2m_frozen": 2893,
+    "raw_fp32": 38950,
+    "raw_fp64": 76570
+  },
+  "mock_slots": 96,
+  "next_gate": "P2Z unified frozen-slot semantics + complete end-to-end transport/analysis implementation review before separately authorized acquisition",
+  "original_observations_accessed": false,
+  "p2q_locked_source_files": "10/10",
+  "p2r_manifest_verified": "8/8",
+  "p2t_independent_evaluator_byte_identical_streams": "665/665",
+  "p2t_manifest_verified": "9/9",
+  "p2x_manifest_verified": "9/9",
+  "parser_semantic_differences_blocking_final_freeze": [
+    "P2X parses numeric -999 as finite; P2R read_column currently treats -999 as missing",
+    "P2X records short/trailing unavailable fixed windows as excluded; P2R fixed_slots raises on insufficient rows",
+    "P2X allows ZIP bodies up to 64 MiB, while the old P2R archive extractor caps at 50,000,000 bytes",
+    "P2X allows expanded CSV up to 128 MiB; the old P2R extractor caps it at 100,000,000 bytes",
+    "P2X independently parses strict CSV; future final runner should consume only P2X decoded slots then call frozen P2R make_target"
+  ],
+  "primary_paired_saved_bytes": 569,
+  "prospective_data_downloaded": false,
+  "reserved_final_holdouts_touched": false,
+  "runtime_versions": {
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "zstandard": {
+      "backend": "python-zstandard",
+      "version": "0.25.0"
+    }
+  },
+  "source_data_type": "100% locally generated deterministic mock CSV archives",
+  "status": "P2Y_OFFLINE_INTEGRATED_95_VALID_1_EXCLUDED_NOT_FINAL",
+  "unit_tests": "25/25",
+  "valid": 95
+}

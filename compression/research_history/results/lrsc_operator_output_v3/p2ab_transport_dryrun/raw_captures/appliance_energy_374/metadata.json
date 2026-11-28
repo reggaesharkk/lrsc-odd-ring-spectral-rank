@@ -1,0 +1,21 @@
+{
+  "archive_sha256": "e96c71a8414030f367e811e6a71ef8c906fd029828d0a4503c3bfe9362558854",
+  "body_bytes": 7728,
+  "content_length_declared": null,
+  "content_type_declared": null,
+  "csv_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+  "declared_url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+  "durable_source_download_certified": false,
+  "excluded_slots": 0,
+  "http_status_simulated": 200,
+  "member_name": "energydata_complete.csv",
+  "member_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+  "network_requests": 0,
+  "observed_url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+  "p2ab_new_excluded_slots": 0,
+  "policy_version": "P2AB_DOMAIN_POLICY_DRAFT_v1",
+  "provenance_class": "ARTIFICIAL_INJECTED_BYTES_NOT_UCI_OBSERVATIONS",
+  "server_authenticity_verified": false,
+  "source_id": "appliance_energy_374",
+  "valid_slots": 32
+}

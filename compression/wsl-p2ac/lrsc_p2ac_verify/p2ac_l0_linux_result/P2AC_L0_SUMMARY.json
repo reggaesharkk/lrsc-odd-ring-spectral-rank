@@ -1,0 +1,47 @@
+{
+  "historical_holdouts_read": false,
+  "limits": [
+    "Linux uses frozen shared encoder/decoder algorithms, not independent reimplementation",
+    "P2Y fixture data are artificial, not fresh real-world measurements",
+    "Matching package versions do not establish matching native library builds",
+    "This does not implement real bounded HTTPS acquisition or final preregistration"
+  ],
+  "linux_corruption_rejections": 665,
+  "linux_excluded": 1,
+  "linux_method_bytes": {
+    "dense_fp16_zlib": 3462,
+    "dense_fp16_zstd": 4017,
+    "generic_identity_sparse": 6035,
+    "generic_support_matched": 26246,
+    "p2m_frozen": 2893,
+    "raw_fp32": 38950,
+    "raw_fp64": 76570
+  },
+  "linux_slots": 96,
+  "linux_streams_encoded_decoded": 665,
+  "linux_valid": 95,
+  "p2ab_manifest_verified": 20,
+  "p2q_pinned_source_files_verified": 10,
+  "p2y_manifest_verified": 12,
+  "preregistration_frozen": false,
+  "production_ready": false,
+  "prospective_network_requests": 0,
+  "reference": "P2Y Windows archival synthetic fixtures only",
+  "runtime": {
+    "numpy": "2.5.5",
+    "python": "3.12.10",
+    "zstandard": "0.25.0"
+  },
+  "status": "CROSS_PLATFORM_665_STREAMS_MATCH",
+  "windows_665_rows_verified": 665,
+  "windows_linux_record_differences": 0,
+  "windows_method_bytes": {
+    "dense_fp16_zlib": 3462,
+    "dense_fp16_zstd": 4017,
+    "generic_identity_sparse": 6035,
+    "generic_support_matched": 26246,
+    "p2m_frozen": 2893,
+    "raw_fp32": 38950,
+    "raw_fp64": 76570
+  }
+}

@@ -1,0 +1,3344 @@
+{
+  "classical_run": {
+    "ablation_rows": 20,
+    "block_size": 256,
+    "blosc2_rpc_totals": {
+      "codec_calls": {
+        "compress": 5420,
+        "decompress": 6698
+      },
+      "codec_seconds": {
+        "compress": 0.8039020830001569,
+        "decompress": 0.06184132299985379
+      }
+    },
+    "criteria": [
+      "joint_relL2_and_range_normalized_Linf",
+      "relL2_only"
+    ],
+    "elapsed_seconds": 37.3026272000061,
+    "failed": 0,
+    "methods": [
+      "affine",
+      "affine_outer_zstd",
+      "sparse_curvature",
+      "sparse_curvature_outer_zstd",
+      "dct",
+      "dct_outer_zstd",
+      "dst",
+      "dst_outer_zstd",
+      "constant_near_constant",
+      "constant_near_constant_outer_zstd",
+      "piecewise_linear",
+      "piecewise_linear_outer_zstd",
+      "dense_shuffle_zstd",
+      "dense_shuffle_zstd_outer_zstd",
+      "lossless_zstd",
+      "lossless_zstd_outer_zstd",
+      "selector_A",
+      "selector_B",
+      "selector_C",
+      "selector_D"
+    ],
+    "passed": 400,
+    "rows": 400,
+    "selector_envelope_bytes": 13,
+    "series": 10,
+    "status": "PASS",
+    "timing_note": "Windows wall times for M2b1 calls include cross-process Windows-to-WSL RPC; exact Blosc2 worker CPU times are recorded separately.",
+    "windows_numpy": "2.5.3",
+    "windows_python": "3.12.10",
+    "windows_scipy": "1.18.1",
+    "wsl_blosc2": {
+      "blosc2": "4.3.3",
+      "numpy": "2.3.5",
+      "ok": true,
+      "platform": "linux",
+      "python": "3.14.4",
+      "roundtrip_check": "worker provides Blosc2 compress/decompress using this interpreter"
+    }
+  },
+  "counts": {
+    "classical_and_selector_cases": 400,
+    "failed_cases": 0,
+    "matched_ablation_rows": 20,
+    "native_full_series_cases": 80,
+    "passed_cases": 480,
+    "regime_blocks": 58,
+    "series": 10,
+    "stream_files_independently_hash_verified": 480,
+    "total_cases": 480
+  },
+  "independent_stream_integrity": {
+    "failures": [],
+    "status": "PASS",
+    "stream_files_checked": 480
+  },
+  "inputs": {
+    "series_prefixes": [
+      {
+        "binary64_le_bytes": 14256,
+        "binary64_le_sha256": "2aebf021fc4b49b6641a35a2f568ea8d88b9e0db923e804f4aff000d6c135390",
+        "column": "DAX",
+        "maximum": 5407.93,
+        "mean": 2392.8750561167226,
+        "minimum": 1402.34,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/european_stock_indices__DAX.f64",
+        "samples": 1782,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1783
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1782
+        ],
+        "series_id": "european_stock_indices__DAX",
+        "source_file": "EuStockMarkets.csv",
+        "source_file_sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+        "source_id": "european_stock_indices",
+        "window_count": 18,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "2836e630011c2991f601afb46f84e299c1ed5ff4f107af27942b4be94c6b91ee",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "4fe0345bbb930710d9c0bbe5352bdae81f0426024ce00b9246e569f6c432576b",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "9444e350c8e762010467769eb53e30290e78a0924c7feb594ebd916242a94a2e",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "29f16a16ac68da9af4f295361b8ad3b637402fd286469ec9a551e136fa8600b9",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "616e1ea14dbd27d208cc86bcc8755f5fbd48ba4e646e75c9d94a272b2b053b87",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d346db33cdbc7b9ad5df0d8b7d7ee44773696187ff2444a68d98064ef6b8e0a5",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "4aac4ef369ee0b9b23e12a03390e4947ae1f904b3b29b7670bda79c0c7c156f1",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "65ff6cef077ebd2cddbf1cdf870943373cc79fc810ac1dbf765692a6baff60c4",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "deecf78537b36f2764ab60cc5f1de18011e2f924bdd0423e2ca1d374f4893917",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b3db5583498f842d78cbf3ce473b7d0d0d77cdbac4b7b0b4c2dd977e35179302",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d591f82b3389994996dc638b67f5d7e4f91e3ce0a9c64b36732944858b14960e",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "872e8ea16fbcb9f24e21b584091f9d378ea93232137c770182dc3ae9e079fa1e",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "2e340822f9a4f109a69cd70ae3ef0b27e417a6121648a861c9700a221cf3538a",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "e6d97dedde6c90a701b4dd2a52feacbbe51e37243f2f49513105908dbac93d5b",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "87ed15e7fe8653ee5385ff4d295ae7fb8077671367ae5ed45a9f69cc27f18dde",
+            "csv_line_end_inclusive_1based": 1486,
+            "csv_line_start_1based": 1388,
+            "data_row_end_exclusive_0based": 1485,
+            "data_row_start_0based": 1386,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "7299794e383cadfe0c3b19a72ab3f3de54bcb4c0661236def2836bd4e52c73da",
+            "csv_line_end_inclusive_1based": 1585,
+            "csv_line_start_1based": 1487,
+            "data_row_end_exclusive_0based": 1584,
+            "data_row_start_0based": 1485,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "47bbd2bc4824b59e6fa548ca44f9b36a8f97e67261cc2df201951fee82b6e6c8",
+            "csv_line_end_inclusive_1based": 1684,
+            "csv_line_start_1based": 1586,
+            "data_row_end_exclusive_0based": 1683,
+            "data_row_start_0based": 1584,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "65f9a4a5a13df2035d841ad9691256e7649fe755a333ec5548f9dd5655e7a602",
+            "csv_line_end_inclusive_1based": 1783,
+            "csv_line_start_1based": 1685,
+            "data_row_end_exclusive_0based": 1782,
+            "data_row_start_0based": 1683,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 14256,
+        "binary64_le_sha256": "c2400eefaa644f38f169b270e38930f58b4592d636a8ed9b1a08e5ee23a62b04",
+        "column": "SMI",
+        "maximum": 7827.7,
+        "mean": 3182.953703703704,
+        "minimum": 1587.4,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/european_stock_indices__SMI.f64",
+        "samples": 1782,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1783
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1782
+        ],
+        "series_id": "european_stock_indices__SMI",
+        "source_file": "EuStockMarkets.csv",
+        "source_file_sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+        "source_id": "european_stock_indices",
+        "window_count": 18,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "3a2c078e767dbbb4d566cd8a506fc4b48201569e439e6e248de3284975374fe1",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "a60b3f4a41cf465d8ecbf5603f30aaf1e55fbd8ca0e6152976289fc1b174e521",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "27a959c5aa50a4a7e250ba8a3f2e2035698f89ac08e2951f4a78ec082766b78b",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "55a04695ae9f288e04f16956a4966937ba5bb21df000d0ebf4879ad2b48fe29e",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "711e7fa309b9b80f0ce56dd4eca36ff2b52ab2b4e7228952bd1acdc60a3d8814",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "141d6acb8206009e34e6e7e11fe0d50b47768142c376c9fd96651de7f9bc7706",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0e478afb915cf8dac62d69f1a49d5c11f75f4d17e39a5a8150802e581881ca67",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b58203d69e9cd97dd7638d83718998c63320a90fcbaacbe23d8b9119edefa9b1",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "ae4b3f91caf24303b9dc77328dff48d27163d277f5cc06e4531de81ec2fdbefb",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "7f3865f928f5c437da50dc408602d0ab5bf56b570fabb651c27056ba064b7904",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "cfb2a508a35c5ce4ce8bbe0dc041b8cac4587c3d7743d543581bba757f7d279e",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "1d9f8dada3717768ca8eb6a5d0568970d4b7bc20c027968bb7a21d886b8bffb1",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "1eb7ab81233d8e790174d4d347f26ff58f94b4fbecbb2bb056503f4db1b7bb28",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "c7a94d28acd31e99f009a88c7a6f88e94815c2b8ffc97af7595152e069560d94",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "7693a4b7fcddf6fee4266bb23a263536ec82e368088138b0fbf353b825e891b7",
+            "csv_line_end_inclusive_1based": 1486,
+            "csv_line_start_1based": 1388,
+            "data_row_end_exclusive_0based": 1485,
+            "data_row_start_0based": 1386,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "e96d06344463ab0239d97a105238bfde85a0ff586bbcb0c32f1e9c04061b9435",
+            "csv_line_end_inclusive_1based": 1585,
+            "csv_line_start_1based": 1487,
+            "data_row_end_exclusive_0based": 1584,
+            "data_row_start_0based": 1485,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "a1bb8890447c9dce509401bcd3004e5e2cbb4dac8ae99af3fef1ee3bfc17060a",
+            "csv_line_end_inclusive_1based": 1684,
+            "csv_line_start_1based": 1586,
+            "data_row_end_exclusive_0based": 1683,
+            "data_row_start_0based": 1584,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "669b9f6318e9e235bf6d43304cb9e7471078770c948135336058267ffb78bf3c",
+            "csv_line_end_inclusive_1based": 1783,
+            "csv_line_start_1based": 1685,
+            "data_row_end_exclusive_0based": 1782,
+            "data_row_start_0based": 1683,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 14256,
+        "binary64_le_sha256": "8a98a0a312affa6cb7e9a35d0dbb18ed2bdd8e79a398c72c321afa57adda1ba5",
+        "column": "CAC",
+        "maximum": 3986.8,
+        "mean": 2145.7009539842875,
+        "minimum": 1611.0,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/european_stock_indices__CAC.f64",
+        "samples": 1782,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1783
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1782
+        ],
+        "series_id": "european_stock_indices__CAC",
+        "source_file": "EuStockMarkets.csv",
+        "source_file_sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+        "source_id": "european_stock_indices",
+        "window_count": 18,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "9812738c765ef6c1c4290c541d5d08fdb2cd2cc2b68e0accab84306fd690ad88",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b76544176aaf023b787b39470e105ec2c85e2143128eda6d37be71abde9bbd8d",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b5767f1b25fe3e810d0b6070c8d9552070cd9ea13e09a89c0bb9901a62ff5b56",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b513b73997b6d99827fe510b2dddf1d916a2c74433a9ec006976c0e47cd2e3ae",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "9f0c5571951ff69274f5fb7c7a7824e844f032cd169b96507a37a8b9adb02080",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "8c0a9fc61a7c822ffbe8f455d39b83264c30838148e39a0287e1ce8c81f9d4b0",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "3ffab1b223facc93130414e6b0213d643cf0851755967b942f1063fcaa80f639",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "213838cacdbcac903d1c8461773a1940ae1aedecab5a9c33b9b51c47e8fd9f3e",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "2dbf27034262b2eaaddd88a2b71d17601196376476428d5f7a6a6dce98cd077f",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "8edfa27060d815d8963fb3dc6a14a0c50701a4b67a24ea61e0f05f4fa4b2fbbb",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "7dfa17ca9bca482266ceee06a2b5d81301a0d32e78938895acb50d928810b4f2",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f808e42aa7cd10a7001ef1fff1c59d6a7cbe6996ab9925203af0e2f20fa0a949",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "392ac18819b19a835e1be1cb68907411dac3981cbbb97c08bcecad4a20147268",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "aef008470f78e1deaf569801a73e30c844e6e45df4fbf1f3c62c8fd7b45ff75c",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b7bbba28d1c32c2520ede66041de596d51988137cf4f981226107a136377dfa6",
+            "csv_line_end_inclusive_1based": 1486,
+            "csv_line_start_1based": 1388,
+            "data_row_end_exclusive_0based": 1485,
+            "data_row_start_0based": 1386,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "98fb28ad4ea45666cd6af52159b8a8ad0c579300cc782bbcf92a78ad2b99365a",
+            "csv_line_end_inclusive_1based": 1585,
+            "csv_line_start_1based": 1487,
+            "data_row_end_exclusive_0based": 1584,
+            "data_row_start_0based": 1485,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "bc7ca8c4aa7317d023ed2aeeffed85e7142a8a8ad11306b35ede574cbbd29a54",
+            "csv_line_end_inclusive_1based": 1684,
+            "csv_line_start_1based": 1586,
+            "data_row_end_exclusive_0based": 1683,
+            "data_row_start_0based": 1584,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "74e4336144e2d3e31e212a2d1d46dc0e2f711268428a7d26e273f8e20ca9367b",
+            "csv_line_end_inclusive_1based": 1783,
+            "csv_line_start_1based": 1685,
+            "data_row_end_exclusive_0based": 1782,
+            "data_row_start_0based": 1683,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 14256,
+        "binary64_le_sha256": "d6987f7fd27260803e739d64788f19fcba09ffe44713a6425ff5d97564e43060",
+        "column": "FTSE",
+        "maximum": 6105.8,
+        "mean": 3464.3327160493827,
+        "minimum": 2281.0,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/european_stock_indices__FTSE.f64",
+        "samples": 1782,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1783
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1782
+        ],
+        "series_id": "european_stock_indices__FTSE",
+        "source_file": "EuStockMarkets.csv",
+        "source_file_sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+        "source_id": "european_stock_indices",
+        "window_count": 18,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "0515dd7654242dbe76618fdf6ccea9c0493a0fad74f7e84d4391903ff8235e35",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f9ad31e0a972b471aebb7a16215c5351ff7a6c641f6fc63af472ef9e93750ed4",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "7307e135abe076915124796f77dbd8fa7c944b2be2d4512c0a7de82e272a3fe2",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "612e38ec178a48871a04877f9a93e16631d96ea82d04929be7aee98ee39017c0",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b4c2c728d3500b0facbf45fbe8bb199b1062375ee5c8cf00f18924bb5691175d",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d3b48ed216b9df85cca1971bc4609aa02ad12a334b09ff293faa7e01307ebbe4",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "06a696cd874224e761d545c7587c92571ba6945fd8fea4082c942ef92ad39096",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "33002307f47b89debaf68aec97d4826c394cdbd6e6d3f5c05d0e566e567e44ea",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "e366092f5aa38e3ee5f0dfd67e00095c23529ef319fd8cdf3d72c64d10e6c3be",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0c38972ba3e5f29d81213acf89b90926d936bdedc4d1312816ce4acc18eeac74",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f47f643ce2ac3bed99bc30d4a61f41435404f88a6a239b63592b3958d27629a9",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "c38089e1089b9126c0e0a2343154ae457112440e948b2208e92b36c3b4dca66b",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d48e40f5065b7c48871ff97533ce3f9b576f590b7843d00dec6e58f51a5b2019",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "82538b040fba6fc878cb313ae67fbb38e1b7c7dc9b3748a94b20966f602dc32b",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "29bb0748781b32247fef92bc8d0c8b325a711b08ea8b94e9014d43bfbb4f1739",
+            "csv_line_end_inclusive_1based": 1486,
+            "csv_line_start_1based": 1388,
+            "data_row_end_exclusive_0based": 1485,
+            "data_row_start_0based": 1386,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "1e5b92bfaf177a7caf51176675c8158e147c5034fffdcc70b3f5bf172d9c8c0a",
+            "csv_line_end_inclusive_1based": 1585,
+            "csv_line_start_1based": 1487,
+            "data_row_end_exclusive_0based": 1584,
+            "data_row_start_0based": 1485,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "4aa2e520b0e3ee158f7fefc09f9d9f7de9e5286d2c15f8823350e42dd4a3a36c",
+            "csv_line_end_inclusive_1based": 1684,
+            "csv_line_start_1based": 1586,
+            "data_row_end_exclusive_0based": 1683,
+            "data_row_start_0based": 1584,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "865528cd5daf213f7ae24fc8cf843f90df3304a549780ad74ca9bc4cc9fc86e9",
+            "csv_line_end_inclusive_1based": 1783,
+            "csv_line_start_1based": 1685,
+            "data_row_end_exclusive_0based": 1782,
+            "data_row_start_0based": 1683,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 11088,
+        "binary64_le_sha256": "03413a500bfc87fc4d80a8ebd48dce9aa4536f0dbfa82bbff9202e9ccbad9cf1",
+        "column": "precipitation",
+        "maximum": 55.9,
+        "mean": 2.778932178932179,
+        "minimum": 0.0,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/seattle_weather__precipitation.f64",
+        "samples": 1386,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1387
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1386
+        ],
+        "series_id": "seattle_weather__precipitation",
+        "source_file": "seattle-weather.csv",
+        "source_file_sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+        "source_id": "seattle_weather",
+        "window_count": 14,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "4828af27d6aec4f9ddfdf61e4e770350339476b088b7fead1b6bca0fe9b14350",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b4b85227869f06e14acfd8d5f39190dfcaf8b141f768bbb727c9378fa3b0272f",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "ec6759d1f783ccb42431a6ca3dd7677d01d0b3e1507041ad6142bc0adfd84d63",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "4c40effe4629e926d4883c70932fb22678ee386cb692350ccdda7d3348689822",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "5917e3e8e1eb01cfb2d0a9e2f97c88789c25e1dd2b0f618f5a8d1109e3fba018",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "28e65bff1cd41ca2dff1bf45b8e48b8034fed9751d82960e402c56a01d4a99e2",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "545424787ac17f13be7808b03c83576e0d3a77a0e895d7e3ce3e2da784c3935c",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "ef4f38357c852aa66e5457874d8fb2ba642d422b37dca36fdf8e128a1b1182c1",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "c11bcc8b02e80681ee3516e21da1f7c1b70c260ea95a1e360ce0d18e6beef6b0",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d82109f41d34404b52bc76e8cd77ac278487fd8d594346eff5124fefe83c3792",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0a7f4c1d8f49986ac9d8e92a93860ec3290a93de96a7f9d9f10757ce984687c2",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "da1e1a1b3b13269376d82f1f7a5863cebb34a6583665618cb8c8dd11ef232922",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "c689ed5cd3636a89620bff5dd45e0c6c622d0e4b4e485a789837dc3bbb04f845",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "95dbf56603a1a8b5dc5403ad44351c89b11c5c2e7f8884cabeda4b1935eaa37a",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 11088,
+        "binary64_le_sha256": "7f6a558de7e6a7d25ebe82e1fb5f6965dc05402d45c9a9a97ddbba408aba907f",
+        "column": "temp_max",
+        "maximum": 35.6,
+        "mean": 16.773304473304474,
+        "minimum": -1.6,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/seattle_weather__temp_max.f64",
+        "samples": 1386,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1387
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1386
+        ],
+        "series_id": "seattle_weather__temp_max",
+        "source_file": "seattle-weather.csv",
+        "source_file_sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+        "source_id": "seattle_weather",
+        "window_count": 14,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "b6ae5912d9923fae1ca9d8c311f22b277190d244a45b9ae44fa14aa2366b582b",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "2de647669c5cc5e94e390ad9bdc036cba2c96066d6bee06dd79fc2edc3ade0a4",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "9f1229195e2481bd281e63c86c802987cadab3e6dfb3682317c5f8a1d005f590",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "8704c2b18e9471e54f50ed17b251c089e9fa17243cb5bc08470b077b3646fb0e",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "410c7ec9b6e9fdea867002271db77d31ae53d6e7172942b20cf084e8c5a543f3",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "ff05ecc9fb5a5633060384bd49cb9472e22330313b3c1bb5055e37db514b94c7",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "2cd72b10753b747f9dd71a027d4cafc0c6fab78fd53eab429c6f8e064e2975a3",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "01135b77ecb1c26b5df024a0acf831f49dfe7cf850aac61103fdad914478b850",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "e18265ddeebbc93efa4a14bd2f224916f026fcf8bb591bf1fd2ff0ef0fefd87c",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0ebf4e4c31605bbf4a8dacd9903c03a093da2790eee37d814d8ebe30084befa9",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "8e00e5444a47f6fc2688100d5393a5eb5f708934126d23754912c20c32b37a40",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "90d786413049afe690c9cf0146aaf973b3e829e24f90357a79af9e6c79a8d3ee",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "670f1e22e1ee0258356a1510663d7ce22683bfbffa8bdf39011bd78e12edefec",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "a35d6775834c0df070c3b4e785de46b5c95274b7664d880c61412126b7976f79",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 11088,
+        "binary64_le_sha256": "12660cbe918994419b09ad64be98be5e10fc52b76753d1f3646b9267ee37ecd0",
+        "column": "temp_min",
+        "maximum": 18.3,
+        "mean": 8.416810966810967,
+        "minimum": -7.1,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/seattle_weather__temp_min.f64",
+        "samples": 1386,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1387
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1386
+        ],
+        "series_id": "seattle_weather__temp_min",
+        "source_file": "seattle-weather.csv",
+        "source_file_sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+        "source_id": "seattle_weather",
+        "window_count": 14,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "882af5b1573864f673f395c90bce0f598600176c22975d8e166b7ca8e6717835",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "c0312e2ea6ee4d6fc1425199d032998d6c2fcf0735963f49c4f6382a70a7c440",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "5b0f4e1309216db42120919438b7749f710fa3189961ac8563cb365a9489887b",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "de8c4fdbc9489defd3f69d2683c890834d9d3666ca35378f06ca6c5cf9595684",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "b5d1942002bab0ce3264e98213026919ecd8734ea24e98811c988f1710cf714d",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "33a23c73b63f074323e1d304c6c71ac868f325a97eb3fa58921f75627a559f8c",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f98c8cce712b91ea4c3720bd3ba3bc3736018a349c2a6016c42512ba1fa28ee7",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "1e10cb3bf2e70618696b23047ef4b692caa47212bf5f975e57971d4b2e65dc29",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "eb1df03f8c72cfb21864d0395bb8b61448f16de0ed3957f004ecc0c97d216fbf",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "a95fed904be088601c95d6f8a2f7469748b2071e280712598f3fd1c1d84af682",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "baab8d6f2596c5478dc74010e4e2e7ff70aa1d06da9fb2c7da395ac15e4e69da",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0ef703c8525e93d591c023fa5379957ea2ec27f3434f0ec626959b76d45e6d7f",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "27e464e1547d398fe75d72c309cbc6b2c87afd5df2295f8205e91e7550e15306",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "34ff3b27d5a59a1cbbc7f1f3dc51f0c2eee5b8d5479c684dd6c3fc2e4d83ae15",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 11088,
+        "binary64_le_sha256": "355e79889cffbe7418f83a98e1d8d689d5e7060cb2af3f789785c5174d714f84",
+        "column": "wind",
+        "maximum": 9.5,
+        "mean": 3.208730158730159,
+        "minimum": 0.4,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/seattle_weather__wind.f64",
+        "samples": 1386,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          1387
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          1386
+        ],
+        "series_id": "seattle_weather__wind",
+        "source_file": "seattle-weather.csv",
+        "source_file_sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+        "source_id": "seattle_weather",
+        "window_count": 14,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "9bb5a9d93541900eddaf33030acc9b4566fef189a4026b8d41d591141c722cf6",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f26e79e4f59563fce75cd89bd020f973bcf0a85ee4c0f7556cca5f36c4382e6c",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "4e5e85f237506297a40e52b5b1bc4995d4ed0f8d0367c8bc7e7ae8b4a4d94918",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "a212aa9755f79f57c5074e102f062104d7e3f5156d3179960d0bd45f98d04361",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "cc66f2dccb11521435cd76c2e48e5c10ac6a9d6c573a76da4e39c3f7ec499fbf",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "67e4837f0755774ffc1dd90059c287b181661928cd21cf4d31d7e5620ed96657",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "8834d493d1d9c69d48c0f2adc5a599072d06e29df67d2ada75338284496c6292",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "bbe231858268f93cd757352b4b77e31fb88b26ddbadc9633b30edb65f31d1064",
+            "csv_line_end_inclusive_1based": 793,
+            "csv_line_start_1based": 695,
+            "data_row_end_exclusive_0based": 792,
+            "data_row_start_0based": 693,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "0686a05735db72d7a4d87046c76de3fafd53707c31b5286475ba5d0a9092b1bd",
+            "csv_line_end_inclusive_1based": 892,
+            "csv_line_start_1based": 794,
+            "data_row_end_exclusive_0based": 891,
+            "data_row_start_0based": 792,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "cb5087309698f2f4ec33005485cb8561f9becc3d8dddc0a3882f8633437eaa82",
+            "csv_line_end_inclusive_1based": 991,
+            "csv_line_start_1based": 893,
+            "data_row_end_exclusive_0based": 990,
+            "data_row_start_0based": 891,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "79d9e2822d9c625f3e46030f3ccc182e6798e3ab549972b9567aaac36f372290",
+            "csv_line_end_inclusive_1based": 1090,
+            "csv_line_start_1based": 992,
+            "data_row_end_exclusive_0based": 1089,
+            "data_row_start_0based": 990,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "223bd95515550165a6ebbeb6b4245deb90fa40b245f270cd0eb7ac43a73d914e",
+            "csv_line_end_inclusive_1based": 1189,
+            "csv_line_start_1based": 1091,
+            "data_row_end_exclusive_0based": 1188,
+            "data_row_start_0based": 1089,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "cb5b29d089f13858315f85e942afb548502668a26ac02cc5ecab6ba8a176719d",
+            "csv_line_end_inclusive_1based": 1288,
+            "csv_line_start_1based": 1190,
+            "data_row_end_exclusive_0based": 1287,
+            "data_row_start_0based": 1188,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "f542b5d26c44578958d2facf10a635ecd03fbcf5daa61b4184affc766fecc381",
+            "csv_line_end_inclusive_1based": 1387,
+            "csv_line_start_1based": 1289,
+            "data_row_end_exclusive_0based": 1386,
+            "data_row_start_0based": 1287,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 5544,
+        "binary64_le_sha256": "984afa5d0c229a9d8726b9854c86862aebea8e116bbd90caded86768be1502a6",
+        "column": "CO2",
+        "maximum": 407.57,
+        "mean": 351.62359307359304,
+        "minimum": 313.21,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/mauna_loa_co2__CO2.f64",
+        "samples": 693,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          694
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          693
+        ],
+        "series_id": "mauna_loa_co2__CO2",
+        "source_file": "co2-concentration.csv",
+        "source_file_sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb",
+        "source_id": "mauna_loa_co2",
+        "window_count": 7,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "e27c3953ff7ae89190cd7b2b9044a3de03322574d43f67195859eec51b177b09",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "10d4b4c87225e4a1656d990dfce7e2aa91a96cf9b9fe4a90f731dc4c6de05e39",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "5684aa9fa519b5ad5c13b763e174d0a8362fea5e078bd1955c106a7faf793110",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "66726a10dbb2b5d18fab47d96757d30b882b01634382743e26d1f6bd6da3c023",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "d93a50f4b06f24f41945fc224e459ebe5eb61c2a1021e18ed8ec4afabc417642",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "07676d5552752c857764fed28f67feb93ae466b2af8c85d48664bb4b4f2f3773",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "80c8e54390cba706005c4f01543d928c9629a9286fa2c8eb2b07375ce31fa338",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          }
+        ]
+      },
+      {
+        "binary64_le_bytes": 5544,
+        "binary64_le_sha256": "4fc83ed89eed80561a5a045bbaf6b71d48698fae1c97895703f56921a346cab0",
+        "column": "adjusted CO2",
+        "maximum": 404.77,
+        "mean": 351.6168253968254,
+        "minimum": 314.44,
+        "numeric_parser": "frozen run_p2f.load_csv_series semantics: UTF-8-SIG, csv.DictReader, strip, exact missing tokens, Python float, finite-only",
+        "prefix_path": "inputs/prefixes/mauna_loa_co2__adjusted_CO2.f64",
+        "samples": 693,
+        "selected_prefix_csv_lines_1based": [
+          2,
+          694
+        ],
+        "selected_prefix_data_rows_0based": [
+          0,
+          693
+        ],
+        "series_id": "mauna_loa_co2__adjusted_CO2",
+        "source_file": "co2-concentration.csv",
+        "source_file_sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb",
+        "source_id": "mauna_loa_co2",
+        "window_count": 7,
+        "window_samples": 99,
+        "windows": [
+          {
+            "binary64_le_sha256": "be71b12211762093a3ad3024cc7cb635ed9f4bc932f93fc0252eb004a2364d69",
+            "csv_line_end_inclusive_1based": 100,
+            "csv_line_start_1based": 2,
+            "data_row_end_exclusive_0based": 99,
+            "data_row_start_0based": 0,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "e4af9668b6f9c7f00fae12504ca28ffd87251ae5d438769d52dd99c95dc90566",
+            "csv_line_end_inclusive_1based": 199,
+            "csv_line_start_1based": 101,
+            "data_row_end_exclusive_0based": 198,
+            "data_row_start_0based": 99,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "425c5422fd5ececaeb0d0e9c2eacf4930fb4b6535098dc263dda27f139f48cc0",
+            "csv_line_end_inclusive_1based": 298,
+            "csv_line_start_1based": 200,
+            "data_row_end_exclusive_0based": 297,
+            "data_row_start_0based": 198,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "cae0875edc2fc99a6f4dacd7635d4c8d0f3713ea1d338061a46428530740ac30",
+            "csv_line_end_inclusive_1based": 397,
+            "csv_line_start_1based": 299,
+            "data_row_end_exclusive_0based": 396,
+            "data_row_start_0based": 297,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "39b48856184a2e4df01fa3f8d1f7c5c37eb83c2785cd51b0b70180c666e1a37c",
+            "csv_line_end_inclusive_1based": 496,
+            "csv_line_start_1based": 398,
+            "data_row_end_exclusive_0based": 495,
+            "data_row_start_0based": 396,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "be705e4461234d02661f7e7143d727c5c0afae4f857d4368f890728ff5d6989f",
+            "csv_line_end_inclusive_1based": 595,
+            "csv_line_start_1based": 497,
+            "data_row_end_exclusive_0based": 594,
+            "data_row_start_0based": 495,
+            "samples": 99
+          },
+          {
+            "binary64_le_sha256": "01e49addc67590011f689becd7aa87900600dc7b9854ab2e0437f3a416100b70",
+            "csv_line_end_inclusive_1based": 694,
+            "csv_line_start_1based": 596,
+            "data_row_end_exclusive_0based": 693,
+            "data_row_start_0based": 594,
+            "samples": 99
+          }
+        ]
+      }
+    ],
+    "source_snapshots_verified_by_full_file_hash_only": {
+      "EuStockMarkets.csv": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+      "co2-concentration.csv": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb",
+      "seattle-weather.csv": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be"
+    },
+    "total_raw_binary64_bytes": 112464,
+    "total_samples": 14058
+  },
+  "matched_curvature_ablation": {
+    "joint_relL2_and_range_normalized_Linf": {
+      "A_without_curvature_vs_B_with_curvature": {
+        "losses": 0,
+        "net_bytes_saved": 0,
+        "per_series_bytes_saved": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "series_count": 10,
+        "ties": 10,
+        "wins": 0
+      },
+      "C_without_curvature_vs_D_with_curvature": {
+        "losses": 0,
+        "net_bytes_saved": 0,
+        "per_series_bytes_saved": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "series_count": 10,
+        "ties": 10,
+        "wins": 0
+      },
+      "piecewise_and_external_controls_remove_or_expose_gain": "no positive curvature saving observed"
+    },
+    "relL2_only": {
+      "A_without_curvature_vs_B_with_curvature": {
+        "losses": 0,
+        "net_bytes_saved": 170,
+        "per_series_bytes_saved": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          170
+        ],
+        "series_count": 10,
+        "ties": 9,
+        "wins": 1
+      },
+      "C_without_curvature_vs_D_with_curvature": {
+        "losses": 0,
+        "net_bytes_saved": 50,
+        "per_series_bytes_saved": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          50
+        ],
+        "series_count": 10,
+        "ties": 9,
+        "wins": 1
+      },
+      "piecewise_and_external_controls_remove_or_expose_gain": "positive savings observed; inspect per-series"
+    }
+  },
+  "matched_curvature_ablation_by_source": {
+    "joint_relL2_and_range_normalized_Linf": {
+      "european_stock_indices": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "series_count": 4
+      },
+      "mauna_loa_co2": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0
+          ],
+          "series_count": 2,
+          "ties": 2,
+          "wins": 0
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0
+          ],
+          "series_count": 2,
+          "ties": 2,
+          "wins": 0
+        },
+        "series_count": 2
+      },
+      "seattle_weather": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "series_count": 4
+      }
+    },
+    "relL2_only": {
+      "european_stock_indices": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "series_count": 4
+      },
+      "mauna_loa_co2": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 170,
+          "per_series_bytes_saved": [
+            0,
+            170
+          ],
+          "series_count": 2,
+          "ties": 1,
+          "wins": 1
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 50,
+          "per_series_bytes_saved": [
+            0,
+            50
+          ],
+          "series_count": 2,
+          "ties": 1,
+          "wins": 1
+        },
+        "series_count": 2
+      },
+      "seattle_weather": {
+        "A_minus_B": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "C_minus_D": {
+          "losses": 0,
+          "net_bytes_saved": 0,
+          "per_series_bytes_saved": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "series_count": 4,
+          "ties": 4,
+          "wins": 0
+        },
+        "series_count": 4
+      }
+    }
+  },
+  "native_verification": {
+    "failed": 0,
+    "passed": 80,
+    "rows": 80,
+    "status": "PASS"
+  },
+  "overall_aggregate_compression_rankings_excluding_selectors": [
+    {
+      "aggregate_winner_bytes": 16757,
+      "aggregate_winners": [
+        "sz3_rel"
+      ],
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "ranked_methods": [
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1543,
+            "european_stock_indices__DAX": 1326,
+            "european_stock_indices__FTSE": 1735,
+            "european_stock_indices__SMI": 1515,
+            "mauna_loa_co2__CO2": 1136,
+            "mauna_loa_co2__adjusted_CO2": 604,
+            "seattle_weather__precipitation": 1738,
+            "seattle_weather__temp_max": 2444,
+            "seattle_weather__temp_min": 2198,
+            "seattle_weather__wind": 2518
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.891614558281224,
+          "method": "sz3_rel",
+          "series_wins": 5,
+          "total_bits_per_original_sample_weighted": 9.535922606345142,
+          "total_bytes": 16757
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1543,
+            "european_stock_indices__DAX": 1326,
+            "european_stock_indices__FTSE": 1736,
+            "european_stock_indices__SMI": 1516,
+            "mauna_loa_co2__CO2": 1136,
+            "mauna_loa_co2__adjusted_CO2": 604,
+            "seattle_weather__precipitation": 1738,
+            "seattle_weather__temp_max": 2444,
+            "seattle_weather__temp_min": 2198,
+            "seattle_weather__wind": 2518
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.892512425845759,
+          "method": "sz3_abs",
+          "series_wins": 3,
+          "total_bits_per_original_sample_weighted": 9.537060748328354,
+          "total_bytes": 16759
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1988,
+            "european_stock_indices__DAX": 2021,
+            "european_stock_indices__FTSE": 1983,
+            "european_stock_indices__SMI": 1995,
+            "mauna_loa_co2__CO2": 1715,
+            "mauna_loa_co2__adjusted_CO2": 1546,
+            "seattle_weather__precipitation": 1148,
+            "seattle_weather__temp_max": 1648,
+            "seattle_weather__temp_min": 1608,
+            "seattle_weather__wind": 1498
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.756774090107424,
+          "method": "dense_shuffle_zstd",
+          "series_wins": 3,
+          "total_bits_per_original_sample_weighted": 9.759567506046379,
+          "total_bytes": 17150
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2020,
+            "european_stock_indices__DAX": 2053,
+            "european_stock_indices__FTSE": 2015,
+            "european_stock_indices__SMI": 2027,
+            "mauna_loa_co2__CO2": 1747,
+            "mauna_loa_co2__adjusted_CO2": 1578,
+            "seattle_weather__precipitation": 1180,
+            "seattle_weather__temp_max": 1680,
+            "seattle_weather__temp_min": 1640,
+            "seattle_weather__wind": 1530
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.962000962000962,
+          "method": "dense_shuffle_zstd_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 9.941670223360363,
+          "total_bytes": 17470
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2398,
+            "european_stock_indices__DAX": 2198,
+            "european_stock_indices__FTSE": 2184,
+            "european_stock_indices__SMI": 2156,
+            "mauna_loa_co2__CO2": 987,
+            "mauna_loa_co2__adjusted_CO2": 913,
+            "seattle_weather__precipitation": 2848,
+            "seattle_weather__temp_max": 2201,
+            "seattle_weather__temp_min": 2271,
+            "seattle_weather__wind": 2369
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 11.79753086419753,
+          "method": "dct_outer_zstd",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 11.680182102717314,
+          "total_bytes": 20525
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2422,
+            "european_stock_indices__DAX": 2260,
+            "european_stock_indices__FTSE": 2309,
+            "european_stock_indices__SMI": 2176,
+            "mauna_loa_co2__CO2": 1020,
+            "mauna_loa_co2__adjusted_CO2": 914,
+            "seattle_weather__precipitation": 2862,
+            "seattle_weather__temp_max": 2241,
+            "seattle_weather__temp_min": 2310,
+            "seattle_weather__wind": 2430
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 12.029373096039762,
+          "method": "dst_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 11.918622848200313,
+          "total_bytes": 20944
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2623,
+            "european_stock_indices__DAX": 2420,
+            "european_stock_indices__FTSE": 2418,
+            "european_stock_indices__SMI": 2371,
+            "mauna_loa_co2__CO2": 1026,
+            "mauna_loa_co2__adjusted_CO2": 952,
+            "seattle_weather__precipitation": 3102,
+            "seattle_weather__temp_max": 2408,
+            "seattle_weather__temp_min": 2458,
+            "seattle_weather__wind": 2579
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 12.785056918390252,
+          "method": "dct",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 12.722720159339877,
+          "total_bytes": 22357
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2820,
+            "european_stock_indices__DAX": 2844,
+            "european_stock_indices__FTSE": 2932,
+            "european_stock_indices__SMI": 2684,
+            "mauna_loa_co2__CO2": 1284,
+            "mauna_loa_co2__adjusted_CO2": 1204,
+            "seattle_weather__precipitation": 1708,
+            "seattle_weather__temp_max": 2396,
+            "seattle_weather__temp_min": 2444,
+            "seattle_weather__wind": 2476
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 13.144781144781145,
+          "method": "zfp_fixed_accuracy",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 12.970266040688577,
+          "total_bytes": 22792
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2706,
+            "european_stock_indices__DAX": 2502,
+            "european_stock_indices__FTSE": 2579,
+            "european_stock_indices__SMI": 2433,
+            "mauna_loa_co2__CO2": 1060,
+            "mauna_loa_co2__adjusted_CO2": 958,
+            "seattle_weather__precipitation": 3205,
+            "seattle_weather__temp_max": 2478,
+            "seattle_weather__temp_min": 2557,
+            "seattle_weather__wind": 2707
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 13.23629950296617,
+          "method": "dst",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 13.193910940389813,
+          "total_bytes": 23185
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3065,
+            "european_stock_indices__DAX": 3053,
+            "european_stock_indices__FTSE": 3060,
+            "european_stock_indices__SMI": 3008,
+            "mauna_loa_co2__CO2": 2204,
+            "mauna_loa_co2__adjusted_CO2": 2034,
+            "seattle_weather__precipitation": 1590,
+            "seattle_weather__temp_max": 2001,
+            "seattle_weather__temp_min": 1855,
+            "seattle_weather__wind": 2019
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 14.671861471861472,
+          "method": "piecewise_linear_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 13.59453691848058,
+          "total_bytes": 23889
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3802,
+            "european_stock_indices__DAX": 5448,
+            "european_stock_indices__FTSE": 3774,
+            "european_stock_indices__SMI": 3901,
+            "mauna_loa_co2__CO2": 1962,
+            "mauna_loa_co2__adjusted_CO2": 1938,
+            "seattle_weather__precipitation": 1417,
+            "seattle_weather__temp_max": 1815,
+            "seattle_weather__temp_min": 1572,
+            "seattle_weather__wind": 1970
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.010325476992143,
+          "method": "lossless_zstd",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 15.705790297339593,
+          "total_bytes": 27599
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3834,
+            "european_stock_indices__DAX": 5480,
+            "european_stock_indices__FTSE": 3806,
+            "european_stock_indices__SMI": 3933,
+            "mauna_loa_co2__CO2": 1994,
+            "mauna_loa_co2__adjusted_CO2": 1970,
+            "seattle_weather__precipitation": 1449,
+            "seattle_weather__temp_max": 1847,
+            "seattle_weather__temp_min": 1604,
+            "seattle_weather__wind": 2002
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.215552348885684,
+          "method": "lossless_zstd_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 15.887893014653578,
+          "total_bytes": 27919
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3861,
+            "european_stock_indices__DAX": 5495,
+            "european_stock_indices__FTSE": 3834,
+            "european_stock_indices__SMI": 3959,
+            "mauna_loa_co2__CO2": 1985,
+            "mauna_loa_co2__adjusted_CO2": 1952,
+            "seattle_weather__precipitation": 1464,
+            "seattle_weather__temp_max": 1868,
+            "seattle_weather__temp_min": 1609,
+            "seattle_weather__wind": 2028
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.266153599486934,
+          "method": "affine_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 15.965286669512022,
+          "total_bytes": 28055
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3861,
+            "european_stock_indices__DAX": 5495,
+            "european_stock_indices__FTSE": 3834,
+            "european_stock_indices__SMI": 3959,
+            "mauna_loa_co2__CO2": 1985,
+            "mauna_loa_co2__adjusted_CO2": 1952,
+            "seattle_weather__precipitation": 1464,
+            "seattle_weather__temp_max": 1868,
+            "seattle_weather__temp_min": 1609,
+            "seattle_weather__wind": 2028
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.266153599486934,
+          "method": "sparse_curvature_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 15.965286669512022,
+          "total_bytes": 28055
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3879,
+            "european_stock_indices__DAX": 5508,
+            "european_stock_indices__FTSE": 3850,
+            "european_stock_indices__SMI": 3975,
+            "mauna_loa_co2__CO2": 1989,
+            "mauna_loa_co2__adjusted_CO2": 1963,
+            "seattle_weather__precipitation": 1470,
+            "seattle_weather__temp_max": 1879,
+            "seattle_weather__temp_min": 1614,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.3319544652878,
+          "method": "constant_near_constant_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 16.02959169156352,
+          "total_bytes": 28168
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 4815,
+            "european_stock_indices__DAX": 4188,
+            "european_stock_indices__FTSE": 4527,
+            "european_stock_indices__SMI": 3861,
+            "mauna_loa_co2__CO2": 2988,
+            "mauna_loa_co2__adjusted_CO2": 2603,
+            "seattle_weather__precipitation": 2717,
+            "seattle_weather__temp_max": 4142,
+            "seattle_weather__temp_min": 4058,
+            "seattle_weather__wind": 4157
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 22.96238576238576,
+          "method": "piecewise_linear",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 21.656565656565657,
+          "total_bytes": 38056
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 10452,
+            "european_stock_indices__DAX": 10444,
+            "european_stock_indices__FTSE": 10432,
+            "european_stock_indices__SMI": 10436,
+            "mauna_loa_co2__CO2": 4109,
+            "mauna_loa_co2__adjusted_CO2": 3928,
+            "seattle_weather__precipitation": 6029,
+            "seattle_weather__temp_max": 8584,
+            "seattle_weather__temp_min": 8438,
+            "seattle_weather__wind": 9183
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 46.6326759660093,
+          "method": "fpzip_lossless",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 46.68373879641485,
+          "total_bytes": 82035
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14315,
+            "european_stock_indices__DAX": 14315,
+            "european_stock_indices__FTSE": 14315,
+            "european_stock_indices__SMI": 14315,
+            "mauna_loa_co2__CO2": 5583,
+            "mauna_loa_co2__adjusted_CO2": 5583,
+            "seattle_weather__precipitation": 11142,
+            "seattle_weather__temp_max": 11142,
+            "seattle_weather__temp_min": 11142,
+            "seattle_weather__wind": 11142
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 64.32066698733365,
+          "method": "affine",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 64.30160762555128,
+          "total_bytes": 112994
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14315,
+            "european_stock_indices__DAX": 14315,
+            "european_stock_indices__FTSE": 14315,
+            "european_stock_indices__SMI": 14315,
+            "mauna_loa_co2__CO2": 5583,
+            "mauna_loa_co2__adjusted_CO2": 5583,
+            "seattle_weather__precipitation": 11142,
+            "seattle_weather__temp_max": 11142,
+            "seattle_weather__temp_min": 11142,
+            "seattle_weather__wind": 11142
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 64.32066698733365,
+          "method": "sparse_curvature",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 64.30160762555128,
+          "total_bytes": 112994
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14349,
+            "european_stock_indices__DAX": 14349,
+            "european_stock_indices__FTSE": 14349,
+            "european_stock_indices__SMI": 14349,
+            "mauna_loa_co2__CO2": 5597,
+            "mauna_loa_co2__adjusted_CO2": 5597,
+            "seattle_weather__precipitation": 11171,
+            "seattle_weather__temp_max": 11171,
+            "seattle_weather__temp_min": 11171,
+            "seattle_weather__wind": 11171
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 64.48100048100048,
+          "method": "constant_near_constant",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 64.46094750320103,
+          "total_bytes": 113274
+        }
+      ]
+    },
+    {
+      "aggregate_winner_bytes": 15457,
+      "aggregate_winners": [
+        "dense_shuffle_zstd"
+      ],
+      "criterion": "relL2_only",
+      "ranked_methods": [
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1988,
+            "european_stock_indices__DAX": 2021,
+            "european_stock_indices__FTSE": 1983,
+            "european_stock_indices__SMI": 1995,
+            "mauna_loa_co2__CO2": 816,
+            "mauna_loa_co2__adjusted_CO2": 752,
+            "seattle_weather__precipitation": 1148,
+            "seattle_weather__temp_max": 1648,
+            "seattle_weather__temp_min": 1608,
+            "seattle_weather__wind": 1498
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 8.80237293570627,
+          "method": "dense_shuffle_zstd",
+          "series_wins": 3,
+          "total_bits_per_original_sample_weighted": 8.796130317257077,
+          "total_bytes": 15457
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1261,
+            "european_stock_indices__DAX": 1468,
+            "european_stock_indices__FTSE": 1509,
+            "european_stock_indices__SMI": 1561,
+            "mauna_loa_co2__CO2": 523,
+            "mauna_loa_co2__adjusted_CO2": 321,
+            "seattle_weather__precipitation": 1738,
+            "seattle_weather__temp_max": 2444,
+            "seattle_weather__temp_min": 2198,
+            "seattle_weather__wind": 2518
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 8.713612313612312,
+          "method": "sz3_abs",
+          "series_wins": 4,
+          "total_bits_per_original_sample_weighted": 8.843932280551998,
+          "total_bytes": 15541
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 1261,
+            "european_stock_indices__DAX": 1468,
+            "european_stock_indices__FTSE": 1509,
+            "european_stock_indices__SMI": 1561,
+            "mauna_loa_co2__CO2": 523,
+            "mauna_loa_co2__adjusted_CO2": 321,
+            "seattle_weather__precipitation": 1738,
+            "seattle_weather__temp_max": 2444,
+            "seattle_weather__temp_min": 2198,
+            "seattle_weather__wind": 2518
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 8.713612313612312,
+          "method": "sz3_rel",
+          "series_wins": 4,
+          "total_bits_per_original_sample_weighted": 8.843932280551998,
+          "total_bytes": 15541
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2020,
+            "european_stock_indices__DAX": 2053,
+            "european_stock_indices__FTSE": 2015,
+            "european_stock_indices__SMI": 2027,
+            "mauna_loa_co2__CO2": 848,
+            "mauna_loa_co2__adjusted_CO2": 784,
+            "seattle_weather__precipitation": 1180,
+            "seattle_weather__temp_max": 1680,
+            "seattle_weather__temp_min": 1640,
+            "seattle_weather__wind": 1530
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.007599807599806,
+          "method": "dense_shuffle_zstd_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 8.978233034571062,
+          "total_bytes": 15777
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2162,
+            "european_stock_indices__DAX": 1880,
+            "european_stock_indices__FTSE": 1953,
+            "european_stock_indices__SMI": 1954,
+            "mauna_loa_co2__CO2": 467,
+            "mauna_loa_co2__adjusted_CO2": 328,
+            "seattle_weather__precipitation": 2848,
+            "seattle_weather__temp_max": 2082,
+            "seattle_weather__temp_min": 2134,
+            "seattle_weather__wind": 2369
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.931056597723265,
+          "method": "dct_outer_zstd",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 10.34400341442595,
+          "total_bytes": 18177
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2190,
+            "european_stock_indices__DAX": 1925,
+            "european_stock_indices__FTSE": 1984,
+            "european_stock_indices__SMI": 1995,
+            "mauna_loa_co2__CO2": 504,
+            "mauna_loa_co2__adjusted_CO2": 311,
+            "seattle_weather__precipitation": 2862,
+            "seattle_weather__temp_max": 2138,
+            "seattle_weather__temp_min": 2155,
+            "seattle_weather__wind": 2430
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.106974506974506,
+          "method": "dst_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 10.524398918765115,
+          "total_bytes": 18494
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2899,
+            "european_stock_indices__DAX": 2773,
+            "european_stock_indices__FTSE": 2708,
+            "european_stock_indices__SMI": 2671,
+            "mauna_loa_co2__CO2": 630,
+            "mauna_loa_co2__adjusted_CO2": 223,
+            "seattle_weather__precipitation": 1590,
+            "seattle_weather__temp_max": 2057,
+            "seattle_weather__temp_min": 1888,
+            "seattle_weather__wind": 2028
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.311239377906045,
+          "method": "piecewise_linear_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 11.078104993597952,
+          "total_bytes": 19467
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2389,
+            "european_stock_indices__DAX": 2111,
+            "european_stock_indices__FTSE": 2176,
+            "european_stock_indices__SMI": 2176,
+            "mauna_loa_co2__CO2": 503,
+            "mauna_loa_co2__adjusted_CO2": 366,
+            "seattle_weather__precipitation": 3102,
+            "seattle_weather__temp_max": 2283,
+            "seattle_weather__temp_min": 2319,
+            "seattle_weather__wind": 2579
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.912489979156646,
+          "method": "dct",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 11.383696116090482,
+          "total_bytes": 20004
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2469,
+            "european_stock_indices__DAX": 2178,
+            "european_stock_indices__FTSE": 2259,
+            "european_stock_indices__SMI": 2258,
+            "mauna_loa_co2__CO2": 550,
+            "mauna_loa_co2__adjusted_CO2": 360,
+            "seattle_weather__precipitation": 3205,
+            "seattle_weather__temp_max": 2376,
+            "seattle_weather__temp_min": 2391,
+            "seattle_weather__wind": 2707
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 11.328459195125863,
+          "method": "dst",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 11.809930288803528,
+          "total_bytes": 20753
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2596,
+            "european_stock_indices__DAX": 2620,
+            "european_stock_indices__FTSE": 2484,
+            "european_stock_indices__SMI": 2460,
+            "mauna_loa_co2__CO2": 940,
+            "mauna_loa_co2__adjusted_CO2": 852,
+            "seattle_weather__precipitation": 1708,
+            "seattle_weather__temp_max": 2396,
+            "seattle_weather__temp_min": 2444,
+            "seattle_weather__wind": 2476
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 11.838512105178772,
+          "method": "zfp_fixed_accuracy",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 11.93683311993171,
+          "total_bytes": 20976
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3861,
+            "european_stock_indices__DAX": 5495,
+            "european_stock_indices__FTSE": 3834,
+            "european_stock_indices__SMI": 3959,
+            "mauna_loa_co2__CO2": 1985,
+            "mauna_loa_co2__adjusted_CO2": 173,
+            "seattle_weather__precipitation": 1464,
+            "seattle_weather__temp_max": 1868,
+            "seattle_weather__temp_min": 1609,
+            "seattle_weather__wind": 2028
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 14.212473945807279,
+          "method": "sparse_curvature_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 14.952909375444587,
+          "total_bytes": 26276
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3802,
+            "european_stock_indices__DAX": 5448,
+            "european_stock_indices__FTSE": 3774,
+            "european_stock_indices__SMI": 3901,
+            "mauna_loa_co2__CO2": 1962,
+            "mauna_loa_co2__adjusted_CO2": 1938,
+            "seattle_weather__precipitation": 1417,
+            "seattle_weather__temp_max": 1815,
+            "seattle_weather__temp_min": 1572,
+            "seattle_weather__wind": 1970
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.010325476992143,
+          "method": "lossless_zstd",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 15.705790297339593,
+          "total_bytes": 27599
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3834,
+            "european_stock_indices__DAX": 5480,
+            "european_stock_indices__FTSE": 3806,
+            "european_stock_indices__SMI": 3933,
+            "mauna_loa_co2__CO2": 1994,
+            "mauna_loa_co2__adjusted_CO2": 1970,
+            "seattle_weather__precipitation": 1449,
+            "seattle_weather__temp_max": 1847,
+            "seattle_weather__temp_min": 1604,
+            "seattle_weather__wind": 2002
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.215552348885684,
+          "method": "lossless_zstd_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 15.887893014653578,
+          "total_bytes": 27919
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3861,
+            "european_stock_indices__DAX": 5495,
+            "european_stock_indices__FTSE": 3834,
+            "european_stock_indices__SMI": 3959,
+            "mauna_loa_co2__CO2": 1985,
+            "mauna_loa_co2__adjusted_CO2": 1952,
+            "seattle_weather__precipitation": 1464,
+            "seattle_weather__temp_max": 1868,
+            "seattle_weather__temp_min": 1609,
+            "seattle_weather__wind": 2028
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.266153599486934,
+          "method": "affine_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 15.965286669512022,
+          "total_bytes": 28055
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3879,
+            "european_stock_indices__DAX": 5508,
+            "european_stock_indices__FTSE": 3850,
+            "european_stock_indices__SMI": 3975,
+            "mauna_loa_co2__CO2": 1989,
+            "mauna_loa_co2__adjusted_CO2": 1963,
+            "seattle_weather__precipitation": 1470,
+            "seattle_weather__temp_max": 1879,
+            "seattle_weather__temp_min": 1614,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 16.3319544652878,
+          "method": "constant_near_constant_outer_zstd",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 16.02959169156352,
+          "total_bytes": 28168
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 3771,
+            "european_stock_indices__DAX": 3456,
+            "european_stock_indices__FTSE": 3360,
+            "european_stock_indices__SMI": 3207,
+            "mauna_loa_co2__CO2": 659,
+            "mauna_loa_co2__adjusted_CO2": 191,
+            "seattle_weather__precipitation": 2717,
+            "seattle_weather__temp_max": 3977,
+            "seattle_weather__temp_min": 3905,
+            "seattle_weather__wind": 4142
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 15.682347282347283,
+          "method": "piecewise_linear",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 16.722151088348273,
+          "total_bytes": 29385
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 10452,
+            "european_stock_indices__DAX": 10444,
+            "european_stock_indices__FTSE": 10432,
+            "european_stock_indices__SMI": 10436,
+            "mauna_loa_co2__CO2": 4109,
+            "mauna_loa_co2__adjusted_CO2": 3928,
+            "seattle_weather__precipitation": 6029,
+            "seattle_weather__temp_max": 8584,
+            "seattle_weather__temp_min": 8438,
+            "seattle_weather__wind": 9183
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 46.6326759660093,
+          "method": "fpzip_lossless",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 46.68373879641485,
+          "total_bytes": 82035
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14315,
+            "european_stock_indices__DAX": 14315,
+            "european_stock_indices__FTSE": 14315,
+            "european_stock_indices__SMI": 14315,
+            "mauna_loa_co2__CO2": 5583,
+            "mauna_loa_co2__adjusted_CO2": 141,
+            "seattle_weather__precipitation": 11142,
+            "seattle_weather__temp_max": 11142,
+            "seattle_weather__temp_min": 11142,
+            "seattle_weather__wind": 11142
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 58.03841590508257,
+          "method": "sparse_curvature",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 61.20472328923033,
+          "total_bytes": 107552
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14315,
+            "european_stock_indices__DAX": 14315,
+            "european_stock_indices__FTSE": 14315,
+            "european_stock_indices__SMI": 14315,
+            "mauna_loa_co2__CO2": 5583,
+            "mauna_loa_co2__adjusted_CO2": 5583,
+            "seattle_weather__precipitation": 11142,
+            "seattle_weather__temp_max": 11142,
+            "seattle_weather__temp_min": 11142,
+            "seattle_weather__wind": 11142
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 64.32066698733365,
+          "method": "affine",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 64.30160762555128,
+          "total_bytes": 112994
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 14349,
+            "european_stock_indices__DAX": 14349,
+            "european_stock_indices__FTSE": 14349,
+            "european_stock_indices__SMI": 14349,
+            "mauna_loa_co2__CO2": 5597,
+            "mauna_loa_co2__adjusted_CO2": 5597,
+            "seattle_weather__precipitation": 11171,
+            "seattle_weather__temp_max": 11171,
+            "seattle_weather__temp_min": 11171,
+            "seattle_weather__wind": 11171
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 64.48100048100048,
+          "method": "constant_near_constant",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 64.46094750320103,
+          "total_bytes": 113274
+        }
+      ]
+    }
+  ],
+  "per_series_best_and_selector_bytes": {
+    "joint_relL2_and_range_normalized_Linf|european_stock_indices__CAC": {
+      "column": "CAC",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1543,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2435,
+      "selector_B_bytes": 2435,
+      "selector_C_bytes": 2001,
+      "selector_D_bytes": 2001,
+      "series_id": "european_stock_indices__CAC",
+      "smallest_observed_method_bytes": 1543,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "joint_relL2_and_range_normalized_Linf|european_stock_indices__DAX": {
+      "column": "DAX",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1326,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2273,
+      "selector_B_bytes": 2273,
+      "selector_C_bytes": 2034,
+      "selector_D_bytes": 2034,
+      "series_id": "european_stock_indices__DAX",
+      "smallest_observed_method_bytes": 1326,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "joint_relL2_and_range_normalized_Linf|european_stock_indices__FTSE": {
+      "column": "FTSE",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1735,
+      "native_baseline_best_methods": [
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2322,
+      "selector_B_bytes": 2322,
+      "selector_C_bytes": 1996,
+      "selector_D_bytes": 1996,
+      "series_id": "european_stock_indices__FTSE",
+      "smallest_observed_method_bytes": 1735,
+      "smallest_observed_methods": [
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "joint_relL2_and_range_normalized_Linf|european_stock_indices__SMI": {
+      "column": "SMI",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1515,
+      "native_baseline_best_methods": [
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2189,
+      "selector_B_bytes": 2189,
+      "selector_C_bytes": 2008,
+      "selector_D_bytes": 2008,
+      "series_id": "european_stock_indices__SMI",
+      "smallest_observed_method_bytes": 1515,
+      "smallest_observed_methods": [
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "joint_relL2_and_range_normalized_Linf|mauna_loa_co2__CO2": {
+      "column": "CO2",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1136,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 693,
+      "selector_A_bytes": 1033,
+      "selector_B_bytes": 1033,
+      "selector_C_bytes": 1000,
+      "selector_D_bytes": 1000,
+      "series_id": "mauna_loa_co2__CO2",
+      "smallest_observed_method_bytes": 987,
+      "smallest_observed_methods": [
+        "dct_outer_zstd"
+      ],
+      "source_id": "mauna_loa_co2"
+    },
+    "joint_relL2_and_range_normalized_Linf|mauna_loa_co2__adjusted_CO2": {
+      "column": "adjusted CO2",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 604,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 693,
+      "selector_A_bytes": 927,
+      "selector_B_bytes": 927,
+      "selector_C_bytes": 926,
+      "selector_D_bytes": 926,
+      "series_id": "mauna_loa_co2__adjusted_CO2",
+      "smallest_observed_method_bytes": 604,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "mauna_loa_co2"
+    },
+    "joint_relL2_and_range_normalized_Linf|seattle_weather__precipitation": {
+      "column": "precipitation",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 1708,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1477,
+      "selector_B_bytes": 1477,
+      "selector_C_bytes": 1161,
+      "selector_D_bytes": 1161,
+      "series_id": "seattle_weather__precipitation",
+      "smallest_observed_method_bytes": 1148,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "joint_relL2_and_range_normalized_Linf|seattle_weather__temp_max": {
+      "column": "temp_max",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 2396,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1881,
+      "selector_B_bytes": 1881,
+      "selector_C_bytes": 1661,
+      "selector_D_bytes": 1661,
+      "series_id": "seattle_weather__temp_max",
+      "smallest_observed_method_bytes": 1648,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "joint_relL2_and_range_normalized_Linf|seattle_weather__temp_min": {
+      "column": "temp_min",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 2198,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1622,
+      "selector_B_bytes": 1622,
+      "selector_C_bytes": 1585,
+      "selector_D_bytes": 1585,
+      "series_id": "seattle_weather__temp_min",
+      "smallest_observed_method_bytes": 1572,
+      "smallest_observed_methods": [
+        "lossless_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "joint_relL2_and_range_normalized_Linf|seattle_weather__wind": {
+      "column": "wind",
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "native_baseline_best_bytes": 2476,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 2041,
+      "selector_B_bytes": 2041,
+      "selector_C_bytes": 1511,
+      "selector_D_bytes": 1511,
+      "series_id": "seattle_weather__wind",
+      "smallest_observed_method_bytes": 1498,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "relL2_only|european_stock_indices__CAC": {
+      "column": "CAC",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 1261,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2203,
+      "selector_B_bytes": 2203,
+      "selector_C_bytes": 2001,
+      "selector_D_bytes": 2001,
+      "series_id": "european_stock_indices__CAC",
+      "smallest_observed_method_bytes": 1261,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "relL2_only|european_stock_indices__DAX": {
+      "column": "DAX",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 1468,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 1938,
+      "selector_B_bytes": 1938,
+      "selector_C_bytes": 1893,
+      "selector_D_bytes": 1893,
+      "series_id": "european_stock_indices__DAX",
+      "smallest_observed_method_bytes": 1468,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "relL2_only|european_stock_indices__FTSE": {
+      "column": "FTSE",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 1509,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 1997,
+      "selector_B_bytes": 1997,
+      "selector_C_bytes": 1966,
+      "selector_D_bytes": 1966,
+      "series_id": "european_stock_indices__FTSE",
+      "smallest_observed_method_bytes": 1509,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "relL2_only|european_stock_indices__SMI": {
+      "column": "SMI",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 1561,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1782,
+      "selector_A_bytes": 2008,
+      "selector_B_bytes": 2008,
+      "selector_C_bytes": 1967,
+      "selector_D_bytes": 1967,
+      "series_id": "european_stock_indices__SMI",
+      "smallest_observed_method_bytes": 1561,
+      "smallest_observed_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "source_id": "european_stock_indices"
+    },
+    "relL2_only|mauna_loa_co2__CO2": {
+      "column": "CO2",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 523,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 693,
+      "selector_A_bytes": 517,
+      "selector_B_bytes": 517,
+      "selector_C_bytes": 480,
+      "selector_D_bytes": 480,
+      "series_id": "mauna_loa_co2__CO2",
+      "smallest_observed_method_bytes": 467,
+      "smallest_observed_methods": [
+        "dct_outer_zstd"
+      ],
+      "source_id": "mauna_loa_co2"
+    },
+    "relL2_only|mauna_loa_co2__adjusted_CO2": {
+      "column": "adjusted CO2",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 321,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 693,
+      "selector_A_bytes": 324,
+      "selector_B_bytes": 154,
+      "selector_C_bytes": 204,
+      "selector_D_bytes": 154,
+      "series_id": "mauna_loa_co2__adjusted_CO2",
+      "smallest_observed_method_bytes": 141,
+      "smallest_observed_methods": [
+        "sparse_curvature"
+      ],
+      "source_id": "mauna_loa_co2"
+    },
+    "relL2_only|seattle_weather__precipitation": {
+      "column": "precipitation",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 1708,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1477,
+      "selector_B_bytes": 1477,
+      "selector_C_bytes": 1161,
+      "selector_D_bytes": 1161,
+      "series_id": "seattle_weather__precipitation",
+      "smallest_observed_method_bytes": 1148,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "relL2_only|seattle_weather__temp_max": {
+      "column": "temp_max",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 2396,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1881,
+      "selector_B_bytes": 1881,
+      "selector_C_bytes": 1661,
+      "selector_D_bytes": 1661,
+      "series_id": "seattle_weather__temp_max",
+      "smallest_observed_method_bytes": 1648,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "relL2_only|seattle_weather__temp_min": {
+      "column": "temp_min",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 2198,
+      "native_baseline_best_methods": [
+        "sz3_abs",
+        "sz3_rel"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 1622,
+      "selector_B_bytes": 1622,
+      "selector_C_bytes": 1585,
+      "selector_D_bytes": 1585,
+      "series_id": "seattle_weather__temp_min",
+      "smallest_observed_method_bytes": 1572,
+      "smallest_observed_methods": [
+        "lossless_zstd"
+      ],
+      "source_id": "seattle_weather"
+    },
+    "relL2_only|seattle_weather__wind": {
+      "column": "wind",
+      "criterion": "relL2_only",
+      "native_baseline_best_bytes": 2476,
+      "native_baseline_best_methods": [
+        "zfp_fixed_accuracy"
+      ],
+      "samples": 1386,
+      "selector_A_bytes": 2041,
+      "selector_B_bytes": 2041,
+      "selector_C_bytes": 1511,
+      "selector_D_bytes": 1511,
+      "series_id": "seattle_weather__wind",
+      "smallest_observed_method_bytes": 1498,
+      "smallest_observed_methods": [
+        "dense_shuffle_zstd"
+      ],
+      "source_id": "seattle_weather"
+    }
+  },
+  "quality_and_serialization_accounting_validation": {
+    "bits_per_value_checks": 480,
+    "criteria_gates_checked": 480,
+    "failures": [],
+    "native_payload_plus_framing_checks": 80,
+    "rows_checked": 480,
+    "serialized_file_sizes_checked": 480,
+    "status": "PASS"
+  },
+  "recommendation": "Stop building the current sparse-curvature hybrid on this evidence. It gave zero savings under the joint criterion. Under the secondary relative-L2-only criterion, it saved 170 bytes against selector A and 50 bytes against selector C on one series only (mauna_loa_co2__adjusted_CO2); the broad-selector reduction is about 0.35% of selector C's ten-series total and is not a material or independent confirmation. A next study should be separately authorized and protocol-frozen on an independently sourced, legally verified dataset before any acquisition; no such acquisition was performed here.",
+  "run_phase": {
+    "block_size": 256,
+    "criteria": [
+      "joint_relL2_and_range_normalized_Linf",
+      "relL2_only"
+    ],
+    "optional_tau_0_01_and_0_0001": "not run; sparse-curvature matched ablation showed zero savings and the specification says stop if the gain vanishes",
+    "primary_tau": 0.001
+  },
+  "sample_weighted_regime_diagnostics_by_source_column": {
+    "european_stock_indices|CAC": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 7,
+      "column": "CAC",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 1782,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "european_stock_indices"
+    },
+    "european_stock_indices|DAX": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 7,
+      "column": "DAX",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 1782,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "european_stock_indices"
+    },
+    "european_stock_indices|FTSE": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 7,
+      "column": "FTSE",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 1782,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "european_stock_indices"
+    },
+    "european_stock_indices|SMI": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 7,
+      "column": "SMI",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 1782,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "european_stock_indices"
+    },
+    "mauna_loa_co2|CO2": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 3,
+      "column": "CO2",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 693,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "mauna_loa_co2"
+    },
+    "mauna_loa_co2|adjusted CO2": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 3,
+      "column": "adjusted CO2",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 693,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "mauna_loa_co2"
+    },
+    "seattle_weather|precipitation": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 6,
+      "column": "precipitation",
+      "length_weighted_mean_near_zero_sample_fraction": 0.5887445887445888,
+      "length_weighted_mean_zero_sample_fraction": 0.5887445887445888,
+      "sample_count": 1386,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "seattle_weather"
+    },
+    "seattle_weather|temp_max": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 6,
+      "column": "temp_max",
+      "length_weighted_mean_near_zero_sample_fraction": 0.001443001443001443,
+      "length_weighted_mean_zero_sample_fraction": 0.001443001443001443,
+      "sample_count": 1386,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "seattle_weather"
+    },
+    "seattle_weather|temp_min": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 6,
+      "column": "temp_min",
+      "length_weighted_mean_near_zero_sample_fraction": 0.00937950937950938,
+      "length_weighted_mean_zero_sample_fraction": 0.00937950937950938,
+      "sample_count": 1386,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "seattle_weather"
+    },
+    "seattle_weather|wind": {
+      "accepted_sparse_curvature_candidate_blocks": 0,
+      "affine_candidate_eligible_eligible_blocks": 0,
+      "affine_candidate_eligible_sample_weighted_fraction": 0.0,
+      "block_count": 6,
+      "column": "wind",
+      "length_weighted_mean_near_zero_sample_fraction": 0.0,
+      "length_weighted_mean_zero_sample_fraction": 0.0,
+      "sample_count": 1386,
+      "scalar_candidate_eligible_eligible_blocks": 0,
+      "scalar_candidate_eligible_sample_weighted_fraction": 0.0,
+      "source_id": "seattle_weather"
+    }
+  },
+  "scientific_scope": {
+    "GitHub_repository_changes": false,
+    "P10_frozen_or_preregistered": false,
+    "UCI_acquisition": false,
+    "historical_evidence_modified": false,
+    "historical_final_holdouts_accessed": false,
+    "interpretation": "These are dependent historical development series whose original measurements informed prior target construction. Results are exploratory and do not support generalization claims.",
+    "novelty_or_world_class_claim": false,
+    "prospective_dataset_downloads": false
+  },
+  "scope": "historical development-coordinate reuse only; not independent evaluation or generalization evidence",
+  "selector_aggregate_compression_rankings": [
+    {
+      "aggregate_winner_bytes": 15883,
+      "aggregate_winners": [
+        "selector_C",
+        "selector_D"
+      ],
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "ranked_methods": [
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2001,
+            "european_stock_indices__DAX": 2034,
+            "european_stock_indices__FTSE": 1996,
+            "european_stock_indices__SMI": 2008,
+            "mauna_loa_co2__CO2": 1000,
+            "mauna_loa_co2__adjusted_CO2": 926,
+            "seattle_weather__precipitation": 1161,
+            "seattle_weather__temp_max": 1661,
+            "seattle_weather__temp_min": 1585,
+            "seattle_weather__wind": 1511
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.248228314894982,
+          "method": "selector_C",
+          "series_wins": 10,
+          "total_bits_per_original_sample_weighted": 9.03855455968132,
+          "total_bytes": 15883
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2001,
+            "european_stock_indices__DAX": 2034,
+            "european_stock_indices__FTSE": 1996,
+            "european_stock_indices__SMI": 2008,
+            "mauna_loa_co2__CO2": 1000,
+            "mauna_loa_co2__adjusted_CO2": 926,
+            "seattle_weather__precipitation": 1161,
+            "seattle_weather__temp_max": 1661,
+            "seattle_weather__temp_min": 1585,
+            "seattle_weather__wind": 1511
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 9.248228314894982,
+          "method": "selector_D",
+          "series_wins": 10,
+          "total_bits_per_original_sample_weighted": 9.03855455968132,
+          "total_bytes": 15883
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2435,
+            "european_stock_indices__DAX": 2273,
+            "european_stock_indices__FTSE": 2322,
+            "european_stock_indices__SMI": 2189,
+            "mauna_loa_co2__CO2": 1033,
+            "mauna_loa_co2__adjusted_CO2": 927,
+            "seattle_weather__precipitation": 1477,
+            "seattle_weather__temp_max": 1881,
+            "seattle_weather__temp_min": 1622,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.453872053872054,
+          "method": "selector_A",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 10.357092047232893,
+          "total_bytes": 18200
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2435,
+            "european_stock_indices__DAX": 2273,
+            "european_stock_indices__FTSE": 2322,
+            "european_stock_indices__SMI": 2189,
+            "mauna_loa_co2__CO2": 1033,
+            "mauna_loa_co2__adjusted_CO2": 927,
+            "seattle_weather__precipitation": 1477,
+            "seattle_weather__temp_max": 1881,
+            "seattle_weather__temp_min": 1622,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 10.453872053872054,
+          "method": "selector_B",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 10.357092047232893,
+          "total_bytes": 18200
+        }
+      ]
+    },
+    {
+      "aggregate_winner_bytes": 14379,
+      "aggregate_winners": [
+        "selector_D"
+      ],
+      "criterion": "relL2_only",
+      "ranked_methods": [
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2001,
+            "european_stock_indices__DAX": 1893,
+            "european_stock_indices__FTSE": 1966,
+            "european_stock_indices__SMI": 1967,
+            "mauna_loa_co2__CO2": 480,
+            "mauna_loa_co2__adjusted_CO2": 154,
+            "seattle_weather__precipitation": 1161,
+            "seattle_weather__temp_max": 1661,
+            "seattle_weather__temp_min": 1585,
+            "seattle_weather__wind": 1511
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 7.661568061568062,
+          "method": "selector_D",
+          "series_wins": 10,
+          "total_bits_per_original_sample_weighted": 8.18267178830559,
+          "total_bytes": 14379
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2001,
+            "european_stock_indices__DAX": 1893,
+            "european_stock_indices__FTSE": 1966,
+            "european_stock_indices__SMI": 1967,
+            "mauna_loa_co2__CO2": 480,
+            "mauna_loa_co2__adjusted_CO2": 204,
+            "seattle_weather__precipitation": 1161,
+            "seattle_weather__temp_max": 1661,
+            "seattle_weather__temp_min": 1585,
+            "seattle_weather__wind": 1511
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 7.719288119288119,
+          "method": "selector_C",
+          "series_wins": 9,
+          "total_bits_per_original_sample_weighted": 8.211125337885901,
+          "total_bytes": 14429
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2203,
+            "european_stock_indices__DAX": 1938,
+            "european_stock_indices__FTSE": 1997,
+            "european_stock_indices__SMI": 2008,
+            "mauna_loa_co2__CO2": 517,
+            "mauna_loa_co2__adjusted_CO2": 154,
+            "seattle_weather__precipitation": 1477,
+            "seattle_weather__temp_max": 1881,
+            "seattle_weather__temp_min": 1622,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 8.484143017476352,
+          "method": "selector_B",
+          "series_wins": 1,
+          "total_bits_per_original_sample_weighted": 9.01294636505904,
+          "total_bytes": 15838
+        },
+        {
+          "bytes_by_series": {
+            "european_stock_indices__CAC": 2203,
+            "european_stock_indices__DAX": 1938,
+            "european_stock_indices__FTSE": 1997,
+            "european_stock_indices__SMI": 2008,
+            "mauna_loa_co2__CO2": 517,
+            "mauna_loa_co2__adjusted_CO2": 324,
+            "seattle_weather__precipitation": 1477,
+            "seattle_weather__temp_max": 1881,
+            "seattle_weather__temp_min": 1622,
+            "seattle_weather__wind": 2041
+          },
+          "case_count": 10,
+          "mean_bits_per_value_unweighted": 8.680391213724548,
+          "method": "selector_A",
+          "series_wins": 0,
+          "total_bits_per_original_sample_weighted": 9.109688433632096,
+          "total_bytes": 16008
+        }
+      ]
+    }
+  ],
+  "status": "PASS_PRIMARY_RUN_AND_STREAMS_VERIFIED",
+  "threshold_winners": {
+    "joint_relL2_and_range_normalized_Linf": {
+      "best_exhaustive_selector_bytes": 15883,
+      "best_exhaustive_selectors": [
+        "selector_C",
+        "selector_D"
+      ],
+      "best_fixed_or_direct_method_bytes": 16757,
+      "best_fixed_or_direct_methods": [
+        "sz3_rel"
+      ]
+    },
+    "relL2_only": {
+      "best_exhaustive_selector_bytes": 14379,
+      "best_exhaustive_selectors": [
+        "selector_D"
+      ],
+      "best_fixed_or_direct_method_bytes": 15457,
+      "best_fixed_or_direct_methods": [
+        "dense_shuffle_zstd"
+      ]
+    }
+  }
+}

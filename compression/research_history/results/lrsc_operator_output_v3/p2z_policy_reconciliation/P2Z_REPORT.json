@@ -1,0 +1,41 @@
+{
+  "GET_attempts": 0,
+  "candidate_frozen": false,
+  "corruption_rejections": 665,
+  "csv_effective_limit_bytes": 100000000,
+  "excluded_mock_slots": 1,
+  "final_preregistration_frozen": false,
+  "historical_final_holdouts_touched": false,
+  "interpretation": "100% deterministic mock input; no real-world LRSC compression superiority established",
+  "known_prior_parser_differences_reconciled_in_adapter": 5,
+  "mock_fixed_slots": 96,
+  "mock_sources": 3,
+  "p2q_source_files_sha256_verified": 10,
+  "p2y_byte_identical_streams": 665,
+  "p2y_primary_paired_synthetic_saved_bytes": 569,
+  "policy": "P2Z_POLICY_DRAFT_v1",
+  "prior_evidence_verified": {
+    "P2R": 8,
+    "P2T": 9,
+    "P2X": 9,
+    "P2Y": 12
+  },
+  "prospective_data_downloaded": false,
+  "remaining_gates": [
+    "Independent review of P2Z policy and five behavioral decisions",
+    "Complete bounded HTTP transport + write-once raw acquisition/provenance; no production GET yet",
+    "Complete evaluators and all dependency hashes + independent decoder audit",
+    "Fully frozen source acquisition, sample selection, model/metric policy and final preregistration before first prospective GET",
+    "Historical final holdouts remain off limits"
+  ],
+  "sentinel_count_scope": "P2X-valid slots only; otherwise excluded P2X slots remain excluded without raw values",
+  "seven_method_streams": 665,
+  "short_source_rejected": true,
+  "source_lock_sha256_verified": 8,
+  "status": "P2Z_OFFLINE_SEMANTIC_RECONCILIATION_DRAFT_NOT_FINAL",
+  "unit_tests": 45,
+  "uses_frozen_p2r_transform": true,
+  "uses_only_p2x_parser": true,
+  "valid_mock_slots": 95,
+  "zip_effective_limit_bytes": 50000000
+}

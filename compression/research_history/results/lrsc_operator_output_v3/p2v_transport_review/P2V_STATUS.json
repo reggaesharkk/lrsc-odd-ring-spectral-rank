@@ -1,0 +1,40 @@
+{
+  "archive_hashes_known": false,
+  "archive_http_verified": false,
+  "frozen_p2m_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "frozen_p2r_ingestion_sha256": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "frozen_p2t_evaluator_sha256": "189f779e2eac4bce8330b11c307729667a8412accc90a7599cbffa9563ba2e48",
+  "full_ingestion_transport_frozen": false,
+  "full_preregistration_frozen": false,
+  "historical_holdouts_touched": false,
+  "metadata_head_requests_made": 0,
+  "next_gate": "Optional authorized metadata-only HEAD and independent review; then complete and freeze bounded GET/ZIP/GZIP/CSV+evaluator before any prospective acquisition",
+  "offline_unit_tests": 26,
+  "p2u_evidence_sha256_verified": 8,
+  "p2u_runtime_lock_sha256": "a4ed7385c1e81bb99ad573d2ee1463c57eb12c1fd377a764de13b71c260117bc",
+  "p2u_source_plan_sha256": "86a10465e6c5964faa43053f1395afcd8eaec79e1b0a70fd765b70a2ff767425",
+  "planned_slots": 96,
+  "planned_sources": 3,
+  "production_approved": false,
+  "prospective_observations_downloaded": false,
+  "reference_p2t_method_totals": {
+    "dense_fp16_zlib": 17686,
+    "dense_fp16_zstd": 18335,
+    "generic_identity_sparse": 20691,
+    "generic_support_matched": 38169,
+    "p2m_frozen": 11802,
+    "raw_fp32": 39360,
+    "raw_fp64": 77376
+  },
+  "reference_p2t_replay_records": 672,
+  "software_versions": {
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "zstandard": {
+      "backend": "python-zstandard",
+      "version": "0.25.0"
+    }
+  },
+  "status": "P2V_OFFLINE_TRANSPORT_PREFLIGHT_NOT_FINAL"
+}

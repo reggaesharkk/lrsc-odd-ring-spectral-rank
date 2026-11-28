@@ -1,0 +1,55 @@
+{
+  "status": "P2_FOUNDATION_ONLY_NOT_LOCKED",
+  "development_windows": 96,
+  "final_test_windows_evaluated": 0,
+  "tolerance": 0.001,
+  "baselines_completed": [
+    "raw_FP16",
+    "raw_FP32",
+    "zlib_FP16",
+    "zlib_FP32"
+  ],
+  "baselines_still_required": [
+    "sparse_Fourier",
+    "DCT",
+    "Haar_wavelet",
+    "Zstandard"
+  ],
+  "independent_decoder": true,
+  "all_windows_passed": true,
+  "source_sha256": {
+    "data": "acc08a6f9bbf43f47b370b2d41a283bf4458dbb0bd397c7e374dfc2f6780412d",
+    "encoder": "12ef93182e6a9a11161d884d922b7b440714844fac89c3c956133c0ac81f0edc",
+    "decoder": "be7031459f6d49f2e0bcaf688ede7c0b3b793ff6a561d66cec8acbd39ae8a3d9",
+    "runner": "04e2f5e340071bfb07ad76c5768f92d62c11e138d11c4aee3dfbe52798224822"
+  },
+  "summary": {
+    "masked_redistribution": {
+      "cases": 32,
+      "winner_counts": {
+        "zlib_FP16": 20,
+        "raw_FP16": 12
+      },
+      "mean_encoded_bytes": 200.5625,
+      "maximum_error": 0.0002503965148921415
+    },
+    "ungated_transport_control": {
+      "cases": 32,
+      "winner_counts": {
+        "zlib_FP16": 22,
+        "raw_FP16": 10
+      },
+      "mean_encoded_bytes": 190.03125,
+      "maximum_error": 0.0002482338621816759
+    },
+    "phase_randomized_control": {
+      "cases": 32,
+      "winner_counts": {
+        "zlib_FP16": 20,
+        "raw_FP16": 12
+      },
+      "mean_encoded_bytes": 203.0,
+      "maximum_error": 0.0002623440078078336
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "status": "experimental_not_certified",
+  "cases": 112,
+  "relative_l2_tolerance": 0.001,
+  "v3_source_sha256": "807ed0f00fd1fcac62be9cbf5d59f1c7d7d068757d0e237ea48339e0a42bd10e",
+  "v2_source_sha256": "ef686b62277db2f93770e2d4a49fde59ce7bf443d04b4932da172fba4dbe69af",
+  "scope": "Adds directly encoded FP16 controls to the existing seeded v3 benchmark. These are not external validation datasets.",
+  "summary": {
+    "LRSC_mix_noise_0.02pct": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v3_bytes": 47.25,
+      "mean_v4_bytes": 47.25,
+      "additional_bytes_saved": 0
+    },
+    "arbitrary_LRSC_3ch": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v3_bytes": 42.75,
+      "mean_v4_bytes": 42.75,
+      "additional_bytes_saved": 0
+    },
+    "arbitrary_LRSC_5ch": {
+      "cases": 16,
+      "winner_counts": {
+        "adaptive_LRSC": 16
+      },
+      "mean_v3_bytes": 47.25,
+      "mean_v4_bytes": 47.25,
+      "additional_bytes_saved": 0
+    },
+    "random_control": {
+      "cases": 16,
+      "winner_counts": {
+        "raw_FP16": 16
+      },
+      "mean_v3_bytes": 217.0,
+      "mean_v4_bytes": 210.0,
+      "additional_bytes_saved": 112
+    },
+    "shifted_target": {
+      "cases": 16,
+      "winner_counts": {
+        "sparse_Fourier": 2,
+        "zlib_FP16": 14
+      },
+      "mean_v3_bytes": 193.0,
+      "mean_v4_bytes": 191.0625,
+      "additional_bytes_saved": 31
+    },
+    "smooth_multitone": {
+      "cases": 16,
+      "winner_counts": {
+        "sparse_Fourier": 16
+      },
+      "mean_v3_bytes": 33.0,
+      "mean_v4_bytes": 33.0,
+      "additional_bytes_saved": 0
+    },
+    "target_noise_0.02pct": {
+      "cases": 16,
+      "winner_counts": {
+        "v1_fixed": 16
+      },
+      "mean_v3_bytes": 30.0,
+      "mean_v4_bytes": 30.0,
+      "additional_bytes_saved": 0
+    }
+  }
+}

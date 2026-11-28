@@ -1,0 +1,53 @@
+{
+  "status": "P3E_DIAGNOSTIC_NOT_CODEC",
+  "development_windows": 96,
+  "final_test_windows_evaluated": 0,
+  "original_lrsc_stress_threshold": 0.08,
+  "phase2_v2_transport_gate_threshold": 0.06,
+  "channel_closure_verified": true,
+  "constant_shift_invariance_verified": true,
+  "fixed_mean_noninjectivity_counterexample": {
+    "distinct_input_l2_distance": 0.09949874371066193,
+    "difference_between_means": 0.0,
+    "first_max_stress": 1.8467953829454498e-05,
+    "second_max_stress": 1.8472366645773335e-05,
+    "first_target_norm": 0.0,
+    "second_target_norm": 0.0,
+    "same_operator_output": true
+  },
+  "family_results": {
+    "masked_redistribution": {
+      "windows": 32,
+      "windows_with_active_stress_mask": 4,
+      "mean_active_stress_nodes": 1.28125,
+      "nonzero_operator_targets": 4,
+      "k11_passing_operator_targets": 0,
+      "mean_k11_error_on_nonzero_targets": 0.13780387495906957
+    },
+    "ungated_transport_control": {
+      "windows": 32,
+      "windows_with_active_stress_mask": 4,
+      "mean_active_stress_nodes": 1.28125,
+      "nonzero_operator_targets": 4,
+      "k11_passing_operator_targets": 0,
+      "mean_k11_error_on_nonzero_targets": 0.1390680746494652
+    },
+    "phase_randomized_control": {
+      "windows": 32,
+      "windows_with_active_stress_mask": 4,
+      "mean_active_stress_nodes": 1.34375,
+      "nonzero_operator_targets": 4,
+      "k11_passing_operator_targets": 0,
+      "mean_k11_error_on_nonzero_targets": 0.12727514432143006
+    }
+  },
+  "source_sha256": "1742f32a03adc8aa66b18396c2bb8c14679479b85ba76f82fb785f28f196fb1a",
+  "development_data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "limitations": [
+    "No encoded bitstream",
+    "No input reconstruction from LRSC output",
+    "Source-dependent dictionary unavailable to an ordinary decoder unless represented or transmitted",
+    "Original K11 certificate does not transfer to arbitrary inputs",
+    "Zero operator targets are not counted as successful relative-error approximations"
+  ]
+}

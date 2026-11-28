@@ -1,0 +1,158 @@
+{
+  "approved_archive_members": {
+    "uci_447": {
+      "CE.txt": {
+        "bytes": 911516,
+        "sha256": "2adc6e258be8e3b7a303b7962f485a7984099cea21248c3bf9f18c7d87283c09"
+      },
+      "CP.txt": {
+        "bytes": 779343,
+        "sha256": "63f60132cb5a30879c6f5c73640a39c69e416013195fe62dafe5133b0747baf4"
+      },
+      "EPS1.txt": {
+        "bytes": 87411594,
+        "sha256": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9"
+      },
+      "FS1.txt": {
+        "bytes": 7581926,
+        "sha256": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375"
+      },
+      "FS2.txt": {
+        "bytes": 8271923,
+        "sha256": "5ee983f88e15ee054846b183224ebcab568b07e3bbe70a4f7f838e603cf1177f"
+      },
+      "PS1.txt": {
+        "bytes": 91391892,
+        "sha256": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0"
+      },
+      "PS2.txt": {
+        "bytes": 82373611,
+        "sha256": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5"
+      },
+      "PS3.txt": {
+        "bytes": 69916801,
+        "sha256": "e671e83d99f37bcfe001fed22cb429002a9da8cad026f8abe4c1b7b284c8637f"
+      },
+      "PS4.txt": {
+        "bytes": 46698180,
+        "sha256": "fb58417e4a2c4f11d5614b31813b6942eb97f50690688d045090e3e4db2b252f"
+      },
+      "PS5.txt": {
+        "bytes": 77776429,
+        "sha256": "42b08cddc1fda06ae0b1c665e208680deb7ad1fff9b9cd9b9879a5820fdf4eca"
+      },
+      "PS6.txt": {
+        "bytes": 77875407,
+        "sha256": "9588d363210ab250cf179d930b6b8831643b55bfd8460e54374df18f37456573"
+      },
+      "SE.txt": {
+        "bytes": 824838,
+        "sha256": "4c04994cb28b82c001b4931acecf8099e9fe5c864f361c0a7435fbf8745361a1"
+      },
+      "TS1.txt": {
+        "bytes": 904586,
+        "sha256": "49cae5e9013d8e230698d95f53a98bb77fedfe3c86985b812cf701dcc9ef06d8"
+      },
+      "TS2.txt": {
+        "bytes": 910594,
+        "sha256": "34115a5b86886d83c0592c1ed259605634a8c83d3a051e97bf3e5790f1db58fa"
+      },
+      "TS3.txt": {
+        "bytes": 908805,
+        "sha256": "cc271852b4caad39a3b8f5c36d948b57f6cab761dad8b4c7bdd7cb7e99c0b980"
+      },
+      "TS4.txt": {
+        "bytes": 910127,
+        "sha256": "548b903f7cd4ea7f2497c0063bdda4bdf8793d55ff43a7d694b8cb835eaf2f55"
+      },
+      "VS1.txt": {
+        "bytes": 778499,
+        "sha256": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99"
+      },
+      "description.txt": {
+        "bytes": 4044,
+        "sha256": "a115e362976a4532bc7d28c471caa257514584bb3f4f6f06f760ca1236761a63"
+      },
+      "documentation.txt": {
+        "bytes": 4719,
+        "sha256": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4"
+      },
+      "profile.txt": {
+        "bytes": 31196,
+        "sha256": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a"
+      }
+    },
+    "uci_791": {
+      "Data Description_Metro.pdf": {
+        "bytes": 81208,
+        "sha256": "b00fac0e8899854078309bef4adaa480d82ecf14dc81c5097c3646973e824127"
+      },
+      "MetroPT3(AirCompressor).csv": {
+        "bytes": 218300507,
+        "sha256": "db30ccb4ea402e3c8bf2c99db06e288d4f2a772f6928f9dbe26a920d69793e24"
+      }
+    }
+  },
+  "approved_data_endpoints": {
+    "uci_447": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+    "uci_791": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip"
+  },
+  "approved_parser_contract": {
+    "uci_447_channel_files": {
+      "EPS1": "EPS1.txt",
+      "FS1": "FS1.txt",
+      "PS1": "PS1.txt",
+      "TS1": "TS1.txt"
+    },
+    "uci_447_selected_channel_widths": {
+      "EPS1": 6000,
+      "FS1": 600,
+      "PS1": 6000,
+      "TS1": 60
+    },
+    "uci_447_selected_cycle_rows": 2205,
+    "uci_791_data_rows": 1516948,
+    "uci_791_full_header": [
+      "",
+      "timestamp",
+      "TP2",
+      "TP3",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current",
+      "COMP",
+      "DV_eletric",
+      "Towers",
+      "MPG",
+      "LPS",
+      "Pressure_switch",
+      "Oil_level",
+      "Caudal_impulses"
+    ],
+    "uci_791_no_header_renaming": true,
+    "uci_791_required_channels": [
+      "TP2",
+      "TP3",
+      "H1",
+      "DV_pressure",
+      "Reservoirs",
+      "Oil_temperature",
+      "Motor_current"
+    ]
+  },
+  "approved_source_ids": [
+    "uci_791",
+    "uci_447"
+  ],
+  "approved_source_receipt_sha256": "b7d4cde1df63ca7d348fb1d3513468b4af62eda13adb5d41361ef9fcd6650a0f",
+  "authorization_bound_utc": "2026-11-25T10:41:03+00:00",
+  "independence_attestation_reference": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_final_review_corrections_20261125\\P10_M4_SOURCE_INDEPENDENCE_ATTESTATION.md",
+  "review_zip_sha256": "c7fcc72cfa2874a8f29393dcffdefe5a955722d4d209caa115202a23a8859819",
+  "reviewed_candidate_manifest_sha256": "c70476a7549b49215eaf3799ba25cbcae49cb366b716398807c82acd0166643d",
+  "schema": "lrsc.p10-m4.separate-user-evaluation-authorization.v1",
+  "separate_user_authorization": true,
+  "status": "APPROVED_FOR_ACQUISITION_AND_EVALUATION",
+  "user_authorization_reference": "P10_M4_USER_AUTHORIZATION_RECORD.md"
+}

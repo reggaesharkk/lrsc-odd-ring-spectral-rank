@@ -1,0 +1,1 @@
+must specify uncompressed or compressed input file via -i or -z

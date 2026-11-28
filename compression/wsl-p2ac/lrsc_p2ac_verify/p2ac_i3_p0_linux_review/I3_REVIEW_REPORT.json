@@ -1,0 +1,26 @@
+{
+  "crash_safe_custody_certified": false,
+  "historical_holdouts_accessed": false,
+  "i2_r1_source_hashes_verified": 7,
+  "i3_source_hashes_verified": 9,
+  "i3_unit_test_scope": "OFFLINE_HTTP_INJECTION_AND_MOCK_DNS_ONLY",
+  "i3_unit_tests_passed": 33,
+  "identifier": "LRSC_V3_P2AC_I3_P0_OFFLINE_REVIEW_2026_11_23",
+  "independent_decoder_certified": false,
+  "production_https_certified": false,
+  "prospective_data_accessed": false,
+  "r2_source_hashes_verified": 13,
+  "real_network_requests": 0,
+  "release_decision": "NO_GO_FOR_PROSPECTIVE_GET",
+  "required_signoffs": [
+    "I3-01 independently approve numeric/source units, exact decimal spelling and sentinels",
+    "I3-02 independently audit integrated live TLS and bounded GET against local TLS fault server",
+    "I3-03 implement and test durable trusted-root and complete failed-attempt journal + crash recovery",
+    "I3-04 independently audit and freeze encoder-decoder and native dependency closure",
+    "I3-05 implement matched LRSC-off ablation and freeze full selection overhead rules",
+    "I3-06 freeze scientific inference / reporting design with cluster structure",
+    "I3-07 sign final protocol and explicitly authorize first exact-source prospective acquisition"
+  ],
+  "scientific_preregistration_frozen": false,
+  "status": "P2AC_I3_P0_OFFLINE_REVIEW_COMPLETE_NOT_PRODUCTION"
+}

@@ -1,0 +1,16 @@
+{
+  "archive_limits": {
+    "compressed_bytes_per_archive": 2147483648,
+    "max_archive_entries_including_directories": 32,
+    "max_file_members": 32,
+    "total_uncompressed_bytes_per_archive": 2147483648
+  },
+  "datasets": {},
+  "error": "MetroPT header lacks documented index/timestamp columns",
+  "error_type": "RuntimeError",
+  "failed_utc": "2026-11-25T10:34:17+00:00",
+  "schema": "lrsc.p10-m4.archive-structural-verification.v1",
+  "scope": "archive and source schema only; measurement values were not converted, summarized, plotted, or used for algorithm decisions",
+  "status": "FAIL_SOURCE_PROPERTY_CONFLICT_STOP_BEFORE_EVALUATION",
+  "verified_utc": "2026-11-25T10:34:16+00:00"
+}

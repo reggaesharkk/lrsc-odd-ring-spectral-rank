@@ -1,0 +1,13 @@
+{
+  "development_encoded_bytes": 12251,
+  "development_streams": 142,
+  "final_holdouts_evaluated_by_p2o": 0,
+  "p2n_evidence_entries": 2,
+  "p2n_status_verified": true,
+  "package_entries": 161,
+  "production_approved": false,
+  "prospective_data_sources_frozen": false,
+  "source_code_frozen_for_research": true,
+  "source_lock_sha256": "90c1245c9b2f392ecc2a1fc828ec67c08aa55804696af5d67140b4a90e5ee2dd",
+  "status": "P2O_SOURCE_SNAPSHOT_CREATED"
+}

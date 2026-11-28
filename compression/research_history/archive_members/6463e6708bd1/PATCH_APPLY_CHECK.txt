@@ -1,0 +1,10 @@
+checking file shark_protocol/kernel.py
+checking file tools/verify_exported_ledger.py
+checking file tests/test_k11_security_investigation.py
+patching file shark_protocol/kernel.py
+patching file tools/verify_exported_ledger.py
+patching file tests/test_k11_security_investigation.py
+
+Exact target file comparisons: 3/3 passed
+Wrote 80 SHA-256 entries to /mnt/data/shark_v10_k11_patch_replay/MANIFEST_SHA256.txt
+manifest entries=80 actual=80 missing=[] unlisted=[] mismatched=[]

@@ -1,0 +1,41 @@
+{
+  "acquisition_final_receipt_sha256": "47e446611258d7dfda6d1b055791c097208be026939cfe69254d185d5f75f34d",
+  "all_case_rows_pass_reconstruction_gate": true,
+  "approved_candidate_file_inventory_sha256": "c70476a7549b49215eaf3799ba25cbcae49cb366b716398807c82acd0166643d",
+  "archive_member_hashes_verified": 22,
+  "authorization_manifest_sha256": "c70476a7549b49215eaf3799ba25cbcae49cb366b716398807c82acd0166643d",
+  "authorization_review_zip_sha256": "c7fcc72cfa2874a8f29393dcffdefe5a955722d4d209caa115202a23a8859819",
+  "case_rows": 7744,
+  "case_stream_references_and_hashes_verified": 7744,
+  "completed_utc": "2026-11-25T11:50:54+00:00",
+  "criteria": [
+    "joint_relL2_and_range_normalized_Linf",
+    "relL2_only"
+  ],
+  "direct_method_rows": 7040,
+  "evaluation_receipt_sha256": "3470e6758894f34c39ac15f05d6108cfb391e553c098893991f575c5c55f61c9",
+  "evidence_manifest_file_count_before_receipt": 18295,
+  "evidence_manifest_verification": "PASS_ALL_ENTRIES",
+  "fresh_runtime_pin_status": "PASS_FRESH_RUNTIME_PINS",
+  "object_count": 176,
+  "run_directory": "M4_COMPLETE_20261125T104911Z_17a607c0",
+  "run_summary_sha256": "bb58ee569643e7d13aea3abeb53697b78ddf8e6963a6d1b6298429ed3bd2c960",
+  "sample_count": 661312,
+  "schema": "lrsc.p10-m4.real-execution-receipt.v1",
+  "selector_rows": 704,
+  "source_independence_attestation_sha256": "e4ea1708e3eeb65e11435c743423551038f44b8ada32c982a23ca62a0d0766d0",
+  "source_receipt_sha256": "b7d4cde1df63ca7d348fb1d3513468b4af62eda13adb5d41361ef9fcd6650a0f",
+  "status": "PASS_COMPLETE",
+  "user_authorization_reference": "P10_M4_USER_AUTHORIZATION_RECORD.md",
+  "windows_job_receipt": {
+    "memory_limit_bytes": 2147483648,
+    "peak_job_memory_bytes": 171700224,
+    "process_exit_code": 0
+  },
+  "wsl_scope": {
+    "enforced_by": "/usr/bin/systemd-run --user --scope",
+    "memory_max_bytes": 1073741824,
+    "memory_swap_max_bytes": 0,
+    "tasks_max": 64
+  }
+}

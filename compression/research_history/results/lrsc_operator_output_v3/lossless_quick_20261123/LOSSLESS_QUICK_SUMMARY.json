@@ -1,0 +1,98 @@
+{
+  "algorithm": "raw/delta/xor/shuffle8 + zstd 6 with full header counted",
+  "claim": "Byte-exact SHA-256 reconstruction; no guarantee of improvement over reference zstd",
+  "no_new_network_requests": true,
+  "not_a_holdout_test": true,
+  "not_p2m": true,
+  "not_prospective": true,
+  "rows": [
+    {
+      "bytes_preserved_exactly": true,
+      "candidate_bytes": 25559,
+      "candidate_encoding_ms_single_run": 13.73,
+      "candidate_gain_vs_zstd_bytes": -14,
+      "candidate_gain_vs_zstd_percent": -0.055,
+      "candidate_mode": "raw_zstd",
+      "candidate_reduction_from_original_percent": 58.007,
+      "compressed_files": {
+        "candidate": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\EuStockMarkets.csv.lrsc_l0",
+        "gzip": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\EuStockMarkets.csv.gzip",
+        "zstd": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\EuStockMarkets.csv.zst"
+      },
+      "compressed_sha256": {
+        "candidate": "517132baa0c0657dcfa910e46ea14ca96d6887c1e23a1b7c21f21179853e98b8",
+        "gzip": "dc27d50f8257ba4e7825cf9083322481092b27c3ffe9e7a405510b139cf3b02b",
+        "zstd": "ff14332f43b96da1414bfec3ba5be1f23c173b1011da81146317c99f07b0c56c"
+      },
+      "file": "EuStockMarkets.csv",
+      "gzip_bytes": 25607,
+      "input_bytes": 60865,
+      "input_path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\real_data_p2f\\source_snapshots\\EuStockMarkets.csv",
+      "input_sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+      "known_p2f_source_sha256_matched": true,
+      "zstd_bytes": 25545
+    },
+    {
+      "bytes_preserved_exactly": true,
+      "candidate_bytes": 11524,
+      "candidate_encoding_ms_single_run": 10.007,
+      "candidate_gain_vs_zstd_bytes": -14,
+      "candidate_gain_vs_zstd_percent": -0.122,
+      "candidate_mode": "raw_zstd",
+      "candidate_reduction_from_original_percent": 76.101,
+      "compressed_files": {
+        "candidate": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\seattle-weather.csv.lrsc_l0",
+        "gzip": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\seattle-weather.csv.gzip",
+        "zstd": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\seattle-weather.csv.zst"
+      },
+      "compressed_sha256": {
+        "candidate": "717db577e620b735d6a597699d22e99d7a1f21c77a856c5808b616409f631211",
+        "gzip": "d7359bd96d141a20fbb75ecd5022bf9a2ccaf6ebc4351beeb40aea9932eecfc1",
+        "zstd": "172908ac9ed14ff9ffadc583b925a93caee145a43abfb19f0ff6cfd997e39fd7"
+      },
+      "file": "seattle-weather.csv",
+      "gzip_bytes": 11417,
+      "input_bytes": 48219,
+      "input_path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\real_data_p2f\\source_snapshots\\seattle-weather.csv",
+      "input_sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+      "known_p2f_source_sha256_matched": true,
+      "zstd_bytes": 11510
+    },
+    {
+      "bytes_preserved_exactly": true,
+      "candidate_bytes": 5476,
+      "candidate_encoding_ms_single_run": 4.404,
+      "candidate_gain_vs_zstd_bytes": -14,
+      "candidate_gain_vs_zstd_percent": -0.256,
+      "candidate_mode": "raw_zstd",
+      "candidate_reduction_from_original_percent": 70.475,
+      "compressed_files": {
+        "candidate": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\co2-concentration.csv.lrsc_l0",
+        "gzip": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\co2-concentration.csv.gzip",
+        "zstd": "D:\\2111\\results\\lrsc_operator_output_v3\\lossless_quick_20261123\\co2-concentration.csv.zst"
+      },
+      "compressed_sha256": {
+        "candidate": "828e7bd70dd27f28617a56d2e7f007d0402e8de1bf1dd77532885f847c130ff9",
+        "gzip": "805e31b389f7fdfea0cb02614439c13b749090989be3ae2982144f10dba3b329",
+        "zstd": "4b554e5a3a909ad10e332e982492891dfd5ad564a2d575ecd8fe6c27c314372a"
+      },
+      "file": "co2-concentration.csv",
+      "gzip_bytes": 5595,
+      "input_bytes": 18547,
+      "input_path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\real_data_p2f\\source_snapshots\\co2-concentration.csv",
+      "input_sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb",
+      "known_p2f_source_sha256_matched": true,
+      "zstd_bytes": 5462
+    }
+  ],
+  "status": "EXPLORATORY_LOSSLESS_NOT_LRSC_SPECIFIC",
+  "totals": {
+    "candidate_bytes": 42559,
+    "candidate_gain_vs_zstd_bytes": -42,
+    "candidate_reduction_from_original_percent": 66.655,
+    "gzip_bytes": 42619,
+    "input_bytes": 127631,
+    "zstd_bytes": 42517
+  },
+  "zstd_backend": "python-zstandard 0.25.0"
+}

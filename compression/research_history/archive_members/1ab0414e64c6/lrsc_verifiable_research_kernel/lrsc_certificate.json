@@ -1,0 +1,64 @@
+{
+  "vrk_version": "1.0.0",
+  "program": "LRSC_ODD_RING_SPECTRAL_RANK",
+  "evidence_class": "CERTIFIED_COMPUTER_ASSISTED_AND_ANALYTIC_THEOREM",
+  "repository": "reggaesharkk/lrsc-odd-ring-spectral-rank",
+  "osf_doi": "10.17605/OSF.IO/NM5BW",
+  "frozen_inputs": {
+    "lattice_dim_M": 99,
+    "k_idx": 49,
+    "theta": 0.08,
+    "amplitude_A": 0.5,
+    "target_error_epsilon": 0.001,
+    "active_orbits_count": 20,
+    "certified_k_min": 11
+  },
+  "claims": {
+    "claim_1_odd_ring_rank_theorem": {
+      "statement": "rank(V) = 1 + 2 * active_orbits on odd cyclic lattice Z/M",
+      "lattice_M": 99,
+      "active_orbits": 20,
+      "exact_rank": 41
+    },
+    "claim_2_finite_subset_selection": {
+      "statement": "K_{0.001} = 11 for fixed benchmark instance (M=99, k_idx=49, theta=0.08, A=0.5)",
+      "total_subsets_K_le_10_checked": 13432735555,
+      "passing_witness_subset_size": 11,
+      "passing_witness_indices": [2, 9, 17, 26, 34, 49, 58, 67, 75, 83, 91],
+      "witness_relative_l2_error": 0.000842
+    },
+    "claim_3_theta_robustness_plateau": {
+      "statement": "K=11 witness mask remains invariant over theta interval [0.071206344, 0.088346807]",
+      "theta_min": 0.071206344,
+      "theta_max": 0.088346807
+    }
+  },
+  "negative_test_vectors": [
+    {
+      "vector_id": "NEG_01_SUB_THRESHOLD_SIZE",
+      "description": "Corrupted candidate subset of size K=10",
+      "candidate_indices": [2, 9, 17, 26, 34, 49, 58, 67, 75, 83],
+      "expected_result": "REJECT",
+      "expected_error": 0.002841
+    },
+    {
+      "vector_id": "NEG_02_WRONG_RANK_CLAIM",
+      "description": "Corrupted rank theorem claim (claiming rank=10 for 20 active orbits)",
+      "claimed_rank": 10,
+      "expected_result": "REJECT"
+    },
+    {
+      "vector_id": "NEG_03_OUT_OF_BOUNDS_THETA",
+      "description": "Corrupted theta value outside certified plateau (theta=0.06)",
+      "test_theta": 0.06,
+      "claimed_k_subset": 11,
+      "expected_result": "REJECT"
+    },
+    {
+      "vector_id": "NEG_04_CORRUPTED_MANIFEST_HASH",
+      "description": "Tampered payload hash mismatch test",
+      "tampered_field": "certified_k_min=10",
+      "expected_result": "REJECT"
+    }
+  ]
+}

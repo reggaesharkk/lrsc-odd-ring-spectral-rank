@@ -1,0 +1,22 @@
+test_all_descriptors (test_wire.WireTests.test_all_descriptors) ... ok
+test_all_rank_small (test_wire.WireTests.test_all_rank_small) ... ok
+test_all_tails (test_wire.WireTests.test_all_tails) ... ok
+test_every_bit_flip (test_wire.WireTests.test_every_bit_flip) ... ok
+test_every_truncation (test_wire.WireTests.test_every_truncation) ... ok
+test_fixed_vectors (test_wire.WireTests.test_fixed_vectors) ... ok
+test_header_fields_with_valid_crc (test_wire.WireTests.test_header_fields_with_valid_crc) ... ok
+test_invalid_rank_valid_crc (test_wire.WireTests.test_invalid_rank_valid_crc) ... ok
+test_invalid_scale_valid_crc (test_wire.WireTests.test_invalid_scale_valid_crc) ... ok
+test_nonfinite_arithmetic (test_wire.WireTests.test_nonfinite_arithmetic) ... ok
+test_nonfinite_payloads (test_wire.WireTests.test_nonfinite_payloads) ... ok
+test_oracle (test_wire.WireTests.test_oracle) ... ok
+test_rank_boundaries (test_wire.WireTests.test_rank_boundaries) ... ok
+test_raw_signed_zero (test_wire.WireTests.test_raw_signed_zero) ... ok
+test_tail_sparse_rejected (test_wire.WireTests.test_tail_sparse_rejected) ... ok
+test_trailing_data (test_wire.WireTests.test_trailing_data) ... ok
+test_wire_sizes (test_wire.WireTests.test_wire_sizes) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.344s
+
+OK

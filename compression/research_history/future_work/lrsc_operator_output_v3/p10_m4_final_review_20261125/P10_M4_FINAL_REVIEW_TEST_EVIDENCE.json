@@ -1,0 +1,80 @@
+{
+  "acquisition_authorized": false,
+  "audited_base_candidate": {
+    "all_listed_files_match": true,
+    "manifest_entries": 68,
+    "manifest_sha256": "388021d5e03859885a89588eceb80cc075190d09b95cc2832df8ababfea00bb5"
+  },
+  "candidate_frozen": false,
+  "cloud_provisioned": false,
+  "frozen_reference_tree_unchanged": true,
+  "github_changed": false,
+  "historical_holdouts_accessed": false,
+  "latest_run_id": "20261125T090822Z",
+  "preflight_transcript": "P10_M4_FINAL_REVIEW_PREFLIGHT_20261125T090822Z.txt",
+  "protocol_coordinates_and_pin_manifest_unchanged_from_base": {
+    "P10_M4_PINNED_IMPLEMENTATION.json": true,
+    "P10_M4_PROTOCOL_SETTINGS.json": true,
+    "PROPOSED_TELEMETRY_COORDINATES.csv": true
+  },
+  "sanitized_loader": {
+    "codec_configurations": 4,
+    "evidence": "P10_M4_SANITIZED_LOADER_VERIFICATION.json",
+    "resolved_file_records": 26,
+    "status": "PASS_SANITIZED_M2B2_RUNTIME_PRECEDENCE"
+  },
+  "scope": "synthetic fixtures and metadata only; no prospective dataset access",
+  "status": "PASS_FINAL_REVIEW_PREFLIGHT",
+  "synthetic_end_to_end": {
+    "candidate_and_selector_corruption_rejected": true,
+    "case_rows": 88,
+    "criteria": [
+      "joint_relL2_and_range_normalized_Linf",
+      "relL2_only"
+    ],
+    "direct_method_count": 20,
+    "native_direct_independent_redecodes": 16,
+    "native_selected_stream_redecodes": 0,
+    "result": "synthetic_smoke/M4_SYNTHETIC_20261125T092034Z_9aff7dee/P10_M4_SYNTHETIC_SMOKE.json",
+    "saved_selector_stream_independent_redecodes": 8,
+    "selector_rows": 8,
+    "selector_selection_independent_redecodes": 8,
+    "status": "PASS_SYNTHETIC_END_TO_END"
+  },
+  "timestamp_utc": "2026-11-25T09:22:04+00:00",
+  "uci_download_link_inspection": {
+    "archive_requested": false,
+    "evidence": "P10_M4_UCI_DOWNLOAD_LINKS.json",
+    "exact_endpoints": {
+      "447": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+      "791": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip"
+    },
+    "metadata_pages_returned_http_200": true,
+    "redirect_chain_verified": false,
+    "status": "PASS_METADATA_LINKS_IDENTIFIED"
+  },
+  "unit_test_log": "P10_M4_FINAL_REVIEW_UNIT_TESTS_20261125T090822Z.txt",
+  "unit_tests": {
+    "count": 11,
+    "status": "PASS"
+  },
+  "windows_job_limit": {
+    "latest_instrumented_smoke_exit_code": 0,
+    "latest_instrumented_smoke_job_evidence": "P10_M4_WINDOWS_JOB_SMOKE_V3.json",
+    "latest_instrumented_smoke_peak_job_memory_bytes": 111693824,
+    "peak_job_memory_bytes_smoke": 111509504,
+    "reviewed_run_cap_bytes": 2147483648,
+    "self_test_cap_bytes": 134217728,
+    "self_test_job_and_process_limits_read_back": true,
+    "status": "PASS",
+    "synthetic_512_mib_allocation_blocked": true
+  },
+  "wsl_cgroup_limit": {
+    "persistent_policy_changed": false,
+    "reviewed_run_cap_bytes": 1073741824,
+    "self_test_cap_readback_bytes": 134217728,
+    "status": "PASS",
+    "swap_max_bytes": 0,
+    "synthetic_256_mib_allocation_stopped": true
+  }
+}

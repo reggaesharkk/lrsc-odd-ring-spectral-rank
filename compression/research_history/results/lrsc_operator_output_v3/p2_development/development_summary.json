@@ -1,0 +1,24 @@
+{
+  "status": "V3_P2_DEVELOPMENT_GENERATED",
+  "development_outputs": 96,
+  "nonzero_outputs": 96,
+  "family_counts": {
+    "lrsc_sparse": 32,
+    "generic_sparse": 32,
+    "lrsc_rough": 32
+  },
+  "mean_true_preimage_support": {
+    "lrsc_sparse": 17.15625,
+    "generic_sparse": 17.15625,
+    "lrsc_rough": 58.84375
+  },
+  "max_source_blind_sparse_recovery_error": 1.7293587316837374e-14,
+  "final_outputs_generated": 0,
+  "original_phase2_final_holdout_accessed": false,
+  "numpy_version": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dataset_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "index_sha256": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+  "generator_sha256": "76adf24457ac04987832df47b51ef2bb039d5a7c3c808fe0e5454a953002af06",
+  "experimental_scope": "Fresh synthetic development outputs. Not an independent compression victory."
+}

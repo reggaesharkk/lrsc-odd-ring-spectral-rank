@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "phase_taus": [
+    0.001
+  ],
+  "rows": 80,
+  "passed": 80,
+  "failed": 0,
+  "ablation_rows": 4,
+  "series": 2,
+  "criteria": [
+    "joint_relL2_and_range_normalized_Linf",
+    "relL2_only"
+  ],
+  "methods": [
+    "affine",
+    "affine_outer_zstd",
+    "sparse_curvature",
+    "sparse_curvature_outer_zstd",
+    "dct",
+    "dct_outer_zstd",
+    "dst",
+    "dst_outer_zstd",
+    "constant_near_constant",
+    "constant_near_constant_outer_zstd",
+    "piecewise_linear",
+    "piecewise_linear_outer_zstd",
+    "dense_shuffle_zstd",
+    "dense_shuffle_zstd_outer_zstd",
+    "lossless_zstd",
+    "lossless_zstd_outer_zstd",
+    "selector_A",
+    "selector_B",
+    "selector_C",
+    "selector_D"
+  ],
+  "block_size": 256,
+  "selector_envelope_bytes": 13,
+  "selector_mode_ids": {
+    "dst": 1,
+    "dst_outer_zstd": 2,
+    "affine": 3,
+    "affine_outer_zstd": 4,
+    "constant_near_constant": 5,
+    "constant_near_constant_outer_zstd": 6,
+    "sparse_curvature": 7,
+    "sparse_curvature_outer_zstd": 8,
+    "dct": 9,
+    "dct_outer_zstd": 10,
+    "piecewise_linear": 11,
+    "piecewise_linear_outer_zstd": 12,
+    "dense_shuffle_zstd": 13,
+    "dense_shuffle_zstd_outer_zstd": 14,
+    "lossless_zstd": 15,
+    "lossless_zstd_outer_zstd": 16
+  },
+  "selector_candidate_sets": {
+    "A": [
+      "dst",
+      "dst_outer_zstd",
+      "affine",
+      "affine_outer_zstd",
+      "constant_near_constant",
+      "constant_near_constant_outer_zstd"
+    ],
+    "B": [
+      "dst",
+      "dst_outer_zstd",
+      "affine",
+      "affine_outer_zstd",
+      "constant_near_constant",
+      "constant_near_constant_outer_zstd",
+      "sparse_curvature",
+      "sparse_curvature_outer_zstd"
+    ],
+    "C": [
+      "dst",
+      "dst_outer_zstd",
+      "dct",
+      "dct_outer_zstd",
+      "affine",
+      "affine_outer_zstd",
+      "constant_near_constant",
+      "constant_near_constant_outer_zstd",
+      "piecewise_linear",
+      "piecewise_linear_outer_zstd",
+      "dense_shuffle_zstd",
+      "dense_shuffle_zstd_outer_zstd",
+      "lossless_zstd",
+      "lossless_zstd_outer_zstd"
+    ],
+    "D": [
+      "dst",
+      "dst_outer_zstd",
+      "dct",
+      "dct_outer_zstd",
+      "affine",
+      "affine_outer_zstd",
+      "constant_near_constant",
+      "constant_near_constant_outer_zstd",
+      "piecewise_linear",
+      "piecewise_linear_outer_zstd",
+      "dense_shuffle_zstd",
+      "dense_shuffle_zstd_outer_zstd",
+      "lossless_zstd",
+      "lossless_zstd_outer_zstd",
+      "sparse_curvature",
+      "sparse_curvature_outer_zstd"
+    ]
+  },
+  "windows_python": "3.12.10",
+  "windows_numpy": "2.5.3",
+  "windows_scipy": "1.18.1",
+  "wsl_blosc2": {
+    "ok": true,
+    "blosc2": "4.3.3",
+    "numpy": "2.3.5",
+    "python": "3.14.4",
+    "platform": "linux",
+    "roundtrip_check": "worker provides Blosc2 compress/decompress using this interpreter"
+  },
+  "blosc2_rpc_totals": {
+    "codec_seconds": {
+      "compress": 0.04137995899691305,
+      "decompress": 0.002689300988095056
+    },
+    "codec_calls": {
+      "compress": 220,
+      "decompress": 279
+    }
+  },
+  "m2a_source_sha256": {
+    "m2_codec.py": "4b02793fc3b6edb3b17fdd8986a2de70fce6d074fd7607215921668c2b24d46b",
+    "wire_encoder.py": "e66969c971ef22806ffdb9cd1c650ee6fdf867d73760e3785c69bc2e89fe2801",
+    "wire_decoder.py": "9ba4de584629eb00fb6a6d987d5171425157f6f46f32697b4e7ab52ee34a9666"
+  },
+  "m2b1_runner_sha256": "1167cf46a26501be9974376a969ab7aae43d648b360ec28a4952cb06ad4bb86e",
+  "m2a_prepare_seconds_and_candidate_counts": [
+    {
+      "series_id": "uci_791__TP2__00",
+      "m2a_candidate_generation_seconds": 0.017654399998718873,
+      "m2a_candidate_count": 39,
+      "dct_candidate_generation_seconds": 0.047927300009178,
+      "dct_candidate_count": 46,
+      "dst_candidate_generation_seconds": 0.04510940000182018,
+      "dst_candidate_count": 46,
+      "dense_candidate_generation_seconds": 0.0017732999986037612,
+      "dense_candidate_failures": [],
+      "lossless_zstd_encoding_seconds": 0.0003603999939514324,
+      "lossless_zstd_preflight_decode_seconds": 0.0002657000004546717
+    },
+    {
+      "series_id": "uci_447__TS1__00",
+      "m2a_candidate_generation_seconds": 0.00780069999746047,
+      "m2a_candidate_count": 39,
+      "dct_candidate_generation_seconds": 0.02475169999524951,
+      "dct_candidate_count": 46,
+      "dst_candidate_generation_seconds": 0.02391620000707917,
+      "dst_candidate_count": 46,
+      "dense_candidate_generation_seconds": 0.0015524999907938763,
+      "dense_candidate_failures": [],
+      "lossless_zstd_encoding_seconds": 0.00026450000586919487,
+      "lossless_zstd_preflight_decode_seconds": 0.0002987999905599281
+    }
+  ],
+  "elapsed_seconds": 0.40195659999153577,
+  "cases_csv": "P10_M3B_CASES_CLASSICAL_TAU_1e-03.csv",
+  "ablation_csv": "P10_M3B_ABLATION_TAU_1e-03.csv",
+  "timing_note": "Windows wall times for M2b1 calls include cross-process Windows-to-WSL RPC; exact Blosc2 worker CPU times are recorded separately."
+}

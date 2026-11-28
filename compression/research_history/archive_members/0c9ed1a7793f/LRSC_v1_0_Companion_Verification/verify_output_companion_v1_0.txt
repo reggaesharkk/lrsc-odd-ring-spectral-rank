@@ -1,0 +1,38 @@
+
+##### running direct_residual_reproduction.py #####
+
+=== Independent direct reproduction (companion script, not the author's) ===
+N_act = 81
+closure_error = 2.3808015585084204e-16
+K= 1 subset=(49,) residual=0.024191796924432525 FAIL
+K= 2 subset=(48, 49) residual=0.021715391412619335 FAIL
+K= 3 subset=(0, 1, 49) residual=0.0085289394024134109 FAIL
+K= 4 subset=(0, 1, 48, 49) residual=0.0025003114814419855 FAIL
+K= 5 subset=(0, 1, 3, 48, 49) residual=0.0024131939785667989 FAIL
+K= 6 subset=(0, 1, 46, 47, 48, 49) residual=0.0018745070795454781 FAIL
+K= 7 subset=(0, 1, 45, 46, 47, 48, 49) residual=0.0017353561451876423 FAIL
+K= 8 subset=(0, 1, 44, 45, 46, 47, 48, 49) residual=0.001302595868239026 FAIL
+K= 9 subset=(0, 1, 43, 44, 45, 46, 47, 48, 49) residual=0.0011898947351241024 FAIL
+K=10 subset=(0, 1, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.0010398206190990441 FAIL
+K=11 subset=(0, 1, 3, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.00096236912766441347 PASS
+CONFIRMED: K10 residual 0.0010398206190990441 > 0.001; K11 residual 0.00096236912766441347 <= 0.001.
+
+##### running exhaustive_search_K1_6.py #####
+
+=== Independent exhaustive global search, K=1..6 ===
+K=1: searched 50 subsets in 0.0s -> global optimum (49,), residual=0.024191796924432525
+K=2: searched 1,225 subsets in 0.0s -> global optimum (48, 49), residual=0.021715391412619335
+K=3: searched 19,600 subsets in 0.1s -> global optimum (0, 1, 49), residual=0.0085289394024134109
+K=4: searched 230,300 subsets in 1.6s -> global optimum (0, 1, 48, 49), residual=0.0025003114814419855
+K=5: searched 2,118,760 subsets in 15.3s -> global optimum (0, 1, 3, 48, 49), residual=0.0024131939785667989
+K=6: searched 15,890,700 subsets in 117.5s -> global optimum (0, 1, 46, 47, 48, 49), residual=0.0018745070795454781
+
+##### running local_search_K7_11.py #####
+
+=== Independent 1-swap local-search verification, K=7..11 ===
+K=7: recorded=(0, 1, 45, 46, 47, 48, 49) residual=0.0017353561451876423 | neighbors checked=301 | local-search result=(0, 1, 45, 46, 47, 48, 49) residual=0.0017353561451876423 | improved-on-recorded=False | time=0.00s
+K=8: recorded=(0, 1, 44, 45, 46, 47, 48, 49) residual=0.001302595868239026 | neighbors checked=336 | local-search result=(0, 1, 44, 45, 46, 47, 48, 49) residual=0.001302595868239026 | improved-on-recorded=False | time=0.00s
+K=9: recorded=(0, 1, 43, 44, 45, 46, 47, 48, 49) residual=0.0011898947351241024 | neighbors checked=369 | local-search result=(0, 1, 43, 44, 45, 46, 47, 48, 49) residual=0.0011898947351241024 | improved-on-recorded=False | time=0.00s
+K=10: recorded=(0, 1, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.0010398206190990441 | neighbors checked=400 | local-search result=(0, 1, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.0010398206190990441 | improved-on-recorded=False | time=0.00s
+K=11: recorded=(0, 1, 3, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.00096236912766441347 | neighbors checked=429 | local-search result=(0, 1, 3, 42, 43, 44, 45, 46, 47, 48, 49) residual=0.00096236912766441347 | improved-on-recorded=False | time=0.00s
+CONFIRMED: for K=7..11, no single-element substitution improved on the recorded subset. This is a local, not global, optimality check.

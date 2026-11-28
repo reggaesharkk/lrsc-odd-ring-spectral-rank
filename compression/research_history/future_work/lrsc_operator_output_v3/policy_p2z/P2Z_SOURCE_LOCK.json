@@ -1,0 +1,14 @@
+{
+  "source_p2x_ingest_sha256": "028f04658a99882d2e739597910d46bc6fa41ca0831161eaa1979e8795a7ca5f",
+  "source_p2r_ingest_transform_sha256": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "source_p2y_core_sha256": "3d20b9c85d3b8d71e441e76fda83f727618604dbe0e5afb34ec50bc268b8e6e2",
+  "source_p2y_fixtures_sha256": "bba8db833725edb605e3795532065d39edf27b8f94dc0fab58db28d8bf281928",
+  "source_p2y_report_sha256": "3314201acd1ee3b0df9907ee04c78f4488a9d224dd542d22cde59e5e359008f3",
+  "source_p2y_cases_sha256": "c6b035dda45e73481b5fb3cd74a07574be3cb47369caee60557b8ec1a4a4f4c1",
+  "source_p2y_slots_sha256": "eca1c5f401938c2f736c9620a6725274da2e9341f681e3bb7bc1f38af9911ab0",
+  "source_p2m_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "p2x_prior_manifest_count": 9,
+  "p2r_prior_manifest_count": 8,
+  "p2y_prior_manifest_count": 12,
+  "hash_method": "SHA256"
+}

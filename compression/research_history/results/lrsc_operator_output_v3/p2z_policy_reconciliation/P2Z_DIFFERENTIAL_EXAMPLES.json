@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "sentinel_minus_999",
+    "expected": "P2Z_EXCLUDES_SLOT_1",
+    "observed": "P2Z_EXCLUDES_SLOT_1"
+  },
+  {
+    "scenario": "sentinel_minus_99_99",
+    "expected": "P2Z_EXCLUDES_SLOT_1",
+    "observed": "P2Z_EXCLUDES_SLOT_1"
+  },
+  {
+    "scenario": "short_3167",
+    "expected": "P2Z_REJECTS_SOURCE",
+    "observed": "P2Z_REJECTS_SOURCE"
+  },
+  {
+    "scenario": "ragged_row",
+    "expected": "P2X_REJECTS_CSV",
+    "observed": "P2X_REJECTS_CSV"
+  }
+]

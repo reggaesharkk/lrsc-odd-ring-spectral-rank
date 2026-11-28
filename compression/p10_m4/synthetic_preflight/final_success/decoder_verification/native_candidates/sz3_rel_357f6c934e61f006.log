@@ -1,0 +1,2 @@
+Running as unit: run-p6050-i6349.scope; invocation ID: f04f695acacb4932b4477b3af3010677
+{"decoded_bytes": 480, "decoded_sha256": "a393a0c8576dd5789f8fe8ed9ad24ec7f0d00decaa47a946a2aae611e428f06b", "m2b2_parameter": "0.0010163574218750001", "method": "sz3_rel", "samples": 60, "status": "PASS"}

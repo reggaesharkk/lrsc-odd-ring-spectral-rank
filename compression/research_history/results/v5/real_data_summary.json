@@ -1,0 +1,83 @@
+{
+  "status": "experimental_not_certified",
+  "experiment": "LRSC_v5_external_observations",
+  "cases": 67,
+  "window_samples": 99,
+  "nonoverlapping": true,
+  "relative_l2_tolerance": 0.001,
+  "dataset_git_revision": "d20fcb6402ae34e653d4513b00f39257bb37ed7f",
+  "datasets": {
+    "melbourne_temperature": {
+      "source_url": "https://raw.githubusercontent.com/jbrownlee/Datasets/d20fcb6402ae34e653d4513b00f39257bb37ed7f/daily-min-temperatures.csv",
+      "source_sha256": "8b9de63ed6789492bf497625e7f9beb96a63d367b4b0a21754006f749fa5e5da",
+      "observations": 3650,
+      "skipped": 0,
+      "nonoverlapping_windows": 36
+    },
+    "monthly_sunspots": {
+      "source_url": "https://raw.githubusercontent.com/jbrownlee/Datasets/d20fcb6402ae34e653d4513b00f39257bb37ed7f/monthly-sunspots.csv",
+      "source_sha256": "c4ec8cc57d9f6fb6ecdb3e1f37f25b6f4badd5124c55931052b0cd2fc3bc71f3",
+      "observations": 2820,
+      "skipped": 0,
+      "nonoverlapping_windows": 28
+    },
+    "daily_birth_counts": {
+      "source_url": "https://raw.githubusercontent.com/jbrownlee/Datasets/d20fcb6402ae34e653d4513b00f39257bb37ed7f/daily-total-female-births.csv",
+      "source_sha256": "7a0c1bdb32d68f7fa359e561a4f7e1fe8fb2fc26a1ea624a434a97a63735dd72",
+      "observations": 365,
+      "skipped": 0,
+      "nonoverlapping_windows": 3
+    }
+  },
+  "source_hashes": {
+    "v1": "9afd073962d9099d77072b20bbbbdb4df65a4dc4aa394c9f68e0e765bf8ca747",
+    "v2": "ef686b62277db2f93770e2d4a49fde59ce7bf443d04b4932da172fba4dbe69af",
+    "v3": "807ed0f00fd1fcac62be9cbf5d59f1c7d7d068757d0e237ea48339e0a42bd10e",
+    "independent_decoder": "9c23ef02fe33fc7c8cf96e989538c793d6b2ca2e5254c81a66841227e38b7d6b",
+    "v5_runner": "a1fdd08123ceda38d98e6b4d567cfe7ebf7ece7c0d5f5fea01c911a9cac926cd"
+  },
+  "limits": [
+    "Public historical time series, not an independently audited raw measurement collection",
+    "The encoder model is fixed at M=99, k=49, A=.5, theta=.08",
+    "Compression concerns sample arrays only, not timestamps or dataset metadata",
+    "No external zfp, SZ3, or Zstandard comparison",
+    "CRC32 detects accidental corruption but does not authenticate files",
+    "No claim of universal LRSC compression superiority"
+  ],
+  "summary": {
+    "melbourne_temperature": {
+      "windows": 36,
+      "winner_counts": {
+        "zlib_FP16": 36
+      },
+      "adaptive_lrsc_passing": 0,
+      "mean_winning_bytes": 178.83333333333334,
+      "mean_v1_bytes": 288.44444444444446,
+      "maximum_reconstruction_error": 0.00021383754232659274,
+      "maximum_decoder_disagreement": 2.6839971432933806e-15
+    },
+    "monthly_sunspots": {
+      "windows": 28,
+      "winner_counts": {
+        "raw_FP16": 27,
+        "zlib_FP16": 1
+      },
+      "adaptive_lrsc_passing": 0,
+      "mean_winning_bytes": 208.71428571428572,
+      "mean_v1_bytes": 308.32142857142856,
+      "maximum_reconstruction_error": 0.00023212138717169616,
+      "maximum_decoder_disagreement": 3.857128077005755e-15
+    },
+    "daily_birth_counts": {
+      "windows": 3,
+      "winner_counts": {
+        "zlib_FP16": 3
+      },
+      "adaptive_lrsc_passing": 0,
+      "mean_winning_bytes": 136.0,
+      "mean_v1_bytes": 194.33333333333334,
+      "maximum_reconstruction_error": 0.0,
+      "maximum_decoder_disagreement": 1.7653064568992723e-15
+    }
+  }
+}

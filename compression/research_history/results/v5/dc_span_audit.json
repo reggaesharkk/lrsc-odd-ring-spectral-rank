@@ -1,0 +1,28 @@
+{
+  "status": "numerical_diagnostic_not_formal_certificate",
+  "dictionary_rank": 41,
+  "decoder_source_sha256": "9c23ef02fe33fc7c8cf96e989538c793d6b2ca2e5254c81a66841227e38b7d6b",
+  "results": {
+    "melbourne_temperature": {
+      "windows": 36,
+      "minimum_missing_dc_error": 0.8918436648612786,
+      "minimum_full_span_error_with_dc": 0.09594135481135993,
+      "maximum_full_span_error_with_dc": 0.30636678972324566,
+      "windows_passing_0_001_with_full_span": 0
+    },
+    "monthly_sunspots": {
+      "windows": 28,
+      "minimum_missing_dc_error": 0.6908414264092756,
+      "minimum_full_span_error_with_dc": 0.2919049680114739,
+      "maximum_full_span_error_with_dc": 0.6273293522416588,
+      "windows_passing_0_001_with_full_span": 0
+    },
+    "daily_birth_counts": {
+      "windows": 3,
+      "minimum_missing_dc_error": 0.9837756595031282,
+      "minimum_full_span_error_with_dc": 0.1170147108283188,
+      "maximum_full_span_error_with_dc": 0.13846364889257126,
+      "windows_passing_0_001_with_full_span": 0
+    }
+  }
+}

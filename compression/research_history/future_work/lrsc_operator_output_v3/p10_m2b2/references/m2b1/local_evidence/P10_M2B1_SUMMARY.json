@@ -1,0 +1,31 @@
+{
+  "N": 256,
+  "all_actual_reconstructions_passed": true,
+  "decoder_distribution_bytes_charged": false,
+  "final_holdouts_accessed": false,
+  "primary_joint_tau": 0.001,
+  "primary_totals": {
+    "curvature": 50624,
+    "curvature_outer_zstd": 36753,
+    "dct": 19642,
+    "dct_outer_zstd": 12951,
+    "dense_shuffle_zstd": 12540,
+    "dst": 11594,
+    "dst_outer_zstd": 10183,
+    "lossless_zstd": 47836
+  },
+  "prospective_data_access": false,
+  "protocol_frozen": false,
+  "rows": 1248,
+  "series": 13,
+  "source_zip_sha256": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+  "status": "OFFLINE_SYNTHETIC_BASELINE_PILOT_NOT_FINAL",
+  "sz3_run": false,
+  "versions": {
+    "blosc2": "4.3.3",
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "scipy": "1.17.0"
+  },
+  "zfp_run": false
+}

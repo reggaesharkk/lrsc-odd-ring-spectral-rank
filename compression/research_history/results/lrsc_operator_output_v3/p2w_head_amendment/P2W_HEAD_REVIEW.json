@@ -1,0 +1,50 @@
+{
+  "GET_attempted_by_P2W": false,
+  "GET_authorized": false,
+  "acquisition_implementation_frozen": false,
+  "final_preregistration_frozen": false,
+  "head_evidence_cases_verified": 3,
+  "head_findings": [
+    {
+      "body_received": false,
+      "content_length": null,
+      "content_type": null,
+      "decision": "INDETERMINATE_METADATA_MISSING",
+      "head_raw_sha256": "d2d52cff814280f9e6ab78bd5f35db02bf80fd0e4e928cd470ed058e4838b7e0",
+      "http_status": 200,
+      "source": "appliance_energy_374",
+      "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip"
+    },
+    {
+      "body_received": false,
+      "content_length": null,
+      "content_type": null,
+      "decision": "INDETERMINATE_METADATA_MISSING",
+      "head_raw_sha256": "c0f84c063fe2fb02c69a2df2bca312faa26daeff8ce5e1f8ffada120f2192512",
+      "http_status": 200,
+      "source": "bike_hourly_275",
+      "url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip"
+    },
+    {
+      "body_received": false,
+      "content_length": null,
+      "content_type": null,
+      "decision": "INDETERMINATE_METADATA_MISSING",
+      "head_raw_sha256": "5b314f3e48d83b5a06a2805e1bd5a7eacdec8c8136d8964f2147840cdc86f86d",
+      "http_status": 200,
+      "source": "metro_traffic_492",
+      "url": "https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip"
+    }
+  ],
+  "head_gate": "INDETERMINATE_NOT_CERTIFIED",
+  "holdouts_read_by_P2W": false,
+  "next_gate": "Independent review of versioned HTTP/ZIP/GZIP/CSV acquisition and evaluator; freeze prior to separately authorized prospective GET",
+  "previous_P2U_hashes_verified": 8,
+  "previous_P2V_hashes_verified": 9,
+  "production_approved": false,
+  "prospective_data_read_by_P2W": false,
+  "recorded_head_diagnostic_sha256": "ec573b49c6689e3e701867becea358da35838bea36823e4b0e2d66630222f391",
+  "source_archives_sha256_known": false,
+  "status": "P2W_OFFLINE_HEAD_AMENDMENT_DRAFT_NOT_FINAL",
+  "synthetic_transport_tests_passed": 26
+}

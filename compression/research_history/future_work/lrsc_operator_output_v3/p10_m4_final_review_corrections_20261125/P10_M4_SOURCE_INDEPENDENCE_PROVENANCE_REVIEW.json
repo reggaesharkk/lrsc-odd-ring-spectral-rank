@@ -1,0 +1,130 @@
+{
+  "attestation_date": "2026-11-25",
+  "attested_sources": {
+    "uci_447": "Condition Monitoring of Hydraulic Systems",
+    "uci_791": "MetroPT-3"
+  },
+  "dataset_acquisition_or_evaluation_authorized": false,
+  "historical_integrity_verification": {
+    "development_sources": {
+      "european_stock_indices": {
+        "series": 4,
+        "source_file": "EuStockMarkets.csv"
+      },
+      "mauna_loa_co2": {
+        "series": 2,
+        "source_file": "co2-concentration.csv"
+      },
+      "seattle_weather": {
+        "series": 4,
+        "source_file": "seattle-weather.csv"
+      }
+    },
+    "limitations": "This validates preserved records only; it cannot establish personal activity outside the historical research files.",
+    "manifest": {
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\P10_M3B_EVIDENCE_SHA256.txt",
+      "records_verified": {
+        "P10_M3B_ENVIRONMENT.json": {
+          "actual_bytes": 18565,
+          "actual_sha256": "9f89370483dd9f4cbf14931c7b3dcfc8779d273af3496748463d271dd0aebfdf",
+          "expected_bytes": 18565,
+          "expected_sha256": "9f89370483dd9f4cbf14931c7b3dcfc8779d273af3496748463d271dd0aebfdf",
+          "matches_historical_manifest": true
+        },
+        "P10_M3B_INPUT_MANIFEST.json": {
+          "actual_bytes": 58457,
+          "actual_sha256": "a2b1c5f4e263f0589676ecc4b468321b7b844acc7ab11d4dfc15d8d70e6c1187",
+          "expected_bytes": 58457,
+          "expected_sha256": "a2b1c5f4e263f0589676ecc4b468321b7b844acc7ab11d4dfc15d8d70e6c1187",
+          "matches_historical_manifest": true
+        },
+        "P10_M3B_TECHNICAL_REPORT.md": {
+          "actual_bytes": 5807,
+          "actual_sha256": "701e72b3bc0ef5d14a89e84d0bce4d3f6fac82edfb613b4d39d874fcf71aca49",
+          "expected_bytes": 5807,
+          "expected_sha256": "701e72b3bc0ef5d14a89e84d0bce4d3f6fac82edfb613b4d39d874fcf71aca49",
+          "matches_historical_manifest": true
+        }
+      },
+      "sha256": "0ba38e0f44203991ce311d5b7a0f43918e953a4a86d8639a0e2dcbf0c069f515"
+    },
+    "protocol_and_coordinates_byte_identical_to_reviewed_v3": {
+      "P10_M4_PROTOCOL_SETTINGS.json": {
+        "byte_identical_to_reviewed_v3": true,
+        "current_sha256": "510e4e0d9bf19d7a1ab9af04d0da6b0c2826a8c976807dcc2be116a00fc2ca48",
+        "reviewed_v3_sha256": "510e4e0d9bf19d7a1ab9af04d0da6b0c2826a8c976807dcc2be116a00fc2ca48"
+      },
+      "PROPOSED_TELEMETRY_COORDINATES.csv": {
+        "byte_identical_to_reviewed_v3": true,
+        "current_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b",
+        "reviewed_v3_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b"
+      }
+    },
+    "recorded_no_holdout_access": true,
+    "recorded_no_uci_acquisition": true,
+    "scientific_membership_and_threshold_constants": {
+      "APPROVED_DATA_ENDPOINTS": {
+        "correction": true,
+        "current_value": {
+          "uci_447": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+          "uci_791": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip"
+        }
+      },
+      "CRITERIA": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "CSTAR_METHODS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "DSTAR_METHODS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "EXPECTED_CHANNELS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "EXPECTED_RECORDS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "HYDRAULIC_LENGTHS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "MODE_IDS": {
+        "unchanged_from_reviewed_v3": true
+      },
+      "TAU": {
+        "unchanged_from_reviewed_v3": true
+      }
+    },
+    "status": "PASS_HISTORICAL_PROVENANCE_CONSISTENT_WITH_USER_ATTESTATION"
+  },
+  "historical_provenance_review": {
+    "consistency_with_attestation": true,
+    "development_series": 10,
+    "development_sources": [
+      {
+        "series": 4,
+        "source_file": "EuStockMarkets.csv",
+        "source_id": "european_stock_indices"
+      },
+      {
+        "series": 4,
+        "source_file": "seattle-weather.csv",
+        "source_id": "seattle_weather"
+      },
+      {
+        "series": 2,
+        "source_file": "co2-concentration.csv",
+        "source_id": "mauna_loa_co2"
+      }
+    ],
+    "limitation": "Historical provenance corroborates the preserved research record; it cannot independently prove personal activity outside that record.",
+    "p10_m3b_environment": "D:/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/P10_M3B_ENVIRONMENT.json",
+    "p10_m3b_input_manifest": "D:/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/P10_M3B_INPUT_MANIFEST.json",
+    "p10_m3b_technical_report": "D:/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/P10_M3B_TECHNICAL_REPORT.md",
+    "recorded_no_holdout_access": true,
+    "recorded_no_uci_acquisition": true
+  },
+  "prospective_measurement_data_downloaded_or_inspected": false,
+  "reserved_holdouts_accessed": false,
+  "user_attestation_recorded": true
+}

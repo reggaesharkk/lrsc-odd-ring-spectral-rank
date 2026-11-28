@@ -1,0 +1,97 @@
+{
+  "status": "M3B_REPORT_LEVEL_REAUDIT_PASS_NOT_PAYLOAD_REPLAY",
+  "verified_uploads": {
+    "P10_M3B_CASES.csv": {
+      "sha256": "9fde292aa434cac9d7a67d09542dbf79b4131e98f1ceb37577a0eaeda7c353f1",
+      "bytes": 514593
+    },
+    "P10_M3B_ABLATION.csv": {
+      "sha256": "627f1939e96f720c0b883d781ac4234c0549da98162f2d1fef627371cfca89a5",
+      "bytes": 17670
+    },
+    "P10_M3B_REGIME_BLOCKS.csv": {
+      "sha256": "71df92c8f06affad04efe7750e4a055544cc79ca03110a9d6e219776f7e5c035",
+      "bytes": 26080
+    },
+    "P10_M3B_SUMMARY.json": {
+      "sha256": "018e0e3179afb1abf41afa57323246d918bf6bf5084f97e4ec71812845909107",
+      "bytes": 129630
+    },
+    "P10_M3B_ENVIRONMENT.json": {
+      "sha256": "9f89370483dd9f4cbf14931c7b3dcfc8779d273af3496748463d271dd0aebfdf",
+      "bytes": 18565
+    },
+    "P10_M3B_INPUT_MANIFEST.json": {
+      "sha256": "a2b1c5f4e263f0589676ecc4b468321b7b844acc7ab11d4dfc15d8d70e6c1187",
+      "bytes": 58457
+    },
+    "P10_M3B_TECHNICAL_REPORT.md": {
+      "sha256": "701e72b3bc0ef5d14a89e84d0bce4d3f6fac82edfb613b4d39d874fcf71aca49",
+      "bytes": 5807
+    },
+    "RUN_M3B.ps1": {
+      "sha256": "6205a9407148e95ec609797933b98b677a506c92bc7969c170feaf29b7454b38",
+      "bytes": 1902
+    }
+  },
+  "manifest_entry_count": 892,
+  "cases_checked": 480,
+  "stream_records_matched_manifest": 480,
+  "regime_blocks_raw64": 58,
+  "ablation_rows": 20,
+  "aggregate_bytes": {
+    "joint_relL2_and_range_normalized_Linf": {
+      "affine": 112994,
+      "affine_outer_zstd": 28055,
+      "sparse_curvature": 112994,
+      "sparse_curvature_outer_zstd": 28055,
+      "dct": 22357,
+      "dct_outer_zstd": 20525,
+      "dst": 23185,
+      "dst_outer_zstd": 20944,
+      "constant_near_constant": 113274,
+      "constant_near_constant_outer_zstd": 28168,
+      "piecewise_linear": 38056,
+      "piecewise_linear_outer_zstd": 23889,
+      "dense_shuffle_zstd": 17150,
+      "dense_shuffle_zstd_outer_zstd": 17470,
+      "lossless_zstd": 27599,
+      "lossless_zstd_outer_zstd": 27919,
+      "selector_A": 18200,
+      "selector_B": 18200,
+      "selector_C": 15883,
+      "selector_D": 15883,
+      "zfp_fixed_accuracy": 22792,
+      "sz3_abs": 16759,
+      "sz3_rel": 16757,
+      "fpzip_lossless": 82035
+    },
+    "relL2_only": {
+      "affine": 112994,
+      "affine_outer_zstd": 28055,
+      "sparse_curvature": 107552,
+      "sparse_curvature_outer_zstd": 26276,
+      "dct": 20004,
+      "dct_outer_zstd": 18177,
+      "dst": 20753,
+      "dst_outer_zstd": 18494,
+      "constant_near_constant": 113274,
+      "constant_near_constant_outer_zstd": 28168,
+      "piecewise_linear": 29385,
+      "piecewise_linear_outer_zstd": 19467,
+      "dense_shuffle_zstd": 15457,
+      "dense_shuffle_zstd_outer_zstd": 15777,
+      "lossless_zstd": 27599,
+      "lossless_zstd_outer_zstd": 27919,
+      "selector_A": 16008,
+      "selector_B": 15838,
+      "selector_C": 14429,
+      "selector_D": 14379,
+      "zfp_fixed_accuracy": 20976,
+      "sz3_abs": 15541,
+      "sz3_rel": 15541,
+      "fpzip_lossless": 82035
+    }
+  },
+  "limits": "No compressed payloads, source CSVs or source code from local M3b available for this independent replay; report-level validation only. No new data acquired."
+}

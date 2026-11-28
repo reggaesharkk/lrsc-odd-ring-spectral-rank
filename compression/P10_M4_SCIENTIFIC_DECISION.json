@@ -1,0 +1,67 @@
+{
+  "all_7744_case_rows_pass": true,
+  "decision_date": "2026-11-25",
+  "decision_rule": "At joint tau=.001 require all methods/objects pass, >=5% C* to D* size reduction per source, and >=25% strict object wins in each source (28 MetroPT, 16 hydraulic).",
+  "overall_pass": false,
+  "p10_frozen": false,
+  "primary_criterion": "joint_relL2_and_range_normalized_Linf",
+  "runner_summary_independent_redecode_counts": {
+    "independently_decoded_selected_envelopes": 704,
+    "native_direct_candidate_redecodes": 1408,
+    "native_saved_selector_stream_redecodes": 304,
+    "native_selector_selection_redecodes": 304,
+    "saved_selector_stream_independent_redecodes": 704,
+    "selector_selection_independent_redecodes": 704
+  },
+  "schema": "lrsc.p10-m4-real-decision.v1",
+  "secondary_relL2_only": {
+    "uci_447": {
+      "Cstar_bytes": 29094,
+      "Dstar_bytes": 29067,
+      "fraction_saved": 0.000928026397195298,
+      "objects": 64,
+      "strict_wins": 5
+    },
+    "uci_791": {
+      "Cstar_bytes": 186299,
+      "Dstar_bytes": 186299,
+      "fraction_saved": 0.0,
+      "objects": 112,
+      "strict_wins": 0
+    }
+  },
+  "source_decisions": {
+    "uci_447": {
+      "Cstar_complete_bytes": 74318,
+      "Dstar_complete_bytes": 74318,
+      "incremental_curvature_savings_fraction": 0.0,
+      "losses": 0,
+      "minimum_savings_fraction": 0.05,
+      "minimum_strict_wins": 16,
+      "objects": 64,
+      "savings_gate_pass": false,
+      "source_decision_pass": false,
+      "strict_Dstar_wins": 0,
+      "strict_win_fraction": 0.0,
+      "ties": 64,
+      "win_gate_pass": false
+    },
+    "uci_791": {
+      "Cstar_complete_bytes": 297154,
+      "Dstar_complete_bytes": 297154,
+      "incremental_curvature_savings_fraction": 0.0,
+      "losses": 0,
+      "minimum_savings_fraction": 0.05,
+      "minimum_strict_wins": 28,
+      "objects": 112,
+      "savings_gate_pass": false,
+      "source_decision_pass": false,
+      "strict_Dstar_wins": 0,
+      "strict_win_fraction": 0.0,
+      "ties": 112,
+      "win_gate_pass": false
+    }
+  },
+  "status": "FAIL_PREDECLARED_CONTINUATION_CRITERIA",
+  "tau": 0.001
+}

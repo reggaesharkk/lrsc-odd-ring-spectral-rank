@@ -1,0 +1,383 @@
+{
+  "status": "V3_P2F_EXTERNAL_SOURCES_EXPLORATORY_NOT_FINAL",
+  "as_of_utc": "2026-11-21T10:39:03.213964+00:00",
+  "window_slots": 142,
+  "encoded_windows": 142,
+  "missing_windows": 0,
+  "final_test_windows_evaluated": 0,
+  "original_measurements_compressed": false,
+  "target_is_derived_operator_output": true,
+  "candidate_frozen": false,
+  "encoder_receives": "99 samples y only; no seed, family label, source x, true preimage or normalization params",
+  "source_files": [
+    {
+      "source": "european_stock_indices",
+      "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/EuStockMarkets.csv",
+      "file": "EuStockMarkets.csv",
+      "sha256": "aa5513f3ca55daf51294accae9a3f946e957ba53f405dc4fafb4e125e5c03818",
+      "row_count": 1860,
+      "series_count": 4
+    },
+    {
+      "source": "seattle_weather",
+      "url": "https://cdn.jsdelivr.net/npm/vega-datasets@3.2.1/data/seattle-weather.csv",
+      "file": "seattle-weather.csv",
+      "sha256": "0845078a290b48e3149ab8639966824110a251db4e06fc144c06ebb534af23be",
+      "row_count": 1461,
+      "series_count": 4
+    },
+    {
+      "source": "mauna_loa_co2",
+      "url": "https://cdn.jsdelivr.net/npm/vega-datasets@3.2.1/data/co2-concentration.csv",
+      "file": "co2-concentration.csv",
+      "sha256": "c1a4a970864145940a28225cae288618b156cb32f9a2a1b6606ba7124134febb",
+      "row_count": 741,
+      "series_count": 2
+    }
+  ],
+  "families_and_series": {
+    "european_stock_indices": {
+      "window_slots": 72,
+      "encoded": 72,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 72,
+      "all_valid": {
+        "direct_bytes": 5570,
+        "p2b_best_bytes": 3390,
+        "best_bytes": 3246,
+        "generic_preimage_saving_vs_direct": 2324,
+        "additional_p2c_saving_vs_p2b": 144,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0004901638698996472
+      },
+      "nonzero_only": {
+        "direct_bytes": 5570,
+        "p2b_best_bytes": 3390,
+        "best_bytes": 3246,
+        "generic_preimage_saving_vs_direct": 2324,
+        "additional_p2c_saving_vs_p2b": 144,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0004901638698996472
+      }
+    },
+    "european_stock_indices/DAX": {
+      "window_slots": 18,
+      "encoded": 18,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 18,
+      "all_valid": {
+        "direct_bytes": 1408,
+        "p2b_best_bytes": 834,
+        "best_bytes": 798,
+        "generic_preimage_saving_vs_direct": 610,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0003629509034252159
+      },
+      "nonzero_only": {
+        "direct_bytes": 1408,
+        "p2b_best_bytes": 834,
+        "best_bytes": 798,
+        "generic_preimage_saving_vs_direct": 610,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0003629509034252159
+      }
+    },
+    "european_stock_indices/SMI": {
+      "window_slots": 18,
+      "encoded": 18,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 18,
+      "all_valid": {
+        "direct_bytes": 1257,
+        "p2b_best_bytes": 777,
+        "best_bytes": 741,
+        "generic_preimage_saving_vs_direct": 516,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0003969976793473118
+      },
+      "nonzero_only": {
+        "direct_bytes": 1257,
+        "p2b_best_bytes": 777,
+        "best_bytes": 741,
+        "generic_preimage_saving_vs_direct": 516,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0003969976793473118
+      }
+    },
+    "european_stock_indices/CAC": {
+      "window_slots": 18,
+      "encoded": 18,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 18,
+      "all_valid": {
+        "direct_bytes": 1420,
+        "p2b_best_bytes": 864,
+        "best_bytes": 828,
+        "generic_preimage_saving_vs_direct": 592,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0004901638698996472
+      },
+      "nonzero_only": {
+        "direct_bytes": 1420,
+        "p2b_best_bytes": 864,
+        "best_bytes": 828,
+        "generic_preimage_saving_vs_direct": 592,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0004901638698996472
+      }
+    },
+    "european_stock_indices/FTSE": {
+      "window_slots": 18,
+      "encoded": 18,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 18,
+      "all_valid": {
+        "direct_bytes": 1485,
+        "p2b_best_bytes": 915,
+        "best_bytes": 879,
+        "generic_preimage_saving_vs_direct": 606,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00039611565384575786
+      },
+      "nonzero_only": {
+        "direct_bytes": 1485,
+        "p2b_best_bytes": 915,
+        "best_bytes": 879,
+        "generic_preimage_saving_vs_direct": 606,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00039611565384575786
+      }
+    },
+    "seattle_weather": {
+      "window_slots": 56,
+      "encoded": 56,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 56,
+      "all_valid": {
+        "direct_bytes": 9822,
+        "p2b_best_bytes": 8460,
+        "best_bytes": 8401,
+        "generic_preimage_saving_vs_direct": 1421,
+        "additional_p2c_saving_vs_p2b": 59,
+        "run_wins_vs_p2b": 6,
+        "max_error": 0.00034472724839563796
+      },
+      "nonzero_only": {
+        "direct_bytes": 9822,
+        "p2b_best_bytes": 8460,
+        "best_bytes": 8401,
+        "generic_preimage_saving_vs_direct": 1421,
+        "additional_p2c_saving_vs_p2b": 59,
+        "run_wins_vs_p2b": 6,
+        "max_error": 0.00034472724839563796
+      }
+    },
+    "seattle_weather/precipitation": {
+      "window_slots": 14,
+      "encoded": 14,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 14,
+      "all_valid": {
+        "direct_bytes": 1895,
+        "p2b_best_bytes": 1293,
+        "best_bytes": 1260,
+        "generic_preimage_saving_vs_direct": 635,
+        "additional_p2c_saving_vs_p2b": 33,
+        "run_wins_vs_p2b": 3,
+        "max_error": 0.0003401340535226214
+      },
+      "nonzero_only": {
+        "direct_bytes": 1895,
+        "p2b_best_bytes": 1293,
+        "best_bytes": 1260,
+        "generic_preimage_saving_vs_direct": 635,
+        "additional_p2c_saving_vs_p2b": 33,
+        "run_wins_vs_p2b": 3,
+        "max_error": 0.0003401340535226214
+      }
+    },
+    "seattle_weather/temp_max": {
+      "window_slots": 14,
+      "encoded": 14,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 14,
+      "all_valid": {
+        "direct_bytes": 2660,
+        "p2b_best_bytes": 2306,
+        "best_bytes": 2288,
+        "generic_preimage_saving_vs_direct": 372,
+        "additional_p2c_saving_vs_p2b": 18,
+        "run_wins_vs_p2b": 3,
+        "max_error": 0.0003363281327641733
+      },
+      "nonzero_only": {
+        "direct_bytes": 2660,
+        "p2b_best_bytes": 2306,
+        "best_bytes": 2288,
+        "generic_preimage_saving_vs_direct": 372,
+        "additional_p2c_saving_vs_p2b": 18,
+        "run_wins_vs_p2b": 3,
+        "max_error": 0.0003363281327641733
+      }
+    },
+    "seattle_weather/temp_min": {
+      "window_slots": 14,
+      "encoded": 14,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 14,
+      "all_valid": {
+        "direct_bytes": 2485,
+        "p2b_best_bytes": 2117,
+        "best_bytes": 2111,
+        "generic_preimage_saving_vs_direct": 374,
+        "additional_p2c_saving_vs_p2b": 6,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00034472724839563796
+      },
+      "nonzero_only": {
+        "direct_bytes": 2485,
+        "p2b_best_bytes": 2117,
+        "best_bytes": 2111,
+        "generic_preimage_saving_vs_direct": 374,
+        "additional_p2c_saving_vs_p2b": 6,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00034472724839563796
+      }
+    },
+    "seattle_weather/wind": {
+      "window_slots": 14,
+      "encoded": 14,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 14,
+      "all_valid": {
+        "direct_bytes": 2782,
+        "p2b_best_bytes": 2744,
+        "best_bytes": 2742,
+        "generic_preimage_saving_vs_direct": 40,
+        "additional_p2c_saving_vs_p2b": 2,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0002453218792626465
+      },
+      "nonzero_only": {
+        "direct_bytes": 2782,
+        "p2b_best_bytes": 2744,
+        "best_bytes": 2742,
+        "generic_preimage_saving_vs_direct": 40,
+        "additional_p2c_saving_vs_p2b": 2,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.0002453218792626465
+      }
+    },
+    "mauna_loa_co2": {
+      "window_slots": 14,
+      "encoded": 14,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 14,
+      "all_valid": {
+        "direct_bytes": 828,
+        "p2b_best_bytes": 558,
+        "best_bytes": 522,
+        "generic_preimage_saving_vs_direct": 306,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 1,
+        "max_error": 0.00031736467038827044
+      },
+      "nonzero_only": {
+        "direct_bytes": 828,
+        "p2b_best_bytes": 558,
+        "best_bytes": 522,
+        "generic_preimage_saving_vs_direct": 306,
+        "additional_p2c_saving_vs_p2b": 36,
+        "run_wins_vs_p2b": 1,
+        "max_error": 0.00031736467038827044
+      }
+    },
+    "mauna_loa_co2/CO2": {
+      "window_slots": 7,
+      "encoded": 7,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 7,
+      "all_valid": {
+        "direct_bytes": 642,
+        "p2b_best_bytes": 420,
+        "best_bytes": 398,
+        "generic_preimage_saving_vs_direct": 244,
+        "additional_p2c_saving_vs_p2b": 22,
+        "run_wins_vs_p2b": 1,
+        "max_error": 0.00031736467038827044
+      },
+      "nonzero_only": {
+        "direct_bytes": 642,
+        "p2b_best_bytes": 420,
+        "best_bytes": 398,
+        "generic_preimage_saving_vs_direct": 244,
+        "additional_p2c_saving_vs_p2b": 22,
+        "run_wins_vs_p2b": 1,
+        "max_error": 0.00031736467038827044
+      }
+    },
+    "mauna_loa_co2/adjusted CO2": {
+      "window_slots": 7,
+      "encoded": 7,
+      "excluded_missing": 0,
+      "zero_outputs": 0,
+      "nonzero_outputs": 7,
+      "all_valid": {
+        "direct_bytes": 186,
+        "p2b_best_bytes": 138,
+        "best_bytes": 124,
+        "generic_preimage_saving_vs_direct": 62,
+        "additional_p2c_saving_vs_p2b": 14,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00028138443524070353
+      },
+      "nonzero_only": {
+        "direct_bytes": 186,
+        "p2b_best_bytes": 138,
+        "best_bytes": 124,
+        "generic_preimage_saving_vs_direct": 62,
+        "additional_p2c_saving_vs_p2b": 14,
+        "run_wins_vs_p2b": 0,
+        "max_error": 0.00028138443524070353
+      }
+    }
+  },
+  "winner_counts": {
+    "P2C:index": 103,
+    "P2C:runs": 7,
+    "P2B:sparse_preimage_fp16_zlib": 7,
+    "P2B:dense_fp16_zlib": 19,
+    "P2B:dense_fp16_zstd": 6
+  },
+  "source_script_sha256": "9858fee4ba6cd778b771036bb9cad1b2b6cf536b8cdf2ca12c04b87456e9d7fa",
+  "source_specs_sha256": "57bb427feaf2a1d98a2064625809b2875c5108f1e542e4857de9efd6671f0986",
+  "codec_source_reference": "Previously frozen P2B and P2C source; hashed and checked against their original benchmark summaries",
+  "limits": [
+    "These are synthetic operator transforms of real measurements, not the original measurements or naturally observed operator data",
+    "Exploratory external-source reuse; not the reserved final holdout and not a certified independent result",
+    "Per-window minimum over multiple codec variants is an optimistic selection process; timing and energy not measured",
+    "Series and nearby windows are statistically dependent; no i.i.d. inference",
+    "Sparse-preimage and run coding are generic, not uniquely LRSC",
+    "Raw source snapshots, full CSV provenance and all encoded winner files are retained"
+  ]
+}

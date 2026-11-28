@@ -1,0 +1,44 @@
+[
+  {
+    "expected_status": "EXCLUDED",
+    "observed_status": "EXCLUDED",
+    "probe_value": "-2",
+    "scenario": "appliance_negative",
+    "source": "appliance_energy_374"
+  },
+  {
+    "expected_status": "VALID",
+    "observed_status": "VALID",
+    "probe_value": "2.5",
+    "scenario": "appliance_fraction",
+    "source": "appliance_energy_374"
+  },
+  {
+    "expected_status": "EXCLUDED",
+    "observed_status": "EXCLUDED",
+    "probe_value": "-2",
+    "scenario": "bike_negative",
+    "source": "bike_hourly_275"
+  },
+  {
+    "expected_status": "EXCLUDED",
+    "observed_status": "EXCLUDED",
+    "probe_value": "2.5",
+    "scenario": "bike_fraction",
+    "source": "bike_hourly_275"
+  },
+  {
+    "expected_status": "EXCLUDED",
+    "observed_status": "EXCLUDED",
+    "probe_value": "-2",
+    "scenario": "metro_negative",
+    "source": "metro_traffic_492"
+  },
+  {
+    "expected_status": "EXCLUDED",
+    "observed_status": "EXCLUDED",
+    "probe_value": "2.5",
+    "scenario": "metro_fraction",
+    "source": "metro_traffic_492"
+  }
+]

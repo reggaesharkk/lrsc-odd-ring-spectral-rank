@@ -1,0 +1,39 @@
+{
+  "candidate_frozen": false,
+  "codec_streams_replayed_byte_exact": 665,
+  "corruption_rejections": 665,
+  "excluded_mock_slots": 1,
+  "final_preregistration_frozen": false,
+  "historical_holdouts_accessed": false,
+  "limitations": [
+    "Injected synthetic ZIP chunks only, no real GET or TLS/HTTP implementation",
+    "Single-directory rename is an offline write-once rehearsal, not a durability guarantee",
+    "P2M/P2Q codecs and P2Y case rows reused, regression not independent scientific proof",
+    "Target variable domains are proposed; scientific signoff outstanding",
+    "Selection rule, group uncertainty, timestamps, runtime and source versions not yet frozen"
+  ],
+  "mock_fixed_slots": 96,
+  "network_requests": 0,
+  "next_gate": "Independent review and production transport + complete evaluator lock before any prospective GET",
+  "official_appliance_type": "integer Wh target",
+  "p2ab_new_exclusions_on_existing_fixtures": 0,
+  "p2q_sources_verified": 10,
+  "pinned_sources_verified": 11,
+  "policy_signed_off": false,
+  "prior_evidence_verified": {
+    "P2AA": 12,
+    "P2R": 8,
+    "P2T": 9,
+    "P2X": 9,
+    "P2Y": 12,
+    "P2Z": 12
+  },
+  "prospective_data_downloaded": false,
+  "raw_archives_readback_verified": 3,
+  "sentinel_attribution_to_original_datasets": "UNSUPPORTED_NOT_FROZEN",
+  "status": "P2AB_OFFLINE_SOURCE_DOMAIN_AND_WRITE_ONCE_TRANSPORT_DRYRUN_NOT_FINAL",
+  "synthetic_archives_captured": 3,
+  "synthetic_primary_saved_bytes": 569,
+  "unit_tests": 42,
+  "valid_mock_slots": 95
+}

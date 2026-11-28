@@ -1,0 +1,2 @@
+Running as unit: run-p43519-i43852.scope; invocation ID: aac48b4aa8b942dc903b869b5027aa7d
+{"decoded_bytes": 480, "decoded_sha256": "911aeacaf656573ffa4eeb258a4c1bc8e884ec025e3f588b65f733e064079cfa", "m2b2_parameter": "0.0047490234375000013", "method": "sz3_rel", "samples": 60, "status": "PASS"}

@@ -1,0 +1,2 @@
+Running as unit: run-p42951-i43282.scope; invocation ID: dc9f124b5df546a78536b52cfb9f7514
+{"decoded_bytes": 4800, "decoded_sha256": "b7026cd9e663e4d47a22b13d67d368cbc35566217a59c1c06946e541fd635661", "m2b2_parameter": "0", "method": "fpzip_lossless", "samples": 600, "status": "PASS"}

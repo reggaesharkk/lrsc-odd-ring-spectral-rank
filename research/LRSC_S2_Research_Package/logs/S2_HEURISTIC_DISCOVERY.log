@@ -1,0 +1,45 @@
+starts=50 best_scaled_max=0.996410478059 field_rel=0.000998203625549 output_rel=0.000909025075615 joint_passes=3
+starts=100 best_scaled_max=0.996410478059 field_rel=0.000998203625549 output_rel=0.000909025075615 joint_passes=12
+starts=150 best_scaled_max=0.996410478021 field_rel=0.00099820362553 output_rel=0.000909025075582 joint_passes=23
+starts=200 best_scaled_max=0.996410478021 field_rel=0.00099820362553 output_rel=0.000909025075582 joint_passes=36
+{
+  "status": "HEURISTIC_ONLY_NO_EXCLUSION_PROOF",
+  "omit_count": 25,
+  "starts_run": 200,
+  "swap_descent_steps_per_start": 100,
+  "seed": 20261125,
+  "active_nodes": 81,
+  "best_omitted_channels": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "best_scaled_max_of_squared_relative_errors": 0.9964104780212085,
+  "best_field_relative_l2_float": 0.000998203625529986,
+  "best_output_relative_l2_float": 0.0009090250755816985,
+  "heuristic_joint_feasible_candidates": 36,
+  "elapsed_seconds": 3.9819300174713135,
+  "warning": "Failure to find a feasible subset is not a lower bound; certify any proposed witness with the interval programs."
+}

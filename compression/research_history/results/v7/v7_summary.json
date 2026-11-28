@@ -1,0 +1,87 @@
+{
+  "status": "experimental_not_certified",
+  "experiment": "LRSC_v7_DCT_only_vs_DCT_plus_shifted_LRSC",
+  "cases": 67,
+  "tolerance": 0.001,
+  "model": "M=99,k=49,A=0.5,theta=0.08",
+  "max_lrsc_residual_atoms": 12,
+  "dct_prefixes": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    40,
+    48
+  ],
+  "file_format": "DCT7 compact DCT-only (15+3K bytes), LDH7 hybrid (36+3K_DCT+4K_LRSC bytes), both with full headers and CRC32",
+  "independent_decoder": "standalone stdlib only, exact file decode, cross-checked with NumPy",
+  "basis_drift_frobenius": 7.447423982142378e-13,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": {
+    "original_v1": "9afd073962d9099d77072b20bbbbdb4df65a4dc4aa394c9f68e0e765bf8ca747",
+    "original_v6": "f04635d48a43681342e23363bbfb71d9944d05393b6d34f16bad4166e3d277c6",
+    "v5_summary": "09e4fa97e0cf638eb91f383c4044bafd69acd3c9809adb93799f28bb9b82b8b6",
+    "v6_summary": "278e416c42e46697bd218832bb0a29b0c20c712b74d1da77565f8c660112666f",
+    "encoder": "dab0eea620096df30343493b947594da91c7ef42fcec4d21f878f60518a5914b",
+    "decoder": "b7d19911a977d59b53b0697949458ae54973f00c0e4402d05b591bdecebdea71",
+    "runner": "634d0fb55026273dc106dd420eda228927e3675136494659e33409c9fd52b7b6"
+  },
+  "limitations": [
+    "These 67 data windows were previously seen during v5/v6 development; this is not a fresh holdout.",
+    "V5 compressed byte sizes are from archived evidence; its encoders are not rerun here.",
+    "Greedy LRSC pursuit considers only the documented limited DCT prefixes and <=12 atoms.",
+    "DCT-only has its own compact header with no LRSC model parameters; hybrid carries those parameters.",
+    "All candidates use float16 transform coefficients and float32 mean; decode error is measured under relative L2.",
+    "No zfp/SZ3 or full lossless comparison; no novel general-purpose compression claim.",
+    "No one can infer a physical/compression breakthrough merely from CRC32 or matching source hashes."
+  ],
+  "summary": {
+    "melbourne_temperature": {
+      "windows": 36,
+      "winner_counts": {
+        "v5_baseline": 36
+      },
+      "dct_only_passing": 36,
+      "hybrid_passing": 0,
+      "hybrid_wins_over_v5_and_dct": 0,
+      "mean_v5_bytes": 178.83333333333334,
+      "mean_v7_bytes": 178.83333333333334,
+      "saved_bytes": 0,
+      "minimum_hybrid_fp64_error": 0.03104523240527609,
+      "minimum_hybrid_fp16_error": 0.031045232842641827
+    },
+    "monthly_sunspots": {
+      "windows": 28,
+      "winner_counts": {
+        "v5_baseline": 28
+      },
+      "dct_only_passing": 28,
+      "hybrid_passing": 0,
+      "hybrid_wins_over_v5_and_dct": 0,
+      "mean_v5_bytes": 208.71428571428572,
+      "mean_v7_bytes": 208.71428571428572,
+      "saved_bytes": 0,
+      "minimum_hybrid_fp64_error": 0.031510933894938815,
+      "minimum_hybrid_fp16_error": 0.03151093448659844
+    },
+    "daily_birth_counts": {
+      "windows": 3,
+      "winner_counts": {
+        "v5_baseline": 3
+      },
+      "dct_only_passing": 3,
+      "hybrid_passing": 0,
+      "hybrid_wins_over_v5_and_dct": 0,
+      "mean_v5_bytes": 136.0,
+      "mean_v7_bytes": 136.0,
+      "saved_bytes": 0,
+      "minimum_hybrid_fp64_error": 0.06264594322584945,
+      "minimum_hybrid_fp16_error": 0.06264594456028263
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "synthetic previously explored data; per-series selection; not a block-level new codec",
+  "series": 13,
+  "candidate_decodes": 104,
+  "selected_streams": 65,
+  "all_pass": true,
+  "totals": {
+    "dst_only": 10333,
+    "dst_affine": 8149,
+    "dst_affine_curvature": 7717,
+    "strong_generic": 7392,
+    "strong_generic_curvature": 6960
+  },
+  "decoder_distribution_charged": false,
+  "envelope_bytes_per_series": 13,
+  "archive_hashes": {
+    "LRSC_P10_M2A_Raw_Signal_Development.zip": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+    "LRSC_P10_M2B1_Spectral_And_Shuffle_Comparison.zip": "3dd9b3b27c420c4b27d3a20e50cf6c2aa67404695520a5b09b7865b96b31b32b"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "blosc2": "4.3.3"
+  },
+  "archived_decode_hash_matches": 78,
+  "archived_decode_hash_checks": 78,
+  "prospective_data_access": false,
+  "holdout_access": false
+}

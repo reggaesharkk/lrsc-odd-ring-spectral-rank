@@ -1,0 +1,32 @@
+{
+  "GET_attempts": 0,
+  "candidate_frozen": false,
+  "codec_streams_replayed_byte_exact": 665,
+  "corruption_rejections": 665,
+  "domain_additional_exclusions_on_existing_fixture": 0,
+  "excluded_slots": 1,
+  "final_preregistration_frozen": false,
+  "historical_holdouts_accessed": false,
+  "interpretation": "Synthetic engineering regression, not prospective performance or LRSC-specific evidence",
+  "p2q_source_files_verified": 10,
+  "prior_evidence_verified": {
+    "P2R": 8,
+    "P2T": 9,
+    "P2X": 9,
+    "P2Y": 12,
+    "P2Z": 12
+  },
+  "prospective_data_downloaded": false,
+  "remaining_blocks": [
+    "Independent signoff on per-source value domains and sentinel conventions",
+    "Bounded write-once archive transport and provenance with independent code audit",
+    "Complete evaluator protocol, metrics, missingness/overlap policy, immutable source/versions",
+    "Final scientific preregistration lock BEFORE first prospective GET"
+  ],
+  "source_specific_domain_differences_verified": 6,
+  "status": "P2AA_OFFLINE_DOMAIN_POLICY_DRAFT_NOT_FINAL",
+  "synthetic_primary_saved_bytes": 569,
+  "synthetic_slots": 96,
+  "unit_tests": 24,
+  "valid_slots": 95
+}

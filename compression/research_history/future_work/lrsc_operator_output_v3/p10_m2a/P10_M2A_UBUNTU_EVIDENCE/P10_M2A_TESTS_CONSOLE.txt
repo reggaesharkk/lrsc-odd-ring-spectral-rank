@@ -1,0 +1,14 @@
+test_affine (test_m2.Tests.test_affine) ... ok
+test_affine_ablation (test_m2.Tests.test_affine_ablation) ... ok
+test_bad_inputs (test_m2.Tests.test_bad_inputs) ... ok
+test_constant_joint (test_m2.Tests.test_constant_joint) ... ok
+test_curvature (test_m2.Tests.test_curvature) ... ok
+test_lossless_signed_zero (test_m2.Tests.test_lossless_signed_zero) ... ok
+test_spike (test_m2.Tests.test_spike) ... ok
+test_tails (test_m2.Tests.test_tails) ... ok
+test_zero (test_m2.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.043s
+
+OK

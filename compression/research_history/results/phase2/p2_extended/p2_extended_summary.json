@@ -1,0 +1,63 @@
+{
+  "status": "P2_BASELINES_READY_FOR_LOCK",
+  "development_windows": 96,
+  "final_test_windows_evaluated": 0,
+  "tolerance": 0.001,
+  "zstandard_version": "0.25.0",
+  "numpy": "2.5.5",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "transform_details": "Energy-ordered sparse Fourier; orthonormal DCT-II; Haar on 128-point reflected extension; FP16 coefficients and full binary headers with CRC32",
+  "methods": [
+    "raw_FP16",
+    "raw_FP32",
+    "zlib_FP16",
+    "zlib_FP32",
+    "sparse_Fourier",
+    "DCT",
+    "Haar_wavelet",
+    "zstd_FP16",
+    "zstd_FP32"
+  ],
+  "source_sha256": {
+    "encoder": "a219515e60d3111c8dde27eb579f5e870eee0d4056d8aeec4009de2f1ff31fd2",
+    "decoder": "3dfb2a03980a2eaf6dbeefb0b0f4e99110c9ed1d5991e372e70e86d0a3d6be95",
+    "runner": "bffbce2ddd30e821edb3d387b8c8f734d1597e93190e909aa3334e6bc67eff70",
+    "development_data": "acc08a6f9bbf43f47b370b2d41a283bf4458dbb0bd397c7e374dfc2f6780412d",
+    "foundation_report": "0799743116ba736938b1577ecf8b8eecfea0f8ee0dee7f28dd8281f551524263"
+  },
+  "summary": {
+    "masked_redistribution": {
+      "cases": 32,
+      "winner_counts": {
+        "zstd_FP16": 21,
+        "zlib_FP16": 2,
+        "sparse_Fourier": 8,
+        "DCT": 1
+      },
+      "mean_foundation_bytes": 200.5625,
+      "mean_extended_bytes": 186.53125,
+      "maximum_error": 0.0009989268622226336
+    },
+    "ungated_transport_control": {
+      "cases": 32,
+      "winner_counts": {
+        "DCT": 5,
+        "sparse_Fourier": 27
+      },
+      "mean_foundation_bytes": 190.03125,
+      "mean_extended_bytes": 75.0,
+      "maximum_error": 0.0009963052888155258
+    },
+    "phase_randomized_control": {
+      "cases": 32,
+      "winner_counts": {
+        "zstd_FP16": 23,
+        "sparse_Fourier": 9
+      },
+      "mean_foundation_bytes": 203.0,
+      "mean_extended_bytes": 188.15625,
+      "maximum_error": 0.000996467020822657
+    }
+  }
+}

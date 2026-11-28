@@ -1,0 +1,71 @@
+{
+  "observed_date": "2026-11-24",
+  "scope": "Read-only pre-install inventory before any WSL system changes",
+  "windows": {
+    "architecture": "ARM64",
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "commands_found": {
+      "zfp": false,
+      "sz3": false,
+      "fpzip": false,
+      "zstd": false,
+      "blosc2": false
+    }
+  },
+  "ubuntu_wsl": {
+    "distribution": "Ubuntu 26.04.1 LTS",
+    "wsl_version": 2,
+    "architecture": "aarch64",
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "scipy": "not installed",
+    "installed": {
+      "libzstd1": "1.5.7+dfsg-3 (runtime library; no zstd executable found)",
+      "python3-numpy": "2.3.5+ds-3ubuntu1"
+    },
+    "codec_commands_found": {
+      "zfp": false,
+      "sz3": false,
+      "fpzip": false,
+      "zstd": false,
+      "blosc2": false
+    },
+    "python_codec_modules_found": {
+      "zfpy": false,
+      "sz3": false,
+      "fpzip": false,
+      "blosc2": false,
+      "zstandard": false
+    },
+    "build_tools_found": {
+      "gcc": false,
+      "g++": false,
+      "cmake": false,
+      "ninja": false,
+      "git": true
+    },
+    "ubuntu_package_candidates_not_installed": {
+      "build-essential": "12.12ubuntu2.26.04.2",
+      "cmake": "4.2.3-2ubuntu2",
+      "zfp": "1.0.1-4build5",
+      "fpzip-utils": "1.3.0-6",
+      "libfpzip-dev": "1.3.0-6",
+      "zstd": "1.5.7+dfsg-3",
+      "libblosc2-dev": "2.23.0+ds-1",
+      "python3-scipy": "1.16.3-4build1",
+      "sz3": "no candidate in configured Ubuntu repositories"
+    }
+  },
+  "planned_native_builds": {
+    "zfp": {"official_tag": "1.0.1", "expected_commit_prefix": "f40868a"},
+    "sz3": {"official_tag": "v3.3.2", "expected_commit_prefix": "0ebe6fa"},
+    "fpzip": {"official_tag": "1.3.0", "expected_commit_prefix": "4a539c0"}
+  },
+  "not_requested_for_install": [
+    "SciPy: the M2b2 evaluator uses NumPy and Python's stable math functions only.",
+    "Zstandard and Blosc2: their prior frozen comparisons are already in M2b1; these experiments will not be repeated.",
+    "Dataset downloads: none are authorized or needed."
+  ]
+}

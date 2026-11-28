@@ -1,0 +1,22 @@
+{
+  "status": "PROCESS_COMPLETED_UNDER_WINDOWS_JOB_OBJECT",
+  "timestamp_utc": "2026-11-25T10:01:49+00:00",
+  "memory_limit_bytes": 2147483648,
+  "memory_limit_mib": 2048,
+  "configured_job_memory_limit_bytes": 2147483648,
+  "configured_process_memory_limit_bytes": 2147483648,
+  "peak_job_memory_bytes": 43687936,
+  "peak_job_memory_within_limit": true,
+  "peak_process_memory_bytes": 31469568,
+  "peak_process_memory_within_limit": true,
+  "job_limit_flags": 8960,
+  "job_name": "Local\\LRSC_M4_13584_a66483d0475e4328bf2054324bf1f329",
+  "process_id": 19556,
+  "process_exit_code": 0,
+  "command": [
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\venv\\Scripts\\python.exe",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_final_review_corrections_20261125\\scripts\\verify_m4_runtime_pins.py",
+    "--evidence",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_final_review_corrections_20261125\\P10_M4_RUNTIME_PIN_CORRECTION_CHECK.json"
+  ]
+}

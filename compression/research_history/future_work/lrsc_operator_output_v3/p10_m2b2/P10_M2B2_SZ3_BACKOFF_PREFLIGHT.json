@@ -1,0 +1,33 @@
+{
+  "input": "tail2",
+  "input_sha256": "566911b5ae9a7f212426d742c2860ca3b4cdc16a3476bcf4c6dded3c0c9f724f",
+  "results": {
+    "sz3_abs": {
+      "candidate_failures": [],
+      "metrics": {
+        "MAE": 9.22083338585158,
+        "max_abs": 19.362741417372263,
+        "normalizedLinf": 0.07534140629327729,
+        "relL2": 0.07177241902502951
+      },
+      "payload_bytes": 130,
+      "search_candidates": 18,
+      "selected_parameter": "118.81862929131387"
+    },
+    "sz3_rel": {
+      "candidate_failures": [],
+      "metrics": {
+        "MAE": 9.22083338585158,
+        "max_abs": 19.362741417372263,
+        "normalizedLinf": 0.07534140629327729,
+        "relL2": 0.07177241902502951
+      },
+      "payload_bytes": 130,
+      "search_candidates": 18,
+      "selected_parameter": "0.46232929685336138"
+    }
+  },
+  "samples": 258,
+  "status": "PASS",
+  "timestamp_utc": "2026-11-24T15:48:45Z"
+}

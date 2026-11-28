@@ -1,0 +1,67 @@
+{
+  "absolute_comparison_caution": "No LRSC-specific advantage may be claimed; this only probes mask dependence and not the full channel-rank/K11 theorem; results are development-only",
+  "complete_serialized_policy_bytes": {
+    "fourier_plus_fallback": 14033,
+    "lrsc_plus_fallback": 14033,
+    "orbit_shift_plus_fallback": 14033
+  },
+  "external_network_calls": 0,
+  "first_prospective_GET_authorized": false,
+  "historical_holdouts_touched": false,
+  "input_windows": 96,
+  "methods": "LRSC masked theorem-channel dictionary vs same-size orbit-shift mask control and unmasked Fourier control; same OMP/FP16/CRC framing and dense fallback",
+  "native_decoder_independence_certified": false,
+  "note": "No historical P2C performance equivalence inferred; this is a NEW codec with new framing and objective.",
+  "package_source_hashes_verified": 10,
+  "paired_lrsc_vs_orbit_shift": {
+    "equal": 96,
+    "lrsc_smaller": 0,
+    "shifted_control_smaller": 0
+  },
+  "per_family_complete_serialized_bytes": {
+    "generic_sparse": {
+      "fourier_plus_fallback": 4043,
+      "lrsc_plus_fallback": 4043,
+      "orbit_shift_plus_fallback": 4043
+    },
+    "lrsc_rough": {
+      "fourier_plus_fallback": 7072,
+      "lrsc_plus_fallback": 7072,
+      "orbit_shift_plus_fallback": 7072
+    },
+    "lrsc_sparse": {
+      "fourier_plus_fallback": 2918,
+      "lrsc_plus_fallback": 2918,
+      "orbit_shift_plus_fallback": 2918
+    }
+  },
+  "scientific_preregistration_frozen": false,
+  "scope": "96 original hash-verified development operator-output vectors only",
+  "selected_modes": {
+    "fourier_plus_fallback": {
+      "dense_fp16_zlib": 96
+    },
+    "lrsc_plus_fallback": {
+      "dense_fp16_zlib": 96
+    },
+    "orbit_shift_plus_fallback": {
+      "dense_fp16_zlib": 96
+    }
+  },
+  "source_file_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "source_hash_verified": true,
+  "source_index_sha256": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+  "source_path": "D:\\2111\\results\\lrsc_operator_output_v3\\p2_development\\development_outputs.npy",
+  "status": "I3_P5_DEV_LRSC_MASK_CANDIDATE_EXPLORATORY_NOT_PREREGISTERED",
+  "theorem_parameters": {
+    "A": 0.5,
+    "M": 99,
+    "active_orbits": 41,
+    "theta": 0.08
+  },
+  "valid_candidate_records": 192,
+  "zero_and_nonzero_window_counts": {
+    "nonzero_windows": 96,
+    "zero_windows": 0
+  }
+}

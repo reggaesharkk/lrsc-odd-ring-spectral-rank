@@ -1,0 +1,2 @@
+Running as unit: run-p468-i704.scope; invocation ID: 76603dbc4b1f4f8a82169f24f766c1fb
+{"decoded_bytes": 2048, "decoded_sha256": "1e06900c41756c0a3ff46bbbdb55b9c41ebf031f3c87ab78e771f9c6b3cf5c18", "m2b2_parameter": "0.015623633109581404", "method": "zfp_fixed_accuracy", "samples": 256, "status": "PASS"}

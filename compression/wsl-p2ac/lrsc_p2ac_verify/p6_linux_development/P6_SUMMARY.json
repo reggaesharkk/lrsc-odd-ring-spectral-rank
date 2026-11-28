@@ -1,0 +1,54 @@
+{
+  "counted_frame_header_bytes": 16,
+  "cross_platform_note": "Model is sourced read-only from installed original P5; numerical lstsq and compressed bytes can vary across native builds. Report any variation; do not silently claim byte-identical results.",
+  "development_vectors": 96,
+  "dictionary_cost_caution": "Model source and Python/NumPy runtime are shared external dependencies, not counted as embedded payload bytes. Comparisons are per-window stream-size research only, not standalone distribution/package cost.",
+  "external_shared_dictionary_code_bytes_amortized": false,
+  "historical_holdouts_accessed": false,
+  "new_codec_lossless": false,
+  "note": "Only source-verified generated development vectors; loss is bounded at 0.001 relative L2. Compare matched policies. All algorithmic switches are determined by source-dependent development vectors and must be frozen before any prospective test.",
+  "numpy": "2.5.5",
+  "original_p5_model_sha256": "804a387770f4cefac34f4a9b2e40483da450534bc162e097f9c0c7553a36401e",
+  "original_source_observations_accessed": false,
+  "p5_source_manifest_verified": true,
+  "p6_package_hashes_verified": 6,
+  "paired_lrsc_vs_controls": {
+    "fourier_control": {
+      "equal": 96
+    },
+    "orbit_shift_control": {
+      "equal": 96
+    }
+  },
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.43",
+  "policy_total_serialized_bytes": {
+    "fourier_control": 14417,
+    "lrsc_masked": 14417,
+    "orbit_shift_control": 14417
+  },
+  "preregistration_frozen": false,
+  "prospective_GET_requests": 0,
+  "python": "3.12.10",
+  "relative_l2_tolerance": 0.001,
+  "sample_size": 99,
+  "selected_modes": {
+    "fourier_control": {
+      "dense_fp16_zlib": 96
+    },
+    "lrsc_masked": {
+      "dense_fp16_zlib": 96
+    },
+    "orbit_shift_control": {
+      "dense_fp16_zlib": 96
+    }
+  },
+  "shared_best_fallback_bytes": 14417,
+  "source_family_counts": {
+    "generic_sparse": 32,
+    "lrsc_rough": 32,
+    "lrsc_sparse": 32
+  },
+  "source_file_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "source_index_sha256": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+  "status": "P6_DEVELOPMENT_ONLY_EVEN_ODD_MATCHED_FALLBACK_NOT_PREREGISTERED"
+}
