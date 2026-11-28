@@ -18,6 +18,34 @@ flowchart LR
   G --> S2
 ```
 
+[Historical experiment directory](compression/README.md) · [Original mathematical archives](OSF_LINKS.md)
+
+## Verified Compression Wins
+
+At joint relative L2 and range-normalized maximum error ≤ 0.001, four synthetic signals used fewer complete bytes than the smallest passing conventional representation in the recorded comparison. The bars show competing bytes (light) and codec bytes (dark) on the same scale.
+
+| Synthetic signal | Samples | Smallest competitor | Competitor → codec bytes | Saving | Measured relative L2 / normalized maximum |
+|---|---:|---|---:|---:|---|
+| Affine | 1,025 | DST + outer Zstandard | 164 → 89 | 45.73% | 0 / 0 |
+| Piecewise linear | 1,025 | SZ3 ABS | 302 → 98 | 67.55% | 0.00003569 / 0.00005077 |
+| Near-zero blocks | 1,025 | DST + outer Zstandard | 286 → 251 | 12.24% | 0.00029257 / 0.00050957 |
+| Short tail | 258 | DST | 104 → 58 | 44.23% | 0 / 0 |
+
+![Complete stream byte comparison](compression/wins.svg)
+
+The affine and short-tail streams encoded zero curvature blocks. The architecture can select anchors and raw tails as well as curvature impulses. The [50 winning signal/gate/tolerance comparisons](compression/synthetic/wins.csv) include baseline errors, both size ratios, header, descriptor, CRC, anchors, coefficients and raw bytes. Recalculate them with `python compression/synthetic/compare.py` from the [M2a](compression/synthetic/P10_M2A_CASES.csv), [spectral and shuffle](compression/synthetic/P10_M2B1_CASES.csv) and [native](compression/synthetic/native.csv) records. To regenerate M2a with NumPy installed, run `python compression/p10_m2a/run_m2a.py --output fresh-m2a` using a new output directory.
+
+| Historical experiment | Accounting unit and outcome |
+|---|---|
+| [P2M](compression/LOCAL_VALIDATION.json) | 142 derived operator outputs, 16,524 → 12,251 bytes (25.86%). The reconstruction target was the derived output. |
+| [P7](compression/P7_SCIENTIFIC_DECISION.md) | Generic support coding, 4,126 → 3,536 bytes (14.30%). The fixed LRSC mask cost 63 more bytes than generic coding. The rotated mask also captured a share near its coverage. |
+| [P8](compression/P8_RESEARCH_DECISION.md) | Repacking 117 sparse and 25 dense streams, 12,251 → 11,125 bytes (9.19%) with unchanged reconstructed binary64 values. |
+| [P9](compression/P9_SECONDARY_COMPRESSION_SUMMARY_AS_TEXT.txt) | After framing and Brotli, 10,293 → 9,518 bytes (7.53%). |
+| [M2a](compression/p10_m2a/README.md) | Across 13 synthetic series, 100,464 raw bytes → 50,624 at the primary gate (49.61%). |
+| [M3a](compression/P10_M3A_CASES.csv) | The matched synthetic selector improved from 7,392 to 6,960 bytes (5.84%). |
+| [M3b](compression/P10_M3B_SUMMARY.json) | Ten historical measurement series. Zero primary incremental savings and 50 bytes saved under relative L2 alone. |
+| [M4](compression/P10_M4_SCIENTIFIC_DECISION.json) | Both primary selectors used 371,472 bytes across 176 industrial objects. Hydraulic relative-L2-only savings were 27 bytes. The tested curvature branch closed. |
+
 ### Recovery and joint approximation
 
 [S1](research/LRSC_S1_Masked_Field_Recovery/) gives an inverse for the known mask with an inactive anchor. For longest active run $L$, the sharp active-output infinity-norm amplification is $\lfloor(L+1)^2/4\rfloor$. At the benchmark it equals 1,681. The published eleven-channel witness gives relative output error 0.00096237 and field error 0.05163109. A small output residual can therefore coexist with a substantial field residual.

@@ -1,0 +1,23 @@
+name: Certificate checks
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify packaged evidence
+        working-directory: research
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Run S1 rational checks
+        working-directory: research/LRSC_S1_Masked_Field_Recovery
+        run: python3 s1_verify.py
+      - name: Run S2 certificate tests
+        working-directory: research/LRSC_S2_Research_Package
+        run: python3 -m unittest -v test_s2_joint
+      - name: Recalculate synthetic comparison table
+        run: |
+          python3 compression/synthetic/compare.py
+          git diff --exit-code -- compression/synthetic/wins.csv
