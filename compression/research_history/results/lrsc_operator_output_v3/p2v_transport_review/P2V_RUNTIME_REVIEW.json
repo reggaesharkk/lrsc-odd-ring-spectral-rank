@@ -1,0 +1,8 @@
+{
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "source_plan_sha256": "86a10465e6c5964faa43053f1395afcd8eaec79e1b0a70fd765b70a2ff767425",
+  "status": "RUNTIME_MATCHED_P2U_PREACQUISITION",
+  "zstandard": "0.25.0"
+}

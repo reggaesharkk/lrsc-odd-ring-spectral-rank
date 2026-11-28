@@ -1,0 +1,25 @@
+﻿test_bomb_and_trailing_compressed_data (test_p2j.TestP2J.test_bomb_and_trailing_compressed_data) ... ok
+test_crc_truncation_unknown_magic (test_p2j.TestP2J.test_crc_truncation_unknown_magic) ... ok
+test_encoder_dense_vs_sparse (test_p2j.TestP2J.test_encoder_dense_vs_sparse) ... ok
+test_encoder_rejects_invalid_input (test_p2j.TestP2J.test_encoder_rejects_invalid_input) ... ok
+test_encoder_safely_falls_to_raw64_huge (test_p2j.TestP2J.test_encoder_safely_falls_to_raw64_huge) ... ok
+test_encoder_safely_falls_to_raw64_tiny (test_p2j.TestP2J.test_encoder_safely_falls_to_raw64_tiny) ... ok
+test_metric_huge_no_overflow (test_p2j.TestP2J.test_metric_huge_no_overflow) ... ok
+test_metric_nonfinite_malformed_shape (test_p2j.TestP2J.test_metric_nonfinite_malformed_shape) ... ok
+test_metric_tiny_nonzero_not_zero (test_p2j.TestP2J.test_metric_tiny_nonzero_not_zero) ... ok
+test_metric_tolerance_boundary (test_p2j.TestP2J.test_metric_tolerance_boundary) ... ok
+test_metric_zero_rule (test_p2j.TestP2J.test_metric_zero_rule) ... ok
+test_p2b_all_three_locked_modes (test_p2j.TestP2J.test_p2b_all_three_locked_modes) ... ok
+test_p2b_signed_zero_preservation (test_p2j.TestP2J.test_p2b_signed_zero_preservation) ... ok
+test_p2b_unsupported_modes (test_p2j.TestP2J.test_p2b_unsupported_modes) ... ok
+test_p2c_99_coefficients (test_p2j.TestP2J.test_p2c_99_coefficients) ... ok
+test_p2c_format_mutations (test_p2j.TestP2J.test_p2c_format_mutations) ... ok
+test_p2c_repeated_unsorted_out_of_bounds (test_p2j.TestP2J.test_p2c_repeated_unsorted_out_of_bounds) ... ok
+test_p2c_zero_and_cluster (test_p2j.TestP2J.test_p2c_zero_and_cluster) ... ok
+test_policy_numeric_tie (test_p2j.TestP2J.test_policy_numeric_tie) ... ok
+test_signed_zero_fallback_exact (test_p2j.TestP2J.test_signed_zero_fallback_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.005s
+
+OK

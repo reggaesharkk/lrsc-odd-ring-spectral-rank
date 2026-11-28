@@ -1,0 +1,174 @@
+{
+  "schema": "P10-M4-PREFREEZE-CANDIDATE-v0.1",
+  "status": "NOT_APPROVED_NOT_FROZEN",
+  "preregistration_claim": false,
+  "data_acquisition_authorized": false,
+  "execution_scope": "offline synthetic preflight only",
+  "specification_sources": {
+    "protocol": "P10_M4_TELEMETRY_PROTOCOL_DRAFT_v0_1.md",
+    "coordinates": "PROPOSED_TELEMETRY_COORDINATES.csv",
+    "protocol_sha256": "c38796d63d9906a239d79d14e37694d68fef0f9a4fda8ae63a6d3788fec804b9",
+    "coordinates_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b"
+  },
+  "dataset_candidates": {
+    "uci_791": {
+      "identity": "MetroPT-3, UCI dataset 791",
+      "authors_year": "Davari, Veloso, Ribeiro and Gama (2021), as stated in the supplied draft",
+      "doi": "https://doi.org/10.24432/C5VW3R",
+      "metadata_url": "https://archive.ics.uci.edu/dataset/791/metropt+3+dataset",
+      "metadata_claimed_license": "CC BY 4.0 (claimed in supplied protocol draft; independent verification pending)",
+      "nominal_records": 1516948,
+      "channels": ["TP2", "TP3", "H1", "DV_pressure", "Reservoirs", "Oil_temperature", "Motor_current"],
+      "expected_objects": 112,
+      "expected_values": 458752,
+      "exact_archive_url": "PENDING_OFFICIAL_METADATA_REVIEW",
+      "archive_filename_and_layout": "PENDING_OFFICIAL_METADATA_REVIEW",
+      "source_archive_sha256": "PENDING_UNTIL_SEPARATELY_AUTHORIZED_ACQUISITION",
+      "source_archive_bytes": "PENDING_UNTIL_SEPARATELY_AUTHORIZED_ACQUISITION",
+      "exact_full_header": "PENDING_METADATA_REVIEW; required channel names are exact and case-sensitive; no alias inference",
+      "record_rate_and_preprocessing": "Draft notes contradictory 1 Hz/0.1 Hz statements and catalog preprocessing; do not infer regular sampling or untouched sensor observations."
+    },
+    "uci_447": {
+      "identity": "Condition monitoring of hydraulic systems, UCI dataset 447",
+      "authors_year": "Helwig, Pignanelli and Schütze (2015), as stated in the supplied draft",
+      "doi": "https://doi.org/10.24432/C5CW21",
+      "metadata_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+      "metadata_claimed_license": "CC BY 4.0 (claimed in supplied protocol draft; independent verification pending)",
+      "nominal_cycles": 2205,
+      "channels_samples_per_cycle": {"PS1": 6000, "EPS1": 6000, "FS1": 600, "TS1": 60},
+      "expected_objects": 64,
+      "expected_values": 202560,
+      "exact_archive_url": "PENDING_OFFICIAL_METADATA_REVIEW",
+      "archive_filename_and_layout": "PENDING_OFFICIAL_METADATA_REVIEW",
+      "source_archive_sha256": "PENDING_UNTIL_SEPARATELY_AUTHORIZED_ACQUISITION",
+      "source_archive_bytes": "PENDING_UNTIL_SEPARATELY_AUTHORIZED_ACQUISITION",
+      "channel_file_mapping_and_header_policy": "PENDING_OFFICIAL_METADATA_REVIEW; proposed TSV raw process matrices, one complete cycle per row, no header unless explicitly frozen",
+      "cycle_duration": "60 seconds as stated in supplied draft"
+    }
+  },
+  "source_independence": {
+    "status": "UNRESOLVED_PENDING_USER_ATTESTATION_AND_PROVENANCE_REVIEW",
+    "required_user_declaration": "Confirm whether either UCI candidate was previously viewed, downloaded, modeled, optimized against, or used to choose this protocol in any prior project.",
+    "available_record": "The supplied draft says no source data bytes were obtained for this proposal; the closure report says the candidates are proposed and not authorized. This does not prove no exposure in other projects.",
+    "prior_proposed_uci_ids_374_275_492": "Remain unauthorized and were not accessed."
+  },
+  "sampling": {
+    "coordinate_file": "PROPOSED_TELEMETRY_COORDINATES.csv",
+    "coordinates_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b",
+    "metropt_rule": "For j=0..15, start=floor((2*j+1)*1516948/32)-2048; select 4096 consecutive zero-based data rows for each of the seven named analog channels.",
+    "hydraulic_rule": "For j=0..15, select cycle floor((2*j+1)*2205/32) for each channel; retain its complete native channel length.",
+    "objects": 176,
+    "values": 661312,
+    "raw_binary64_bytes": 5290496,
+    "unit": "dependent numeric sequence object; not an independent observation or complete timestamped record",
+    "no_cross_channel_join": true,
+    "no_adjacent_cycle_join": true,
+    "excluded_rows_numeric_conversion": false,
+    "excluded_rows_statistics": false
+  },
+  "parser": {
+    "numeric_conversion": "strip surrounding whitespace; parse with Python binary64 float conversion; reject blank, invalid, NaN, infinity and out-of-domain conversion; serialize explicitly as little-endian IEEE-754 binary64.",
+    "signed_zero": "Preserve the parsed binary64 sign bit in lossless controls.",
+    "csv": "UTF-8-SIG CSV; data row zero is the first record after header; reject duplicate/missing exact channel headers and row-width inconsistency; actual full header pending metadata review.",
+    "hydraulic_tsv": "UTF-8-SIG tab-delimited numeric matrix; data row zero is the first cycle; selected row must have exact predeclared channel length; file names and header/layout confirmation pending metadata review.",
+    "missing_or_invalid_selected_value": "Fail the object; do not repair, impute, drop, or substitute.",
+    "normalization_filtering_sorting_interpolation": "Prohibited."
+  },
+  "metrics_and_gates": {
+    "primary_tau": 0.001,
+    "criteria": ["joint_relL2_and_range_normalized_Linf", "relL2_only"],
+    "relative_l2": "sqrt(sum((x-xhat)^2))/sqrt(sum(x^2)); zero denominator passes only exact reconstruction.",
+    "range_normalized_max": "max(abs(x-xhat))/(max(x)-min(x)); zero range passes only exact reconstruction.",
+    "additional_metrics": ["MAE", "maximum absolute error in source units", "bits per original value"],
+    "independent_saved_stream_decode_required": true,
+    "output_length_and_finiteness_required": true,
+    "tolerance_rescue_sweeps": false,
+    "bd_rate_claim": false
+  },
+  "block_and_codec_settings": {
+    "classical_m2a_m2b1_block_size": 256,
+    "natural_short_final_blocks": true,
+    "l2_budget": "tau * sqrt(block_length/object_length) * ||object||_2; use the unchanged M3b M2a length-weighted object-global budget.",
+    "joint_block_max_budget": "tau * object_range; also gate the independently decoded whole object.",
+    "outer_zstd": "Blosc2 4.3.3, Zstandard level 9, no shuffle; unchanged M3b implementation.",
+    "native_object_shape": "Each MetroPT chunk or complete hydraulic cycle is one native codec object; no 256-value blocking.",
+    "native_parameter_search": "Unchanged pinned P10-M2b2 search: start estimate from tau and input norm/range; independently decode each candidate; bounded geometric bracket/backoff, then 12 bisection iterations; choose shortest passing payload, then larger native parameter, then lower payload SHA-256. Preserve failures.",
+    "fpzip": "Lossless binary64, one 64-bit precision candidate; independent decode must be byte-identical.",
+    "algorithm_tuning": false
+  },
+  "selectors": {
+    "existing_m3b_envelope": {"magic_hex": "5031304d33420001", "bytes": 13, "layout": "8-byte magic/version || 1-byte global mode ID || payload || uint32 little-endian CRC32 over all preceding envelope bytes"},
+    "existing_ids_1_16_unchanged": true,
+    "new_reserved_mode_ids": {"zfp_fixed_accuracy": 17, "sz3_abs": 18, "sz3_rel": 19, "fpzip_lossless": 20},
+    "existing_m3b_selectors": {
+      "A": ["dst", "dst_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd"],
+      "B": ["dst", "dst_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd", "sparse_curvature", "sparse_curvature_outer_zstd"],
+      "C": ["dst", "dst_outer_zstd", "dct", "dct_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd", "piecewise_linear", "piecewise_linear_outer_zstd", "dense_shuffle_zstd", "dense_shuffle_zstd_outer_zstd", "lossless_zstd", "lossless_zstd_outer_zstd"],
+      "D": ["dst", "dst_outer_zstd", "dct", "dct_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd", "piecewise_linear", "piecewise_linear_outer_zstd", "dense_shuffle_zstd", "dense_shuffle_zstd_outer_zstd", "lossless_zstd", "lossless_zstd_outer_zstd", "sparse_curvature", "sparse_curvature_outer_zstd"]
+    },
+    "existing_m3b_selectors_source": "Pinned M3b run_classical_m3b.py: SELECTOR_SETS; the unchanged A/B/C/D rows and streams are retained inside the staged engine outputs. The 7,744-row M4 primary table contains 20 direct candidates plus C*/D* rows only.",
+    "Cstar": ["dst", "dst_outer_zstd", "dct", "dct_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd", "piecewise_linear", "piecewise_linear_outer_zstd", "dense_shuffle_zstd", "dense_shuffle_zstd_outer_zstd", "lossless_zstd", "lossless_zstd_outer_zstd", "zfp_fixed_accuracy", "sz3_abs", "sz3_rel", "fpzip_lossless"],
+    "Dstar": ["dst", "dst_outer_zstd", "dct", "dct_outer_zstd", "affine", "affine_outer_zstd", "constant_near_constant", "constant_near_constant_outer_zstd", "piecewise_linear", "piecewise_linear_outer_zstd", "dense_shuffle_zstd", "dense_shuffle_zstd_outer_zstd", "lossless_zstd", "lossless_zstd_outer_zstd", "zfp_fixed_accuracy", "sz3_abs", "sz3_rel", "fpzip_lossless", "sparse_curvature", "sparse_curvature_outer_zstd"],
+    "native_frame_wrapped_whole": true,
+    "native_m2b2_frame_bytes": 44,
+    "complete_selector_bytes": "13-byte selector envelope plus complete selected M3b stream or complete 44-byte M2b2 native frame and payload.",
+    "tie_break": "minimum complete envelope bytes; then lower global mode ID; then lexicographically lower SHA-256 of inner payload.",
+    "selector_type": "exhaustive oracle-like upper opportunity over all measured passing candidates; not a learned or deployment-ready selector",
+    "mandatory_candidate_failure": "A missing/failed mandatory method or object makes run completeness fail; do not silently remove it from the C*/D* comparison."
+  },
+  "proposed_decision_rule": {
+    "S0": "sum C* complete serialized bytes within each source system",
+    "S1": "sum D* complete serialized bytes within each source system",
+    "must_pass_all_objects_and_methods_primary_gate": true,
+    "minimum_reduction_each_source": 0.05,
+    "minimum_strict_curvature_wins_fraction_each_source": 0.25,
+    "minimum_wins_uci_791": 28,
+    "minimum_wins_uci_447": 16,
+    "failure": "close sparse-curvature compression branch; no tuning on these inputs, source substitution, or secondary-only rescue",
+    "status": "proposed new author-set threshold; requires user and reviewer agreement before freeze"
+  },
+  "custody_and_acquisition_policy": {
+    "acquisition_now": false,
+    "metadata_urls_only": ["https://archive.ics.uci.edu/dataset/791/metropt+3+dataset", "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems"],
+    "doi_metadata_resolution_now": false,
+    "exact_data_download_urls": "PENDING verbatim copy from independently reviewed official catalog metadata; no inferred static-public URI.",
+    "candidate_official_host": "archive.ics.uci.edu is only a host candidate from supplied metadata URLs; exact archive URL/host must be reviewed and frozen.",
+    "https_only": true,
+    "redirects": "proposed maximum 3 redirects, HTTPS and same explicitly reviewed allowlisted host only; any cross-host redirect blocks.",
+    "compressed_archive_cap_bytes": 2147483648,
+    "uncompressed_total_cap_bytes": 2147483648,
+    "archive_member_cap": 32,
+    "safe_extraction": "exact reviewed member allowlist; reject path traversal, absolute/drive paths, symlinks, directories as payloads, excess members/bytes; verify each member size and SHA-256; extract only into a new D: staging directory.",
+    "source_receipt": "record exact user-approved URL, redirect chain, UTC time, archive byte count/SHA-256, member list/byte counts/SHA-256, license citation, parser and coordinate hashes; no partial results are promoted.",
+    "staging_and_result_promotion": "separate data staging and run directories on D:; per-object checkpoints marked incomplete; publish final result directory only after every required object/method/gate and stream verification passes; retain failed staging evidence.",
+    "current_freeze_receipt_created": false
+  },
+  "resource_caps_proposed_not_measured": {
+    "concurrent_objects": 1,
+    "parallel_codec_jobs": 1,
+    "threads": 1,
+    "maximum_object_samples": 6000,
+    "maximum_persistent_result_bytes": 536870912,
+    "maximum_total_run_seconds": 43200,
+    "memory_cap": "Not enforced/benchmarked in preflight; set an OS Job Object or equivalent after reviewer approval before actual evaluation.",
+    "cloud": false
+  },
+  "expected_output_contract": {
+    "case_rows": 7744,
+    "derivation": "176 objects * 2 criteria * (20 required candidate method rows + C* selected row + D* selected row)",
+    "primary_case_fields": ["source_id", "channel", "object_index", "selected_coordinate_start", "selected_coordinate_end_exclusive", "samples", "input_sha256", "criterion", "tau", "method", "mode_id", "candidate_status", "complete_bytes", "bits_per_original_value", "relative_l2", "range_normalized_max", "max_abs_error", "MAE", "encode_seconds", "decode_seconds", "search_seconds", "search_candidates", "fallback_count", "decoded_sha256", "stream_sha256", "stream_path", "error"],
+    "source_summary": "complete per-source and per-channel byte totals; C*/D* paired wins/ties/losses; S0, S1 and exact savings; no unweighted mean compression ratio.",
+    "selected_streams_and_verification": "retain C*/D* streams and independent envelope/native/classical decoder evidence; retain all method case records and failures.",
+    "no_partial_success_promotion": true
+  },
+  "resource_and_publication_restrictions": {
+    "dataset_access": false,
+    "historical_final_holdouts": false,
+    "prior_uci_374_275_492": false,
+    "internet_requests": false,
+    "cloud_provisioning": false,
+    "github_changes": false,
+    "publication": false,
+    "p10_preregistered_or_frozen": false
+  }
+}

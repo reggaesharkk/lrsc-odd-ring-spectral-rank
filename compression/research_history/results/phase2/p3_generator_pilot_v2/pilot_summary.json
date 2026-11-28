@@ -1,0 +1,306 @@
+{
+  "status": "EXPLORATORY_NOT_LOCKED",
+  "development_seeds": 8,
+  "thresholds": [
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.12
+  ],
+  "steps": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "final_test_windows_generated": 0,
+  "frozen_generator_consistency_checked": true,
+  "source_sha256": "f401f1d507352cb80045f45121c9231aefdad678d341f2ffd17f783e535bd13a",
+  "frozen_generator_sha256": "a3397b3b7221ee3e9d2b85d2463009dcf7ab27d0caf507ea9c73566f6e6b459a",
+  "results": [
+    {
+      "threshold": 0.04,
+      "step": 2,
+      "mean_active_edges": 81.5,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 93,
+      "mean_trajectory_separation": 0.001356075037090077
+    },
+    {
+      "threshold": 0.04,
+      "step": 4,
+      "mean_active_edges": 77.125,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 92,
+      "mean_trajectory_separation": 0.0023353839028576366
+    },
+    {
+      "threshold": 0.04,
+      "step": 8,
+      "mean_active_edges": 57.625,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 86,
+      "mean_trajectory_separation": 0.004729311074180402
+    },
+    {
+      "threshold": 0.04,
+      "step": 16,
+      "mean_active_edges": 50.125,
+      "seeds_with_active_gate": 6,
+      "maximum_active_edges": 85,
+      "mean_trajectory_separation": 0.007305544542385899
+    },
+    {
+      "threshold": 0.04,
+      "step": 32,
+      "mean_active_edges": 25.75,
+      "seeds_with_active_gate": 3,
+      "maximum_active_edges": 86,
+      "mean_trajectory_separation": 0.012423064956485071
+    },
+    {
+      "threshold": 0.04,
+      "step": 48,
+      "mean_active_edges": 23.875,
+      "seeds_with_active_gate": 3,
+      "maximum_active_edges": 65,
+      "mean_trajectory_separation": 0.014946841136892047
+    },
+    {
+      "threshold": 0.04,
+      "step": 64,
+      "mean_active_edges": 20.625,
+      "seeds_with_active_gate": 3,
+      "maximum_active_edges": 63,
+      "mean_trajectory_separation": 0.015736954176715934
+    },
+    {
+      "threshold": 0.06,
+      "step": 2,
+      "mean_active_edges": 71.75,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 92,
+      "mean_trajectory_separation": 0.0027003339662713777
+    },
+    {
+      "threshold": 0.06,
+      "step": 4,
+      "mean_active_edges": 65.125,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 84,
+      "mean_trajectory_separation": 0.004586412362945257
+    },
+    {
+      "threshold": 0.06,
+      "step": 8,
+      "mean_active_edges": 46.125,
+      "seeds_with_active_gate": 7,
+      "maximum_active_edges": 79,
+      "mean_trajectory_separation": 0.008583422698425248
+    },
+    {
+      "threshold": 0.06,
+      "step": 16,
+      "mean_active_edges": 31.75,
+      "seeds_with_active_gate": 6,
+      "maximum_active_edges": 74,
+      "mean_trajectory_separation": 0.011956278568731282
+    },
+    {
+      "threshold": 0.06,
+      "step": 32,
+      "mean_active_edges": 8.875,
+      "seeds_with_active_gate": 2,
+      "maximum_active_edges": 59,
+      "mean_trajectory_separation": 0.019815043569030896
+    },
+    {
+      "threshold": 0.06,
+      "step": 48,
+      "mean_active_edges": 3.75,
+      "seeds_with_active_gate": 2,
+      "maximum_active_edges": 27,
+      "mean_trajectory_separation": 0.023175400677497043
+    },
+    {
+      "threshold": 0.06,
+      "step": 64,
+      "mean_active_edges": 0.5,
+      "seeds_with_active_gate": 2,
+      "maximum_active_edges": 2,
+      "mean_trajectory_separation": 0.025969719172862962
+    },
+    {
+      "threshold": 0.08,
+      "step": 2,
+      "mean_active_edges": 62.75,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 84,
+      "mean_trajectory_separation": 0.003851980189014111
+    },
+    {
+      "threshold": 0.08,
+      "step": 4,
+      "mean_active_edges": 52.75,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 83,
+      "mean_trajectory_separation": 0.006854488745751779
+    },
+    {
+      "threshold": 0.08,
+      "step": 8,
+      "mean_active_edges": 34.625,
+      "seeds_with_active_gate": 5,
+      "maximum_active_edges": 70,
+      "mean_trajectory_separation": 0.012525910728658813
+    },
+    {
+      "threshold": 0.08,
+      "step": 16,
+      "mean_active_edges": 11.0,
+      "seeds_with_active_gate": 5,
+      "maximum_active_edges": 65,
+      "mean_trajectory_separation": 0.017245798579163606
+    },
+    {
+      "threshold": 0.08,
+      "step": 32,
+      "mean_active_edges": 3.25,
+      "seeds_with_active_gate": 1,
+      "maximum_active_edges": 26,
+      "mean_trajectory_separation": 0.027565289349119677
+    },
+    {
+      "threshold": 0.08,
+      "step": 48,
+      "mean_active_edges": 0.125,
+      "seeds_with_active_gate": 1,
+      "maximum_active_edges": 1,
+      "mean_trajectory_separation": 0.03173011182779086
+    },
+    {
+      "threshold": 0.08,
+      "step": 64,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.03456227239607601
+    },
+    {
+      "threshold": 0.1,
+      "step": 2,
+      "mean_active_edges": 55.625,
+      "seeds_with_active_gate": 8,
+      "maximum_active_edges": 79,
+      "mean_trajectory_separation": 0.005134932725165886
+    },
+    {
+      "threshold": 0.1,
+      "step": 4,
+      "mean_active_edges": 43.0,
+      "seeds_with_active_gate": 6,
+      "maximum_active_edges": 75,
+      "mean_trajectory_separation": 0.009317455097668001
+    },
+    {
+      "threshold": 0.1,
+      "step": 8,
+      "mean_active_edges": 31.0,
+      "seeds_with_active_gate": 4,
+      "maximum_active_edges": 64,
+      "mean_trajectory_separation": 0.0168425095002238
+    },
+    {
+      "threshold": 0.1,
+      "step": 16,
+      "mean_active_edges": 4.625,
+      "seeds_with_active_gate": 3,
+      "maximum_active_edges": 34,
+      "mean_trajectory_separation": 0.023630393968818657
+    },
+    {
+      "threshold": 0.1,
+      "step": 32,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.035382447342238464
+    },
+    {
+      "threshold": 0.1,
+      "step": 48,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.03932779660829795
+    },
+    {
+      "threshold": 0.1,
+      "step": 64,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.0415017312046727
+    },
+    {
+      "threshold": 0.12,
+      "step": 2,
+      "mean_active_edges": 51.75,
+      "seeds_with_active_gate": 6,
+      "maximum_active_edges": 76,
+      "mean_trajectory_separation": 0.006429452632039669
+    },
+    {
+      "threshold": 0.12,
+      "step": 4,
+      "mean_active_edges": 33.75,
+      "seeds_with_active_gate": 6,
+      "maximum_active_edges": 73,
+      "mean_trajectory_separation": 0.011645392877693204
+    },
+    {
+      "threshold": 0.12,
+      "step": 8,
+      "mean_active_edges": 24.375,
+      "seeds_with_active_gate": 4,
+      "maximum_active_edges": 60,
+      "mean_trajectory_separation": 0.020662804504084212
+    },
+    {
+      "threshold": 0.12,
+      "step": 16,
+      "mean_active_edges": 0.25,
+      "seeds_with_active_gate": 1,
+      "maximum_active_edges": 2,
+      "mean_trajectory_separation": 0.030984954099105285
+    },
+    {
+      "threshold": 0.12,
+      "step": 32,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.04305658352336174
+    },
+    {
+      "threshold": 0.12,
+      "step": 48,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.04613465309662469
+    },
+    {
+      "threshold": 0.12,
+      "step": 64,
+      "mean_active_edges": 0.0,
+      "seeds_with_active_gate": 0,
+      "maximum_active_edges": 0,
+      "mean_trajectory_separation": 0.047576728206846636
+    }
+  ]
+}

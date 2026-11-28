@@ -1,0 +1,7 @@
+LRSC I3-P5 new spectral-mask mechanism prototype
+2026-11-23
+Unittest suite: 15/15 passed locally under Python/NumPy in isolated analysis workspace.
+End-to-end runner smoke: 96/96 wholly synthetic, separately generated toy development vectors; source-index SHA256 preflight passed; 286 stored candidate records; no real study-performance inference.
+Original user's frozen files: never modified.
+Real-development LRSC-on versus controls: NOT RUN at package creation.
+Prospective scientific data: NOT ACQUIRED. Historical final holdouts: NOT ACCESSED.

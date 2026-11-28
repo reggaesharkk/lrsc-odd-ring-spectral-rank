@@ -1,0 +1,30 @@
+test_01_exact_three_sources (test_p2y.TestP2Y.test_01_exact_three_sources) ... ok
+test_02_fully_accounted_slots (test_p2y.TestP2Y.test_02_fully_accounted_slots) ... ok
+test_03_excluded_fixed_position (test_p2y.TestP2Y.test_03_excluded_fixed_position) ... ok
+test_04_valid_count (test_p2y.TestP2Y.test_04_valid_count) ... ok
+test_05_excluded_count (test_p2y.TestP2Y.test_05_excluded_count) ... ok
+test_06_seven_methods_per_valid_slot (test_p2y.TestP2Y.test_06_seven_methods_per_valid_slot) ... ok
+test_07_stream_count (test_p2y.TestP2Y.test_07_stream_count) ... ok
+test_08_corruptions_rejected (test_p2y.TestP2Y.test_08_corruptions_rejected) ... ok
+test_09_zero_vector_preserved (test_p2y.TestP2Y.test_09_zero_vector_preserved) ... ok
+test_10_no_reassigned_slot (test_p2y.TestP2Y.test_10_no_reassigned_slot) ... ok
+test_11_all_encoded_hashes (test_p2y.TestP2Y.test_11_all_encoded_hashes) ... ok
+test_12_byte_totals_reconcile (test_p2y.TestP2Y.test_12_byte_totals_reconcile) ... ok
+test_13_paired_savings_reconcile (test_p2y.TestP2Y.test_13_paired_savings_reconcile) ... ok
+test_14_duplicate_source_rejected (test_p2y.TestP2Y.test_14_duplicate_source_rejected) ... ok
+test_15_reordered_sources_rejected (test_p2y.TestP2Y.test_15_reordered_sources_rejected) ... ok
+test_16_bad_source_blob_rejected (test_p2y.TestP2Y.test_16_bad_source_blob_rejected) ... ok
+test_17_missing_methods_rejected (test_p2y.TestP2Y.test_17_missing_methods_rejected) ... ok
+test_18_wrong_decoder_rejected (test_p2y.TestP2Y.test_18_wrong_decoder_rejected) ... ok
+test_19_undetected_corruption_rejected (test_p2y.TestP2Y.test_19_undetected_corruption_rejected) ... ok
+test_20_declared_error_mismatch_rejected (test_p2y.TestP2Y.test_20_declared_error_mismatch_rejected) ... ok
+test_21_injected_derived_vector_wrong_shape (test_p2y.TestP2Y.test_21_injected_derived_vector_wrong_shape) ... ok
+test_22_no_original_data_or_holdout_access (test_p2y.TestP2Y.test_22_no_original_data_or_holdout_access) ... ok
+test_23_one_slot_is_not_slid (test_p2y.TestP2Y.test_23_one_slot_is_not_slid) ... ok
+test_24_mock_zip_metro_gzip (test_p2y.TestP2Y.test_24_mock_zip_metro_gzip) ... ok
+test_25_no_excluded_encoded (test_p2y.TestP2Y.test_25_no_excluded_encoded) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.061s
+
+OK

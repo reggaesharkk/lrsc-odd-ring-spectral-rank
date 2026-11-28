@@ -1,0 +1,37 @@
+{
+  "candidate_source_frozen": false,
+  "max_recorded_relative_l2": 0.0004901638698996472,
+  "mode_counts": {
+    "P2B:dense_fp16_zlib": 25,
+    "P2C:index": 117
+  },
+  "new_holdouts_evaluated": 0,
+  "package_hashes_checked": 160,
+  "production_approved": false,
+  "readiness_gaps": [
+    "This is a development-data replay, not a new prospective or blind evaluation.",
+    "The codec targets exactly 99 finite FP64 samples of a derived periodic-Laplacian output, not the source measurements or arbitrary files.",
+    "L3C1 and P2B1 version 1 are the only supported binary formats; compatibility beyond these versions is not promised.",
+    "CRC32 detects accidental corruption but does not provide authentication or protect against intentional forgery.",
+    "The CLI requires NumPy even to read/write .npy for decode, although importing the decoder itself uses only the standard library.",
+    "The CLI loads the .npy input before validating its shape; a future untrusted-input release should enforce bounded input-file sizes and resource limits.",
+    "Platform and dependency support ranges, installer/wheel metadata, and independent adversarial/fuzz review are not yet completed.",
+    "A prospective generic sparsity-matched comparison is still needed; no LRSC-specific superiority is established.",
+    "Both reserved final holdouts must remain unopened until the candidate and evaluation protocol are frozen."
+  ],
+  "scope": "Read-only historical P2M Windows/Ubuntu evidence and portable package inspection",
+  "source_sha256": {
+    "contract": "9819c732b71fc67c484e228e325d7a1e662d03c685e5cd765c91ad059d22ceeb",
+    "decoder": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+    "encoder": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+    "metric": "c406bd6dc49495dc4937955ab6e1cad0944a97186b3e1d635f8e72b0155f6aad"
+  },
+  "status": "P2N_RELEASE_READINESS_PREFLIGHT_VERIFIED_NOT_FROZEN",
+  "stream_pairs": 142,
+  "tolerance": 0.001,
+  "ubuntu_evidence_hashes_checked": 146,
+  "win_ubuntu_case_csv_byte_equal": true,
+  "win_ubuntu_encoded_streams_byte_equal": true,
+  "windows_evidence_hashes_checked": 153,
+  "windows_ubuntu_encoded_bytes": 12251
+}

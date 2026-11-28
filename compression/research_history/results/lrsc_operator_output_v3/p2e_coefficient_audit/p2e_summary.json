@@ -1,0 +1,37 @@
+{
+  "status": "V3_P2E_VALUE_DIAGNOSTIC_NOT_CODEC",
+  "development_cases": 64,
+  "final_cases_evaluated": 0,
+  "permutations_per_case": 128,
+  "source_sha256": "d11644e2c1989c235dcdb9cd95c2d43891a253d0495cb51f41ca452cdf37384e",
+  "p2c_cases_sha256": "30fd11906d9cfcaa811cba721f06b35ef190c3b704b99ad4a46a192e4943133f",
+  "families": {
+    "lrsc_sparse": {
+      "cases": 32,
+      "support_values": 549,
+      "runs": 160,
+      "within_run_pairs": 389,
+      "actual_bits_per_pair": 6.652956298200514,
+      "shuffled_bits_per_pair": 6.144240038560412,
+      "potential_xor_zlib_payload_wins": 0,
+      "optimistic_payload_savings_bytes": 0
+    },
+    "generic_sparse": {
+      "cases": 32,
+      "support_values": 549,
+      "runs": 433,
+      "within_run_pairs": 116,
+      "actual_bits_per_pair": 6.232758620689655,
+      "shuffled_bits_per_pair": 6.1354391163793105,
+      "potential_xor_zlib_payload_wins": 0,
+      "optimistic_payload_savings_bytes": 0
+    }
+  },
+  "limitations": [
+    "No new P2E bitstream or standalone decoder",
+    "XOR+zlib sizes are optimistic payload estimates",
+    "No additional mode-selection or dispatch cost",
+    "Coefficient shuffling is a matched-order null, not an independent signal-generation experiment",
+    "LRSC specificity cannot be concluded from this test"
+  ]
+}

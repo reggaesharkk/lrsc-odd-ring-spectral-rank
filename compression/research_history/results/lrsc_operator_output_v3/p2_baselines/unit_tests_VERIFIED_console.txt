@@ -1,0 +1,15 @@
+﻿
+test_21_variants_on_zero (test_v3p2b.TestV3P2B.test_21_variants_on_zero) ... ok
+test_crc_rejects_corruption (test_v3p2b.TestV3P2B.test_crc_rejects_corruption) ... ok
+test_missing_magic_rejected (test_v3p2b.TestV3P2B.test_missing_magic_rejected) ... ok
+test_sparse_duplicate_index_rejected (test_v3p2b.TestV3P2B.test_sparse_duplicate_index_rejected) ... ok
+test_sparse_index_range_rejected (test_v3p2b.TestV3P2B.test_sparse_index_range_rejected) ... ok
+test_sparse_missing_payload_rejected (test_v3p2b.TestV3P2B.test_sparse_missing_payload_rejected) ... ok
+test_variants_on_structured_signal (test_v3p2b.TestV3P2B.test_variants_on_structured_signal) ... ok
+test_zlib_trailing_rejected (test_v3p2b.TestV3P2B.test_zlib_trailing_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.340s
+
+OK
+

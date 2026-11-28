@@ -1,0 +1,15 @@
+LRSC ONE-STEP FORMULA AUDIT v0.1
+M=99; k_idx=49; theta=0.08; channels=50
+DFT=normalized forward; product convolution has no extra 1/M
+A_on_locked=0.141456965031
+A_all_finite_sampled_boundary=6.304387193913
+A       N_act f_act(%) rho_all(%) rho_AC(%) epsilon_carrier(%) dom_q closure_channels conv_abs dirichlet_abs
+0.1415     1     1.010  49.993161 84.690538       49.494949495    48 1.697e-16 1.541e-33 1.735e-18
+0.1500    21    21.212  49.993161 84.690538       10.344398333    48 2.791e-16 2.082e-17 2.109e-15
+0.2000    49    49.495  49.993161 84.690538        5.737070390    48 1.615e-16 8.327e-17 4.441e-15
+0.2500    61    61.616  49.993161 84.690538        4.418452106    51 2.227e-16 8.328e-17 6.994e-15
+0.3000    69    69.697  49.993161 84.690538        3.595160802    47 2.307e-16 8.330e-17 6.828e-15
+0.4000    77    77.778  49.993161 84.690538        2.801431821    53 2.019e-16 5.558e-17 5.412e-15
+0.5000    81    81.818  49.993161 84.690538        2.419179692    45 2.381e-16 1.111e-16 4.191e-15
+rho_all_range_pp=2.220e-14
+STATUS=PASS (floating-point verification only; not an interval proof)

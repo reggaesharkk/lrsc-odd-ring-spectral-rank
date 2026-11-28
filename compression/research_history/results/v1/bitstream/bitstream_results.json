@@ -1,0 +1,130 @@
+{
+  "status": "experimental_not_certified",
+  "format": "LRC1",
+  "tolerance": 0.001,
+  "model_parameters_included": true,
+  "checksum": "CRC32, corruption detection only",
+  "scientific_limit": "The fixed target is generatable from its parameters. The 11-channel mixture is a constructed positive control. No general compression superiority is established.",
+  "results": [
+    {
+      "signal": "LRSC_fixed_target",
+      "chosen_mode": "parameter_model",
+      "raw_float64_bytes": 792,
+      "encoded_file_bytes": 30,
+      "observed_relative_l2": 0.0,
+      "sha256": "5d3323475e82fd6cc49fb035880d6512dd27b3129101c5ece624df0446fa77e0",
+      "candidate_measurements": [
+        {
+          "mode": "parameter_model",
+          "actual_file_bytes": 30,
+          "relative_l2_error": 0.0,
+          "passes": true
+        },
+        {
+          "mode": "raw_fp32",
+          "actual_file_bytes": 426,
+          "relative_l2_error": 2.8418483486091405e-08,
+          "passes": true
+        },
+        {
+          "mode": "zlib_fp32",
+          "actual_file_bytes": 362,
+          "relative_l2_error": 2.8418483486091405e-08,
+          "passes": true
+        },
+        {
+          "mode": "raw_fp64",
+          "actual_file_bytes": 822,
+          "relative_l2_error": 0.0,
+          "passes": true
+        },
+        {
+          "mode": "lrsc_channels_fp16",
+          "actual_file_bytes": 59,
+          "relative_l2_error": 0.00045150258787804204,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "signal": "synthetic_channel_mixture",
+      "chosen_mode": "lrsc_channels_fp16",
+      "raw_float64_bytes": 792,
+      "encoded_file_bytes": 59,
+      "observed_relative_l2": 0.0,
+      "sha256": "40a93b6dd6072d6e066e9d3293b4601041d432e51ad81161dd40fdce76f99e81",
+      "candidate_measurements": [
+        {
+          "mode": "parameter_model",
+          "actual_file_bytes": 30,
+          "relative_l2_error": 0.20323760461582732,
+          "passes": false
+        },
+        {
+          "mode": "raw_fp32",
+          "actual_file_bytes": 426,
+          "relative_l2_error": 2.473540938870527e-08,
+          "passes": true
+        },
+        {
+          "mode": "zlib_fp32",
+          "actual_file_bytes": 371,
+          "relative_l2_error": 2.473540938870527e-08,
+          "passes": true
+        },
+        {
+          "mode": "raw_fp64",
+          "actual_file_bytes": 822,
+          "relative_l2_error": 0.0,
+          "passes": true
+        },
+        {
+          "mode": "lrsc_channels_fp16",
+          "actual_file_bytes": 59,
+          "relative_l2_error": 0.0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "signal": "random_control",
+      "chosen_mode": "raw_fp32",
+      "raw_float64_bytes": 792,
+      "encoded_file_bytes": 426,
+      "observed_relative_l2": 2.512552660918392e-08,
+      "sha256": "23f32c3ceb2caeb7ec36d3c29bca86b6709f507f6301d9b2166f0a335b7e0c66",
+      "candidate_measurements": [
+        {
+          "mode": "parameter_model",
+          "actual_file_bytes": 30,
+          "relative_l2_error": 0.998996560360691,
+          "passes": false
+        },
+        {
+          "mode": "raw_fp32",
+          "actual_file_bytes": 426,
+          "relative_l2_error": 2.512552660918392e-08,
+          "passes": true
+        },
+        {
+          "mode": "zlib_fp32",
+          "actual_file_bytes": 437,
+          "relative_l2_error": 2.512552660918392e-08,
+          "passes": true
+        },
+        {
+          "mode": "raw_fp64",
+          "actual_file_bytes": 822,
+          "relative_l2_error": 0.0,
+          "passes": true
+        },
+        {
+          "mode": "lrsc_channels_fp16",
+          "actual_file_bytes": 59,
+          "relative_l2_error": 0.9649346130196,
+          "passes": false
+        }
+      ]
+    }
+  ]
+}

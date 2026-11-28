@@ -1,0 +1,21 @@
+{
+  "archive_sha256": "88ecf4b010189e742100aaf382b69d082c3e7380397a8800043719949539e2a8",
+  "body_bytes": 9909,
+  "content_length_declared": null,
+  "content_type_declared": null,
+  "csv_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+  "declared_url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+  "durable_source_download_certified": false,
+  "excluded_slots": 1,
+  "http_status_simulated": 200,
+  "member_name": "hour.csv",
+  "member_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+  "network_requests": 0,
+  "observed_url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+  "p2ab_new_excluded_slots": 0,
+  "policy_version": "P2AB_DOMAIN_POLICY_DRAFT_v1",
+  "provenance_class": "ARTIFICIAL_INJECTED_BYTES_NOT_UCI_OBSERVATIONS",
+  "server_authenticity_verified": false,
+  "source_id": "bike_hourly_275",
+  "valid_slots": 31
+}

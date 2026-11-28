@@ -1,0 +1,63 @@
+{
+  "status": "V3_P2B_BASELINE_DEVELOPMENT_ONLY",
+  "development_cases": 96,
+  "new_final_cases_evaluated": 0,
+  "historical_final_cases_evaluated": 0,
+  "tolerance": 0.001,
+  "file_format": "P2B1 self-contained v1; 10-byte header, 4-byte CRC32",
+  "baseline_modes_tested": 21,
+  "selector_overhead": "Mode, precision and compressor IDs stored in each file header",
+  "encoder_privileged_input": "No; encoded samples only, audit metadata not passed",
+  "representation": "Generic sparse periodic Laplacian inverse, not LRSC-specific",
+  "zstandard_version": "0.25.0",
+  "numpy_version": "2.5.5",
+  "source_sha256": "fa60a6ad3c3fb45d40724dc659c6cdb296f65b7123a2a952a011a9167be1661e",
+  "decoder_sha256": "286cf20a8b7631dd799abd249661d14b60ab0a062804fdb62cc3a43e5aa6aa0a",
+  "data_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "index_sha256": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+  "overall_nonpreimage_bytes": 13785,
+  "overall_best_bytes": 11038,
+  "overall_additional_preimage_bytes_saved": 2747,
+  "families": {
+    "lrsc_sparse": {
+      "cases": 32,
+      "best_nonpreimage_total_bytes": 2928,
+      "best_overall_total_bytes": 2127,
+      "preimage_strict_wins": 32,
+      "additional_preimage_bytes_saved": 801,
+      "max_relative_l2_error": 0.0008229751801723974,
+      "winner_modes": {
+        "sparse_preimage_fp16_raw": 32
+      }
+    },
+    "generic_sparse": {
+      "cases": 32,
+      "best_nonpreimage_total_bytes": 4073,
+      "best_overall_total_bytes": 2127,
+      "preimage_strict_wins": 32,
+      "additional_preimage_bytes_saved": 1946,
+      "max_relative_l2_error": 0.0003016459515620213,
+      "winner_modes": {
+        "sparse_preimage_fp16_raw": 32
+      }
+    },
+    "lrsc_rough": {
+      "cases": 32,
+      "best_nonpreimage_total_bytes": 6784,
+      "best_overall_total_bytes": 6784,
+      "preimage_strict_wins": 0,
+      "additional_preimage_bytes_saved": 0,
+      "max_relative_l2_error": 0.0002447041775244251,
+      "winner_modes": {
+        "dense_fp16_raw": 32
+      }
+    }
+  },
+  "limitations": [
+    "Development-only; no reserved final data generated or accessed",
+    "All inputs are synthetic periodic 99-sample operator outputs",
+    "Per-window minimum across 21 modes is an adaptive dispatcher baseline",
+    "No standalone LRSC-specific candidate has been frozen",
+    "Seed-level uncertainty and broader natural data remain to be evaluated"
+  ]
+}

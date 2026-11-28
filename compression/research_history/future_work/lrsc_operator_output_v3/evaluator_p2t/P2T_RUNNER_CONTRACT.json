@@ -1,0 +1,23 @@
+{
+  "status": "P2T_EVALUATOR_SOURCE_REHEARSAL_NOT_FINAL_PREREGISTRATION",
+  "scope": "pure offline evaluation core on deterministic synthetic source archive bytes only",
+  "prospective_observations_accessed": false,
+  "reserved_final_holdouts_accessed": false,
+  "source_families": ["appliance_energy_374", "bike_hourly_275", "metro_traffic_492"],
+  "source_slots": 32,
+  "sources": 3,
+  "window_N": 99,
+  "stride": 99,
+  "missing_values": "fixed slot exclusion; preserve denominator, no reallocation or imputation",
+  "transform": "P2R unchanged source hash: 352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "candidate_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "methods": ["p2m_frozen", "raw_fp64", "raw_fp32", "dense_fp16_zlib", "dense_fp16_zstd", "generic_identity_sparse", "generic_support_matched"],
+  "tolerance_relative_l2": 0.001,
+  "primary_endpoint": "sum of paired complete bitstream bytes P2M versus dense_fp16_zlib over eligible fixed slots",
+  "invalid_slots": "report all fixed exclusions; do not replace",
+  "fallback": "count every actual serialized fallback stream",
+  "error": "independently decoded fail-closed stable relative L2",
+  "purpose": "verify reproducibility of evaluator and P2S interface, not authorize external data acquisition",
+  "final_preregistration_frozen": false,
+  "candidate_approved_for_production": false
+}

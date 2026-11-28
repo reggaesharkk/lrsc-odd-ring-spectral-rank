@@ -1,0 +1,46 @@
+{
+  "status": "P2J_ENGINEERING_REPLAY_NOT_FINAL",
+  "cases": 142,
+  "final_holdout_cases_evaluated": 0,
+  "original_measurements_compressed": false,
+  "candidate_frozen": false,
+  "verified_frozen_encoder_sources": [
+    {
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\prospective_p2\\baseline_p2b\\v3p2b_benchmark.py",
+      "sha256": "fa60a6ad3c3fb45d40724dc659c6cdb296f65b7123a2a952a011a9167be1661e"
+    },
+    {
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\prospective_p2\\baseline_p2b\\v3p2b_decoder.py",
+      "sha256": "286cf20a8b7631dd799abd249661d14b60ab0a062804fdb62cc3a43e5aa6aa0a"
+    },
+    {
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\prospective_p2\\candidate_p2c\\p2c_benchmark.py",
+      "sha256": "094ab7147f567e672b1f2b6134d80f609c605105f2dd31b2e8892f482ca97ea7"
+    },
+    {
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\prospective_p2\\candidate_p2c\\p2c_decoder.py",
+      "sha256": "e4daf073bdd4c3b849cf4005645e7c66f5b17a6e9eadcae925c54ec7708fdff9"
+    }
+  ],
+  "p2h_expected_two_mode_bytes": 12251,
+  "replayed_bytes": 12251,
+  "decoder_agreement": 142,
+  "corruption_rejection": 142,
+  "stable_max_relative_l2": 0.0004901638698996472,
+  "mode_counts": {
+    "P2C:index": 117,
+    "P2B:dense_fp16_zlib": 25
+  },
+  "median_encoding_ms": 0.34555,
+  "median_decoding_ms": 0.03155,
+  "p2h_summary_sha256": "d5132f1ecb75469f3e6760df6180d7d1c30f4601fc12b4314e1386c1fce7d6e4",
+  "p2h_cases_sha256": "bd8beca1a6e5dfd6709287a903c7cad9f9abe57099b932055402929c182ec800",
+  "timings_scope": "Single unpinned replay, not P2H comparable benchmarking",
+  "limitations": [
+    "Development re-use, not new blind measurement",
+    "Frozen original P2C encoder retained unmodified",
+    "Encoder validated reconstruction from output y; decoder cannot establish fidelity without y",
+    "No LRSC-specific compression theorem",
+    "Final holdouts not read"
+  ]
+}

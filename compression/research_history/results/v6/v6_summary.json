@@ -1,0 +1,71 @@
+{
+  "status": "exploratory_not_certified",
+  "experiment": "v6_shifted_witness_lrsc_vs_pinned_v5_baselines",
+  "cases": 67,
+  "tolerance": 0.001,
+  "max_omp_atoms": 48,
+  "dictionary_columns": 1089,
+  "dictionary_zero_mean_rank": 98,
+  "bitstream_format": "LSH6 v1: 32-byte header incl. parameters/DC, 4 bytes per atom, 4-byte CRC32",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sha256": {
+    "v1": "9afd073962d9099d77072b20bbbbdb4df65a4dc4aa394c9f68e0e765bf8ca747",
+    "v2": "ef686b62277db2f93770e2d4a49fde59ce7bf443d04b4932da172fba4dbe69af",
+    "v3": "807ed0f00fd1fcac62be9cbf5d59f1c7d7d068757d0e237ea48339e0a42bd10e",
+    "independent_decoder": "9c23ef02fe33fc7c8cf96e989538c793d6b2ca2e5254c81a66841227e38b7d6b",
+    "v5_runner": "a1fdd08123ceda38d98e6b4d567cfe7ebf7ece7c0d5f5fea01c911a9cac926cd"
+  },
+  "v6_source_sha256": "f04635d48a43681342e23363bbfb71d9944d05393b6d34f16bad4166e3d277c6",
+  "independent_v6_decoder_sha256": "852ad47f3a37698bfd0ffe24e5068970beb8feecaf204db4e1b77b06e1618ecd",
+  "baseline_v5_sha256": "09e4fa97e0cf638eb91f383c4044bafd69acd3c9809adb93799f28bb9b82b8b6",
+  "limitations": [
+    "The 67 real-data windows were already used to develop and evaluate earlier codecs; this is not fresh independent held-out data.",
+    "Shifted LRSC atoms form a new engineering dictionary, not an instance covered by the frozen LRSC rank theorem.",
+    "OMP is greedy; an unsuccessful pursuit is not a proof of nonexistence of a more efficient representation.",
+    "Every candidate uses the same relative L2 tolerance, but this is not equal to zfp/SZ3 pointwise error modes.",
+    "The format uses 16-bit coefficients, float32 DC, explicitly included model parameters, 16-bit atom IDs, CRC32.",
+    "The baseline v5 winners are read from the pinned v5 report, not re-encoded by their original algorithms in v6.",
+    "CRC32 catches accidental corruption, not malicious tampering; model coefficients are regenerated from formulas."
+  ],
+  "summary": {
+    "melbourne_temperature": {
+      "windows": 36,
+      "shifted_lrsc_passing": 0,
+      "shifted_lrsc_wins": 0,
+      "winner_counts": {
+        "zlib_FP16": 36
+      },
+      "mean_v5_bytes": 178.83333333333334,
+      "mean_v6_bytes": 178.83333333333334,
+      "bytes_saved": 0,
+      "max_passing_shifted_error": null
+    },
+    "monthly_sunspots": {
+      "windows": 28,
+      "shifted_lrsc_passing": 0,
+      "shifted_lrsc_wins": 0,
+      "winner_counts": {
+        "raw_FP16": 27,
+        "zlib_FP16": 1
+      },
+      "mean_v5_bytes": 208.71428571428572,
+      "mean_v6_bytes": 208.71428571428572,
+      "bytes_saved": 0,
+      "max_passing_shifted_error": null
+    },
+    "daily_birth_counts": {
+      "windows": 3,
+      "shifted_lrsc_passing": 0,
+      "shifted_lrsc_wins": 0,
+      "winner_counts": {
+        "zlib_FP16": 3
+      },
+      "mean_v5_bytes": 136.0,
+      "mean_v6_bytes": 136.0,
+      "bytes_saved": 0,
+      "max_passing_shifted_error": null
+    }
+  }
+}

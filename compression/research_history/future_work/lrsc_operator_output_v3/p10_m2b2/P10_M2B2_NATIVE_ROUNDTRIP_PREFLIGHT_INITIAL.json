@@ -1,0 +1,121 @@
+{
+  "input_name": "affine",
+  "input_sha256": "68f08fab9671d47db5ba236a88afcd5c54bf404a7be314a390ff99b2ad6c948b",
+  "methods": {
+    "fpzip_lossless": {
+      "decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip -d -t double -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_3/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_3/decoded.f64 -1 1025",
+      "decode_seconds": 0.08199034399876837,
+      "decode_stderr": "type=double nx=1025 ny=1 nz=1 nf=1 prec=64\n",
+      "encode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip -t double -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/references/m2a/fixtures/affine.f64 -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_3/native_payload.bin -1 1025 -p 64",
+      "encode_seconds": 0.08372356200015929,
+      "encode_stderr": "outbytes=6326 ratio=1.30\n",
+      "exact_byte_parity": true,
+      "independently_decoded": true,
+      "metrics": {
+        "MAE": 0.0,
+        "max_abs": 0.0,
+        "normalizedLinf": 0.0,
+        "relL2": 0.0
+      },
+      "native_payload_bytes": 6326,
+      "parameter": 0.0,
+      "payload_sha256": "948412d133a0138784d07936d0f3941450ee9afe3123449d43750be69b608a35"
+    },
+    "sz3_abs": {
+      "decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3 -d -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_1/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_1/decoded.f64 -1 1025",
+      "decode_seconds": 0.11962823099929665,
+      "decode_stderr": "",
+      "encode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3 -d -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/references/m2a/fixtures/affine.f64 -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_1/native_payload.bin -1 1025 -M ABS 0.0012800000000000001",
+      "encode_seconds": 0.19708122900010494,
+      "encode_stderr": "",
+      "exact_byte_parity": true,
+      "independently_decoded": true,
+      "metrics": {
+        "MAE": 0.0,
+        "max_abs": 0.0,
+        "normalizedLinf": 0.0,
+        "relL2": 0.0
+      },
+      "native_payload_bytes": 152,
+      "parameter": 0.00128,
+      "payload_sha256": "0a57b5a84623f14c1b5d2ab4e4c888e227af8ed709bf3e445de18317f46afe83"
+    },
+    "sz3_rel": {
+      "decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3 -d -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_2/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_2/decoded.f64 -1 1025",
+      "decode_seconds": 0.15890103499987163,
+      "decode_stderr": "",
+      "encode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3 -d -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/references/m2a/fixtures/affine.f64 -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_2/native_payload.bin -1 1025 -M REL 1.0000000000000001e-05",
+      "encode_seconds": 0.19282978499904857,
+      "encode_stderr": "",
+      "exact_byte_parity": true,
+      "independently_decoded": true,
+      "metrics": {
+        "MAE": 0.0,
+        "max_abs": 0.0,
+        "normalizedLinf": 0.0,
+        "relL2": 0.0
+      },
+      "native_payload_bytes": 152,
+      "parameter": 1e-05,
+      "payload_sha256": "0a57b5a84623f14c1b5d2ab4e4c888e227af8ed709bf3e445de18317f46afe83"
+    },
+    "zfp_fixed_accuracy": {
+      "decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp -h -q -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_0/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_0/decoded.f64",
+      "decode_seconds": 0.0831240549996437,
+      "decode_stderr": "",
+      "encode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp -h -q -d -1 1025 -a 0.0012800000000000001 -i /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/references/m2a/fixtures/affine.f64 -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/preflight_0/native_payload.bin",
+      "encode_seconds": 0.09619049100001575,
+      "encode_stderr": "",
+      "exact_byte_parity": true,
+      "independently_decoded": true,
+      "metrics": {
+        "MAE": 0.0,
+        "max_abs": 0.0,
+        "normalizedLinf": 0.0,
+        "relL2": 0.0
+      },
+      "native_payload_bytes": 1992,
+      "parameter": 0.00128,
+      "payload_sha256": "c03fa979698de98daa595257e9125ef40a9ff9ad6f1c66f1cc2ec6f5358938d8"
+    }
+  },
+  "preflight_status": "PASS",
+  "run_timestamp_utc": "2026-11-24T15:02:29Z",
+  "samples": 1025,
+  "source_audit": {
+    "fixture_hashes": {
+      "affine": "68f08fab9671d47db5ba236a88afcd5c54bf404a7be314a390ff99b2ad6c948b",
+      "chirp": "3fff1c0b48045326a1df55d471ed4346907f4ec2b42258b95b5a18a2c2725ef0",
+      "decimal_sensor": "2349ca0426e7c12805ec943b99b5ea92b0e5b29ccbfea1a1f15aabae363c97aa",
+      "large_offset": "ded6368403cf963e6c472518d9f3c16a829c0f8db10ca467f19b0a2b0e5ed831",
+      "near_zero_blocks": "5c812b34f6f887e9ab24ac4134582b93f8ef0251b751590e6dbde2fe2f996d86",
+      "piecewise_linear": "33ab175b9cbf6311aa077e2b0cce1d78c31b5270893ab93c2f0b1d91a7f5346f",
+      "random_walk": "80d7cfaeb50c7147f2b9adf71e7f3c00159578230f3ea9c7b991315c5b89635c",
+      "rough_noise": "22ab447055df931ad2d861d35893d3a4448e8b7bc237f2c67912c2eeaa77d1c9",
+      "single_spike": "9228278b7081113ce462042d6a2d0c5086f7dec399ddd9c650aea3c0cf2e76c8",
+      "smooth_sine": "1b272bef9642999af5150a65743ab604b931a893e4879c92a8e6d0120e05532c",
+      "steps": "cabea3bcdb5c51281ea77c308535f8357767c7fc387849b8ea3ae30b0fde5b2d",
+      "tail2": "566911b5ae9a7f212426d742c2860ca3b4cdc16a3476bcf4c6dded3c0c9f724f",
+      "zero": "b9e4441d2f07bdabc890d642271683007fca1dbb53b340a661ee479c5a03dd6f"
+    },
+    "fixtures_verified": 13,
+    "historical_m2a_evidence_manifests": {
+      "ubuntu": {
+        "status": "PASS",
+        "verified_entries": 16
+      },
+      "windows": {
+        "status": "PASS",
+        "verified_entries": 16
+      }
+    },
+    "m2a_archive_sha256": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+    "m2a_expected_sha256": "10a5042fe07d2e7eec83ac7e7d126257bcb50dd4efd40f28a0de2fcebfe04380",
+    "m2a_frozen_wire_entries_verified": 2,
+    "m2a_source_manifest_entries_verified": 25,
+    "m2b1_archive_sha256": "3dd9b3b27c420c4b27d3a20e50cf6c2aa67404695520a5b09b7865b96b31b32b",
+    "m2b1_evidence_manifest_entries_verified": 106,
+    "m2b1_expected_sha256": "3dd9b3b27c420c4b27d3a20e50cf6c2aa67404695520a5b09b7865b96b31b32b",
+    "source_manifests_status": "PASS"
+  }
+}

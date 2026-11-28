@@ -1,0 +1,38 @@
+test_01_valid_complete (tests.test_i3_p2_custody.CustodyTests.test_01_valid_complete) ... ok
+test_02_exact_sha (tests.test_i3_p2_custody.CustodyTests.test_02_exact_sha) ... ok
+test_03_multiple_attempts (tests.test_i3_p2_custody.CustodyTests.test_03_multiple_attempts) ... ok
+test_04_reject_overwrite_body (tests.test_i3_p2_custody.CustodyTests.test_04_reject_overwrite_body) ... ok
+test_05_reject_duplicate_attempt_id (tests.test_i3_p2_custody.CustodyTests.test_05_reject_duplicate_attempt_id) ... ok
+test_06_unknown_source (tests.test_i3_p2_custody.CustodyTests.test_06_unknown_source) ... ok
+test_07_invalid_root (tests.test_i3_p2_custody.CustodyTests.test_07_invalid_root) ... ok
+test_08_empty_body (tests.test_i3_p2_custody.CustodyTests.test_08_empty_body) ... ok
+test_09_cap_rejection (tests.test_i3_p2_custody.CustodyTests.test_09_cap_rejection) ... ok
+test_10_bad_type (tests.test_i3_p2_custody.CustodyTests.test_10_bad_type) ... ok
+test_11_record_failure (tests.test_i3_p2_custody.CustodyTests.test_11_record_failure) ... ok
+test_12_prebody_failure_is_journaled (tests.test_i3_p2_custody.CustodyTests.test_12_prebody_failure_is_journaled) ... ok
+test_13_rejected_body_is_journaled (tests.test_i3_p2_custody.CustodyTests.test_13_rejected_body_is_journaled) ... ok
+test_14_valid_injection (tests.test_i3_p2_custody.CustodyTests.test_14_valid_injection) ... ok
+test_15_tamper_body (tests.test_i3_p2_custody.CustodyTests.test_15_tamper_body) ... ok
+test_16_tamper_success_receipt (tests.test_i3_p2_custody.CustodyTests.test_16_tamper_success_receipt) ... ok
+test_17_tamper_start_receipt (tests.test_i3_p2_custody.CustodyTests.test_17_tamper_start_receipt) ... ok
+test_18_json_key_order_is_canonical (tests.test_i3_p2_custody.CustodyTests.test_18_json_key_order_is_canonical) ... ok
+test_19_conflicting_terminal (tests.test_i3_p2_custody.CustodyTests.test_19_conflicting_terminal) ... ok
+test_20_unknown_entry (tests.test_i3_p2_custody.CustodyTests.test_20_unknown_entry) ... ok
+test_21_symlink_member (tests.test_i3_p2_custody.CustodyTests.test_21_symlink_member) ... skipped "Native symlink unavailable: [WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\tmp_53o4w6j\\\\root\\\\attempts\\\\23d243629c644fb1a0065e382e79e5ea\\\\start.json' -> 'C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\tmp_53o4w6j\\\\root\\\\attempts\\\\23d243629c644fb1a0065e382e79e5ea\\\\body.bin'"
+test_22_noncanonical_failure_code (tests.test_i3_p2_custody.CustodyTests.test_22_noncanonical_failure_code) ... ok
+test_23_missing_start (tests.test_i3_p2_custody.CustodyTests.test_23_missing_start) ... ok
+test_24_detect_interruption_after_start (tests.test_i3_p2_custody.CustodyTests.test_24_detect_interruption_after_start) ... ok
+test_25_detect_interruption_during_body (tests.test_i3_p2_custody.CustodyTests.test_25_detect_interruption_during_body) ... ok
+test_26_detect_interruption_after_body_fsync (tests.test_i3_p2_custody.CustodyTests.test_26_detect_interruption_after_body_fsync) ... ok
+test_27_detect_partial_success_receipt (tests.test_i3_p2_custody.CustodyTests.test_27_detect_partial_success_receipt) ... ok
+test_28_subprocess_termination_after_start (tests.test_i3_p2_custody.CustodyTests.test_28_subprocess_termination_after_start) ... ok
+test_29_subprocess_termination_after_body_fsync (tests.test_i3_p2_custody.CustodyTests.test_29_subprocess_termination_after_body_fsync) ... ok
+test_30_subprocess_termination_during_success (tests.test_i3_p2_custody.CustodyTests.test_30_subprocess_termination_during_success) ... ok
+test_31_no_network_api (tests.test_i3_p2_custody.CustodyTests.test_31_no_network_api) ... ok
+test_32_no_auto_promote_orphan (tests.test_i3_p2_custody.CustodyTests.test_32_no_auto_promote_orphan) ... ok
+test_33_immutable_terminal_failure (tests.test_i3_p2_custody.CustodyTests.test_33_immutable_terminal_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.507s
+
+OK (skipped=1)

@@ -1,0 +1,58 @@
+{
+  "acquisition_finished_utc": "2026-11-25T10:31:38+00:00",
+  "acquisition_started_utc": "2026-11-25T10:27:34+00:00",
+  "archive_size_cap_bytes": 2147483648,
+  "authorization_manifest_sha256": "c70476a7549b49215eaf3799ba25cbcae49cb366b716398807c82acd0166643d",
+  "datasets": {
+    "uci_447": {
+      "approved_url_exact_match": true,
+      "archive_bytes": 76601704,
+      "archive_path": "downloads/UCI_447_Hydraulic_Condition_Monitoring.zip",
+      "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+      "citation": "Helwig, N., Pignanelli, E., & Schtze, A. (2015). Condition monitoring of hydraulic systems [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CW21.",
+      "content_length_header": null,
+      "content_type": null,
+      "download_finished_utc": "2026-11-25T10:31:38+00:00",
+      "final_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+      "http_status": 200,
+      "identity": "Condition monitoring of hydraulic systems, UCI dataset 447",
+      "initial_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+      "license": "CC BY 4.0",
+      "redirect_chain": [],
+      "redirect_count": 0,
+      "request_started_utc": "2026-11-25T10:31:10+00:00",
+      "source_id": "uci_447",
+      "status": "DOWNLOADED"
+    },
+    "uci_791": {
+      "approved_url_exact_match": true,
+      "archive_bytes": 218381995,
+      "archive_path": "downloads/UCI_791_MetroPT3.zip",
+      "archive_sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+      "citation": "Davari, N., Veloso, B., Ribeiro, R., & Gama, J. (2021). MetroPT-3 Dataset [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5VW3R.",
+      "content_length_header": null,
+      "content_type": null,
+      "download_finished_utc": "2026-11-25T10:31:10+00:00",
+      "final_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+      "http_status": 200,
+      "identity": "MetroPT-3, UCI dataset 791",
+      "initial_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+      "license": "CC BY 4.0",
+      "redirect_chain": [],
+      "redirect_count": 0,
+      "request_started_utc": "2026-11-25T10:27:34+00:00",
+      "source_id": "uci_791",
+      "status": "DOWNLOADED"
+    }
+  },
+  "last_download_completed_utc": "2026-11-25T10:31:38+00:00",
+  "redirect_policy": {
+    "https_only": true,
+    "maximum_redirects": 3,
+    "same_host": "archive.ics.uci.edu"
+  },
+  "schema": "lrsc.p10-m4.acquisition-receipt.v1",
+  "source_receipt_sha256": "b7d4cde1df63ca7d348fb1d3513468b4af62eda13adb5d41361ef9fcd6650a0f",
+  "status": "ACQUIRED_AND_STRUCTURALLY_VERIFIED",
+  "structural_verification_sha256": "a2f7a2bc48e2eba910614977470acff8320f679d3fd928900b9bdaa6bccba098"
+}

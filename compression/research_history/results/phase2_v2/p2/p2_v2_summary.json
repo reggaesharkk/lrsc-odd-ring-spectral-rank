@@ -1,0 +1,77 @@
+{
+  "status": "V2_P2_DEVELOPMENT_BASELINES",
+  "windows": 96,
+  "final_test_windows_evaluated": 0,
+  "tolerance": 0.001,
+  "modes": [
+    "raw_FP16",
+    "raw_FP32",
+    "zlib_FP16",
+    "zlib_FP32",
+    "sparse_Fourier",
+    "DCT",
+    "Haar_wavelet",
+    "zstd_FP16",
+    "zstd_FP32"
+  ],
+  "mode_pass_counts": {
+    "raw_FP16": 96,
+    "raw_FP32": 96,
+    "zlib_FP16": 96,
+    "zlib_FP32": 96,
+    "sparse_Fourier": 96,
+    "DCT": 96,
+    "Haar_wavelet": 96,
+    "zstd_FP16": 96,
+    "zstd_FP32": 96
+  },
+  "total_baseline_bytes": 18035,
+  "source_hashes": {
+    "development_data": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+    "development_index": "76a934cfa39b0176a17784a59db55a888a57a5dde6689f01d7267eca2e15c1f6",
+    "v2_contract": "04ccd04aa4159884dc0a3677bde38d27b7223512ee4a51de2d42ff343ae96200",
+    "old_encoder": "12ef93182e6a9a11161d884d922b7b440714844fac89c3c956133c0ac81f0edc",
+    "old_decoder": "be7031459f6d49f2e0bcaf688ede7c0b3b793ff6a561d66cec8acbd39ae8a3d9",
+    "extra_encoder": "a219515e60d3111c8dde27eb579f5e870eee0d4056d8aeec4009de2f1ff31fd2",
+    "extra_decoder": "3dfb2a03980a2eaf6dbeefb0b0f4e99110c9ed1d5991e372e70e86d0a3d6be95",
+    "v2_runner": "0564d3330f456ffcaea0a484715459f464c242d54c32363579d6d51a172eba07"
+  },
+  "summary": {
+    "masked_redistribution": {
+      "windows": 32,
+      "winner_counts": {
+        "zstd_FP16": 29,
+        "raw_FP16": 2,
+        "zlib_FP16": 1
+      },
+      "mean_encoded_bytes": 198.59375,
+      "total_encoded_bytes": 6355,
+      "maximum_error": 0.0002484605969650248
+    },
+    "ungated_transport_control": {
+      "windows": 32,
+      "winner_counts": {
+        "zstd_FP16": 16,
+        "sparse_Fourier": 16
+      },
+      "mean_encoded_bytes": 166.1875,
+      "total_encoded_bytes": 5318,
+      "maximum_error": 0.0009931761324615009
+    },
+    "phase_randomized_control": {
+      "windows": 32,
+      "winner_counts": {
+        "zstd_FP16": 32
+      },
+      "mean_encoded_bytes": 198.8125,
+      "total_encoded_bytes": 6362,
+      "maximum_error": 0.00024819019968865636
+    }
+  },
+  "limitations": [
+    "Simulation development data only",
+    "No LRSC candidate tested",
+    "No ZFP or SZ3 comparison",
+    "No reserved final-test samples generated"
+  ]
+}

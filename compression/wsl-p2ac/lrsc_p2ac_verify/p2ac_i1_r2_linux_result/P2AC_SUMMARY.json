@@ -1,0 +1,38 @@
+{
+  "GET_requests": 0,
+  "HEAD_requests": 0,
+  "codec_streams": "665/665",
+  "corruption_rejections": "665/665",
+  "excluded_slots": 1,
+  "fixed_slots": "96/96",
+  "historical_holdouts_accessed": false,
+  "numpy": "2.5.5",
+  "p2q_source_files_verified": 10,
+  "p2y_sha256_replayed": "665/665",
+  "preregistration_frozen": false,
+  "prior_evidence_manifest_verified": {
+    "P2AB": 20,
+    "P2R": 8,
+    "P2T": 9,
+    "P2X": 9,
+    "P2Y": 12
+  },
+  "production_approved": false,
+  "python": "3.12.10",
+  "remaining_blockers": [
+    "Independent scientific signoff on sentinels, units and exact-decimal source domains",
+    "Complete live HTTPS acquisition implementation and security review; disabled in this package",
+    "Independent implementation-level decoder audit and native-library fingerprints",
+    "Fully version-locked prospective protocol and selection/overhead/inference rules",
+    "Explicit authorized first acquisition AFTER protocol freeze"
+  ],
+  "sentinel_policy": "-999 and -99.99 excluded, not independently approved",
+  "source_domains": "exact decimal nonnegative integer, max 2^53 - 1",
+  "source_hashes_verified": 9,
+  "status": "P2AC_I1_R2_COMPLETE_SYNTHETIC_INTEGRATION_NOT_FINAL",
+  "synthetic_captures": "3/3",
+  "tests": "71/71",
+  "valid_slots": 95,
+  "windows_symlink_test": "native when permitted; WinError 1314 uses simulated is_symlink predicate",
+  "zstandard": "0.25.0"
+}

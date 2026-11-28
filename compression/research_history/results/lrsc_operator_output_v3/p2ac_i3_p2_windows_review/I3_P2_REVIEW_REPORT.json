@@ -1,0 +1,41 @@
+{
+  "complete_failed_attempt_journal_certified": false,
+  "demo_counts": {
+    "COMPLETE": 1,
+    "FAILED": 1,
+    "INVALID": 0,
+    "ORPHAN": 1
+  },
+  "demo_is_synthetic": true,
+  "durable_power_loss_certified": false,
+  "historical_holdouts_accessed": false,
+  "identifier": "LRSC_V3_P2AC_I3_P2_OFFLINE_CUSTODY_REVIEW_2026_11_23",
+  "live_transport_integrated": false,
+  "malicious_writer_protection_certified": false,
+  "next_gates": [
+    "Independent review of root ownership, TOCTOU, ACL/reparse and trusted write-once storage",
+    "Independent power-loss and network-event integration review with durable attempt journal",
+    "Numeric/source-domain policy, native decoder closure and matched LRSC-off ablation",
+    "Scientific preregistration, signed source URLs and explicit acquisition authorization"
+  ],
+  "p2_source_files_verified": 9,
+  "preregistration_frozen": false,
+  "prospective_acquisition_authorized": false,
+  "public_network_requests": 0,
+  "release_decision": "NO_GO_FOR_PROSPECTIVE_GET",
+  "scope": "OFFLINE_INJECTED_BYTES_ONLY_NO_NETWORK",
+  "skipped_test_details": [
+    [
+      "test_21_symlink_member (tests.test_i3_p2_custody.CustodyTests.test_21_symlink_member)",
+      "Native symlink unavailable: [WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\tmp_53o4w6j\\\\root\\\\attempts\\\\23d243629c644fb1a0065e382e79e5ea\\\\start.json' -> 'C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\tmp_53o4w6j\\\\root\\\\attempts\\\\23d243629c644fb1a0065e382e79e5ea\\\\body.bin'"
+    ]
+  ],
+  "status": "I3_P2_PROCESS_INTERRUPTION_TESTS_PASSED_NOT_PRODUCTION",
+  "tests_passed": 32,
+  "tests_run": 33,
+  "tests_skipped": 1,
+  "upstream_source_pins_verified": {
+    "p0": 2,
+    "p1": 2
+  }
+}

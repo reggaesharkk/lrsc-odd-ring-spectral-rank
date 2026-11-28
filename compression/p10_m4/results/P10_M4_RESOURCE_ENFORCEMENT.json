@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WINDOWS_JOB_AND_WSL_CGROUP_REQUIRED",
+  "windows_job": {
+    "current_process_in_job": true,
+    "job_limit_flags": 8960,
+    "job_memory_limit_bytes": 2147483648,
+    "job_name": "Local\\LRSC_M4_29600_9472867914544d668eddefc99305a985",
+    "process_memory_limit_bytes": 2147483648,
+    "required_memory_bytes": 2147483648
+  },
+  "wsl_scope": {
+    "enforced_by": "/usr/bin/systemd-run --user --scope",
+    "memory_max_bytes": 1073741824,
+    "memory_swap_max_bytes": 0,
+    "tasks_max": 64
+  }
+}

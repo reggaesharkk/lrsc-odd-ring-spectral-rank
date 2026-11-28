@@ -1,0 +1,35 @@
+{
+  "identifier": "LRSC_V3_P2AC_I2_PREACQUISITION_GATES_DRAFT_NOT_FROZEN",
+  "status": "NO_GO_FOR_PROSPECTIVE_GET",
+  "scope": "Read-only independent Windows/Linux R2 evidence review, source-security review, not live transport",
+  "source_policy": {
+    "datasets": ["appliance_energy_374", "bike_hourly_275", "metro_traffic_492"],
+    "fixed_slots_per_source": 32,
+    "measurements_per_slot": 99,
+    "slot_start_rows": "0,99,...,3069",
+    "target": "Derived 99-element P2R periodic stress-mask operator output y, not original measured x",
+    "sentinels_and_integer_domain": "DRAFT_PENDING_SCIENTIFIC_SIGNOFF",
+    "missingness": "Fixed-slot exclusion, never replace or move window; whole-source invalidity needs finalized rule"
+  },
+  "methods": ["p2m_frozen", "raw_fp64", "raw_fp32", "dense_fp16_zlib", "dense_fp16_zstd", "generic_identity_sparse", "generic_support_matched"],
+  "primary_engineering_comparison": "Paired total complete-stream bytes: P2M frozen versus dense FP16+zlib over eligible fixed slots",
+  "reconstruction_relative_l2_max": 0.001,
+  "research_inference": "UNFROZEN: zero-output effects, nested-window dependence, source strata, confidence/uncertainty method, codec selection overhead",
+  "matched_non_lrsc_operator_ablation": "NOT_IMPLEMENTED; required before LRSC-specific superiority claim",
+  "live_https_implementation": "UNIMPLEMENTED_AND_DISABLED_IN_R2",
+  "archive_immutability": "SYNTHETIC_WRITE_ONCE_REHEARSAL_ONLY_NOT_CRASH_PROVEN",
+  "independent_decoder": "NOT_CERTIFIED",
+  "both_reserved_final_holdouts": "DO_NOT_ACCESS",
+  "network_authorized": false,
+  "final_preregistration_frozen": false,
+  "production_approved": false,
+  "remaining_signoffs": [
+    "Approved exact source URLs and independently reviewed bounded TLS GET contract",
+    "Robust provenance and error-attempt logging with crash recovery and verified immutable publication",
+    "Exact-decimal source-domain and sentinel policy",
+    "Decoder and native dependency provenance, security and scientific review",
+    "Primary and secondary endpoint/uncertainty/selection-overhead protocol",
+    "Versioned signed preregistration",
+    "Explicit first-acquisition authorization"
+  ]
+}

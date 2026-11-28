@@ -1,0 +1,17 @@
+{
+  "scope": "P2 and previously reviewed I3 source identity, NOT live transport approval",
+  "p0": {
+    "relative_package": "p2ac_i3_p0",
+    "files": {
+      "p2ac_i3_transport_candidate.py": "b223b87fd2ab6f356c58bcb37b958457c6d5d3b3f2f668c0b2c31e677007279c",
+      "p2ac_i3_offline_gate.py": "f5cd6f81fe7c447c26853dc4cff469b1d46c9494cc824016f42795ec7e3528d3"
+    }
+  },
+  "p1": {
+    "relative_package": "p2ac_i3_p1",
+    "files": {
+      "i3_p1_gate.py": "01b83dc911f85acf8e4ee77151bb83e6ca620ce845466fd2b2cdf6c76354b35b",
+      "i3_p1_local_tls_fixture.py": "53627fe31c1bc17e7958a6727e047002c6c356d9a5d13931a660f6e3d033dded"
+    }
+  }
+}

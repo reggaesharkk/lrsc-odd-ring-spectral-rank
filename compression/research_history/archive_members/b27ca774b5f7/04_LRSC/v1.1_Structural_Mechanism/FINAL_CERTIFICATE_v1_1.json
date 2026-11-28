@@ -1,0 +1,187 @@
+{
+  "title": "LRSC Structural Mechanism Audit v1.1",
+  "author": "Prince Upadhyay",
+  "affiliation": "Independent Research",
+  "status": "FROZEN AUTHOR RELEASE",
+  "locked_baseline": {
+    "M": 99,
+    "k_idx": 49,
+    "A": 0.5,
+    "theta": 0.08,
+    "channels": 50
+  },
+  "exact_results": {
+    "modular_folding": "For M=2k+1: (2s)k=-s mod M; (2s+1)k=k-s mod M.",
+    "gram_identity": "E^2(z)=((1-z)^T H (1-z))/(1^T H 1)",
+    "reflection_orbits": 41
+  },
+  "door1": {
+    "status": "CLOSED",
+    "method": "60-decimal interval arithmetic directly from locked operator",
+    "unresolved_local_min_branches": 0,
+    "all_required_hat_j_r_nonzero": true,
+    "argmin_r": 31,
+    "minimum_rigorous_lower_bound_abs_hat_j": "0.00020280460537359054",
+    "conclusion": "pre-stencil rank = 41 via reflection upper bound + Chebyshev/Vandermonde lower bound + certified nonvanishing scales"
+  },
+  "door2": {
+    "status": "CLOSED FOR THE LOCKED NUMERICAL OPERATOR WITH RIGOROUS INTERVAL COEFFICIENT ENCLOSURES AND WEAK-DUALITY NODE CERTIFICATES",
+    "tree_method": "custom best-first branch-and-bound; continuous LP relaxations only",
+    "processed_nodes": 21,
+    "terminal_bound_nodes": 11,
+    "threshold_relative_error": "0.001",
+    "all_terminal_nodes_certified": true,
+    "weakest_certified_terminal_relative_lower_bound": "0.0010285136424967765831577779038143871",
+    "terminal_certificates": [
+      {
+        "fixed_z": {
+          "3": 1,
+          "2": 0,
+          "0": 1,
+          "4": 0
+        },
+        "certified_residual_squared_lower_bound": "0.0000005336970158108080023102573519641198",
+        "certified_relative_error_lower_bound": "0.0010285136424967765831577779038143871",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "7": 0,
+          "6": 0
+        },
+        "certified_residual_squared_lower_bound": "0.00000054549592507400745510673711439917493",
+        "certified_relative_error_lower_bound": "0.0010398206185996087875248063939415518",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "7": 1
+        },
+        "certified_residual_squared_lower_bound": "0.00000085920480379240692908305727007462934",
+        "certified_relative_error_lower_bound": "0.0013050015205524202618552881156676092",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 0,
+          "4": 0,
+          "5": 0,
+          "7": 0,
+          "6": 1
+        },
+        "certified_residual_squared_lower_bound": "0.00000098115893674932665797527551891933263",
+        "certified_relative_error_lower_bound": "0.001394544417246198098114571851189471",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 0,
+          "4": 1
+        },
+        "certified_residual_squared_lower_bound": "0.0000010015639117685643161694380223136732",
+        "certified_relative_error_lower_bound": "0.0014089708343066216554964943509514967",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 0,
+          "4": 0,
+          "5": 1
+        },
+        "certified_residual_squared_lower_bound": "0.0000010152108606320612835607404678829584",
+        "certified_relative_error_lower_bound": "0.0014185374212207880103918517308415523",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 1,
+          "2": 1
+        },
+        "certified_residual_squared_lower_bound": "0.0000010748391936481052722733291783393752",
+        "certified_relative_error_lower_bound": "0.0014596018887670664486445522187730912",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 1,
+          "2": 1
+        },
+        "certified_residual_squared_lower_bound": "0.0000011252688518557359229708956681658521",
+        "certified_relative_error_lower_bound": "0.0014934504504633414596950705585877744",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 1,
+          "2": 0,
+          "0": 1,
+          "4": 1
+        },
+        "certified_residual_squared_lower_bound": "0.0000015852753674636678200851971010372327",
+        "certified_relative_error_lower_bound": "0.001772617470073177947429504186528433",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 1,
+          "2": 0,
+          "0": 0
+        },
+        "certified_residual_squared_lower_bound": "0.00015291637431712303554660995459179043",
+        "certified_relative_error_lower_bound": "0.01740963498097547974415228286358153",
+        "exceeds_0_001": true
+      },
+      {
+        "fixed_z": {
+          "3": 0,
+          "0": 0
+        },
+        "certified_residual_squared_lower_bound": "0.00015770342564248372623054397752043154",
+        "certified_relative_error_lower_bound": "0.0176800395853390090490305184803129",
+        "exceeds_0_001": true
+      }
+    ],
+    "scope_note": "The interval Gram matrix is reconstructed directly from the locked trigonometric operator. Decimal LP dual multipliers are used only as explicit feasible weak-duality witnesses; outward interval evaluation supplies the lower bounds."
+  },
+  "compression": {
+    "global_K_le_10_direct_optimum_error": "0.0010398206190990441",
+    "K11_witness": [
+      0,
+      1,
+      3,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "K11_direct_error": "0.00096236912766441347",
+    "conclusion": "K_0.001 = 11 for the locked benchmark"
+  },
+  "claim_firewall": [
+    "No 3-6-9 interpretation.",
+    "No claim that K=11 is universal across odd rings.",
+    "No claim that rank 41 is a universal physical dimension.",
+    "The theorem/certificate is scoped to the locked LRSC single-step benchmark."
+  ]
+}

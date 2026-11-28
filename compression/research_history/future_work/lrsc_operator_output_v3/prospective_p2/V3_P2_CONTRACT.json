@@ -1,0 +1,22 @@
+﻿{
+  "protocol": "LRSC_OPERATOR_OUTPUT_V3_P2",
+  "status": "DEVELOPMENT_DESIGN",
+  "sample_count": 99,
+  "stress_threshold": 0.08,
+  "families": [
+    "lrsc_sparse",
+    "generic_sparse",
+    "lrsc_rough"
+  ],
+  "replicates_per_seed": 4,
+  "development_seeds": [
+    330000, 330001, 330002, 330003,
+    330004, 330005, 330006, 330007
+  ],
+  "reserved_final_seed_start": 930000,
+  "reserved_final_seed_count": 20,
+  "development_outputs": 96,
+  "final_outputs": 240,
+  "relative_l2_tolerance": 0.001,
+  "generate_final_now": false
+}

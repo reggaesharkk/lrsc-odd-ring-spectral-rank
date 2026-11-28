@@ -1,0 +1,14 @@
+{
+  "status": "P2L_REPRODUCIBILITY_SNAPSHOT_VERIFIED",
+  "historical_evidence_files_verified": 155,
+  "source_files_in_bundle": 15,
+  "binary_streams_verified": 142,
+  "binary_bytes": 12251,
+  "cross_platform_matching_fp64": 142,
+  "manifest_entries": 171,
+  "snapshot_zip": "D:\\2111\\results\\lrsc_operator_output_v3\\p2l_reproducibility_snapshot\\P2L_SOURCE_AND_VECTOR_SNAPSHOT.zip",
+  "snapshot_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+  "holdouts_evaluated": 0,
+  "candidate_approved_for_production": false,
+  "note": "Read-only snapshot of previously explored evidence; does not establish LRSC-specific compression gains."
+}

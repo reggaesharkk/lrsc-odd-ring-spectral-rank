@@ -1,0 +1,29 @@
+{
+  "status": "V3_P1_HISTORICAL_BITSTREAM_PILOT_NOT_PROSPECTIVE",
+  "historical_cases": 96,
+  "nonzero_outputs": 12,
+  "zero_outputs": 84,
+  "new_final_test_cases": 0,
+  "tolerance": 0.001,
+  "source_blind_preimage": true,
+  "actual_full_bitstreams": true,
+  "independent_decoder": "v3p1_decoder.py",
+  "nonzero_direct_total_bytes": 642,
+  "nonzero_with_preimage_total_bytes": 348,
+  "nonzero_additional_preimage_savings_bytes": 294,
+  "nonzero_preimage_strict_wins": 12,
+  "zero_total_bytes": 1092,
+  "nonzero_winner_counts": {
+    "sparse_preimage": 12
+  },
+  "historical_data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "p0_cases_sha256": "283cf1c4506135075699bffbb47165058653ee0637b8133a6c3591c97198cec2",
+  "encoder_runner_sha256": "f95ca0396757aae49bda061dc713c38253dce79b96bddcb8bee1634356d50554",
+  "decoder_sha256": "2e26254a333ab5c934e022bc48bf08c62f37deb93408a8b45188a5f102ce05aa",
+  "limitations": [
+    "Only 12 nonzero historical cases; these are not independent validation data",
+    "No prospective nondegenerate data or final evaluation",
+    "Sparse preimage coding is a generic Laplacian representation, not LRSC-exclusive",
+    "99-sample fixed public size; codec codebook implementation not charged as deployment cost"
+  ]
+}

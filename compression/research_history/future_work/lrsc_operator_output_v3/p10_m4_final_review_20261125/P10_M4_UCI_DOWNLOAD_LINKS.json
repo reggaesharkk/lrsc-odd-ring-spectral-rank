@@ -1,0 +1,31 @@
+{
+  "inspection_utc": "2026-11-25T09:16:47.6396580Z",
+  "method": "HTTP GET of official metadata pages only; parse Download anchor href; no archive request or follow",
+  "status": "PASS_METADATA_LINKS_IDENTIFIED",
+  "datasets": [
+    {
+      "dataset_id": 791,
+      "metadata_page_url": "https://archive.ics.uci.edu/dataset/791/metropt%203%20dataset",
+      "metadata_http_status": 200,
+      "download_link": {
+        "label": "Download   (208.3 MB)",
+        "href": "/static/public/791/metropt+3+dataset.zip",
+        "absolute_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip"
+      },
+      "archive_requested": false,
+      "redirect_chain_verified": false
+    },
+    {
+      "dataset_id": 447,
+      "metadata_page_url": "https://archive.ics.uci.edu/dataset/447/condition%20monitoring%20of%20hydraulic%20systems",
+      "metadata_http_status": 200,
+      "download_link": {
+        "label": "Download   (73.1 MB)",
+        "href": "/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+        "absolute_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip"
+      },
+      "archive_requested": false,
+      "redirect_chain_verified": false
+    }
+  ]
+}

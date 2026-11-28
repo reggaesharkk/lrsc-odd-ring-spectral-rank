@@ -18,7 +18,7 @@ The stage names below identify the local experiment directories. Linked director
 | p10_m0_v02 | [Implementation](p10_m0_v02/) |
 | p10_m1 | [Implementation](p10_m1/) |
 | p10_m2a | [Implementation](p10_m2a/) |
-| p10_m2b2 | [Implementation](p10_m2b2/) |
+| p10_m2b2 | [Implementation](p10_m2b2/) · [Native baseline summary and frozen M2a/M2b1 comparison](research_history/future_work/lrsc_operator_output_v3/p10_m2b2/P10_M2B2_SUMMARY.json) · [Threshold winners outside the 50-comparison grid](HISTORICAL_DEVELOPMENT_WINS.md) |
 | p10_m3b | [Implementation](p10_m3b/) |
 | p10_m3b_real_regime | [Implementation](p10_m3b_real_regime/) |
 | p10_m4_final_review_20261125 | [Research history](../research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) |
@@ -42,6 +42,7 @@ The stage names below identify the local experiment directories. Linked director
 | p2ac_l0 | [Research history](../research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) |
 | p7_support_predictor | [Implementation](p7_support_predictor/) |
 | p8_archived_repacker | [Implementation](p8_archived_repacker/) |
+| Ubuntu WSL P2AC and P0–P8 | [Linux source, result tables, and cross-platform evidence](wsl-p2ac/README.md) |
 | policy_p2z | [Implementation](policy_p2z/) |
 | portable_p2m | [Implementation](portable_p2m/) |
 | preacquisition_p2r | [Research history](../research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) |
@@ -55,3 +56,9 @@ The stage names below identify the local experiment directories. Linked director
 | transport_p2ab | [Research history](../research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) |
 | transport_p2v | [Research history](../research/LRSC_UNIFIED_TECHNICAL_REPORT_THROUGH_M4_2026-11-25.md) |
 | verification_p2g | [Implementation](verification_p2g/) |
+
+## Consolidated historical records
+
+The [reviewed research-history archive](research_history/README.md) preserves unique, publication-cleared source, derivations, protocols, benchmark tables, logs and reproducibility artifacts from the Windows, Downloads, D: master and Ubuntu WSL inventories. The local master carries the row-level disposition and checksum mappings, including individually reviewed ZIP members. Original telemetry, real-measurement-derived payloads, holdouts, private material and vendor build products remain local.
+
+Additional development outcomes outside the highlighted comparison grid are summarized in [HISTORICAL_DEVELOPMENT_WINS.md](HISTORICAL_DEVELOPMENT_WINS.md). The four highlighted examples and the 50-comparison CSV remain unchanged.

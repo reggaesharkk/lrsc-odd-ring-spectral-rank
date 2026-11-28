@@ -1,0 +1,8 @@
+﻿{
+    "PilotPath":  "D:\\2111\\results\\phase2\\p3_generator_pilot_v2\\pilot_summary.json",
+    "PilotSHA256":  "E6294462CAFC198550D8B40585886B77173B18D58C912302D6B5F88B11CD3193",
+    "OriginalGeneratorSHA256":  "A3397B3B7221EE3E9D2B85D2463009DCF7AB27D0CAF507EA9C73566F6E6B459A",
+    "OriginalProtocol":  "LRSC_PHASE2_v1",
+    "Protocol":  "LRSC_PHASE2_v2",
+    "Reason":  "Earlier threshold-mask activity at steps 2,4,8,16"
+}

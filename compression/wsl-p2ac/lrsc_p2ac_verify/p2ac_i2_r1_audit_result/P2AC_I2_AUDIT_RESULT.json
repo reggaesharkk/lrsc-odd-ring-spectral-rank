@@ -1,0 +1,69 @@
+{
+  "archive_crash_safe_immutability_certified": false,
+  "audit_scope": "Two existing R2 results; no rerun, no network, no holdouts",
+  "byte_identical_csvs": [
+    "p2ac_cases.csv",
+    "p2ac_slots.csv",
+    "p2ac_target_sha256.csv"
+  ],
+  "cases_per_platform": 665,
+  "codec_total_bytes": {
+    "dense_fp16_zlib": 3462,
+    "dense_fp16_zstd": 4017,
+    "generic_identity_sparse": 6035,
+    "generic_support_matched": 26246,
+    "p2m_frozen": 2893,
+    "raw_fp32": 38950,
+    "raw_fp64": 76570
+  },
+  "cross_platform_synthetic_capture_reconciliation": {
+    "byte_identical_inner_zip_members": 2,
+    "byte_identical_synthetic_archive_captures": 0,
+    "extracted_csv_sha256_equal_for_sources": 3,
+    "note": "Differences are disclosed, not treated as shared raw-archive custody. Each OS capture is verified against its own manifest, ledger and archive.",
+    "representation_differences_by_source": {
+      "appliance_energy_374": [
+        "sha256"
+      ],
+      "bike_hourly_275": [
+        "sha256"
+      ],
+      "metro_traffic_492": [
+        "sha256",
+        "member_sha256"
+      ]
+    }
+  },
+  "eligible_slots": 95,
+  "excluded_slots": 1,
+  "independent_native_decoder_certified": false,
+  "metrics_json_semantically_identical": true,
+  "nine_r2_component_pins_verified": 9,
+  "original_prior_manifest_hashes_verified": {
+    "P2AB": 20,
+    "P2R": 8,
+    "P2T": 9,
+    "P2X": 9,
+    "P2Y": 12
+  },
+  "p2m_decoder_sha256_verified": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+  "p2q_source_hashes_verified": 10,
+  "primary_synthetic_saved_bytes": 569,
+  "production_https_transport_implemented": false,
+  "prospective_acquisition_authorized": false,
+  "r2_source_hashes_verified": 13,
+  "real_network_requests_reported": 0,
+  "release_decision": "NO_GO_FOR_PROSPECTIVE_GET",
+  "required_open_gates": [
+    "Independently review approved URLs, TLS/proxy/DNS behavior, timeouts, redirect and retry rules, complete failed-attempt custody and crash recovery in an actual live transport implementation",
+    "Independently approve exact-decimal source-domain and sentinel policies",
+    "Review P2M/P2Q decoder independence and native dependency fingerprints",
+    "Prespecify slot exclusion/missingness, group dependence, zero-target strata, inference and cross-codec selection overhead",
+    "Freeze signed protocol and obtain explicit first-acquisition authorization"
+  ],
+  "scientific_preregistration_frozen": false,
+  "slots": 96,
+  "status": "P2AC_I2_R1_OFFLINE_SOURCE_AND_CONTENT_RECONCILIATION_NOT_PRODUCTION",
+  "ubuntu_evidence_hashes_verified": 26,
+  "windows_evidence_hashes_verified": 26
+}

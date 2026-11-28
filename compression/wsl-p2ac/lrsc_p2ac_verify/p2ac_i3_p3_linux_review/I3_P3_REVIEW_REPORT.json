@@ -1,0 +1,33 @@
+{
+  "complete_network_attempt_journal_certified": false,
+  "external_network_requests_intended": 0,
+  "hardware_power_loss_certified": false,
+  "historical_holdouts_accessed": false,
+  "identifier": "LRSC_V3_I3_P3_BUFFERED_LOOPBACK_CUSTODY_REVIEW_2026_11_23",
+  "lrsc_off_ablation_implemented": false,
+  "malicious_writer_security_certified": false,
+  "native_decoder_independent": false,
+  "next_priority": "Finalize scientific numeric/source policy and LRSC-off matched ablation before prospective data",
+  "p3_source_hashes_verified": 11,
+  "preregistration_frozen": false,
+  "public_acquire_live_enabled": false,
+  "real_source_data_acquired": false,
+  "release_decision": "NO_GO_FOR_PROSPECTIVE_GET",
+  "scientific_archive_validated": false,
+  "scope": "LOCAL_127_0_0_1_TLS_WITH_TEST_CA_ONLY",
+  "status": "OFFLINE_BUFFERED_LOOPBACK_INTEGRATION_PASSED_NOT_PRODUCTION",
+  "stream_to_journal_integrated": false,
+  "tests_passed": 23,
+  "tests_run": 23,
+  "tests_skipped": 0,
+  "upstream_member_hashes_verified": {
+    "P0": 9,
+    "P1": 14,
+    "P2": 9
+  },
+  "upstream_package_sha256_verified": {
+    "P0": "bdbee14ab79b813613178e632a9a2c6b9755c2c8b98852db0ebd1f6c3ab26a42",
+    "P1": "26ed8fe2b55b7b3a236f009d5fd460068444b4574e311765330b2d2ebef7ae79",
+    "P2": "1381a7c7f0908d2c74058edf6c77483691529e63af1a57a9d8fe321ecb866ed9"
+  }
+}

@@ -1,0 +1,2 @@
+Running as unit: run-p41679-i42004.scope; invocation ID: 2a5754d75ae541e1991f8b74e5997d42
+{"decoded_bytes": 48000, "decoded_sha256": "98171e8bdfdaf8f4718f6aab9bb5580e130ac60dc5bb6293128f75c444403911", "m2b2_parameter": "0.0010002441406249999", "method": "sz3_rel", "samples": 6000, "status": "PASS"}

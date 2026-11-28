@@ -1,0 +1,458 @@
+{
+  "all_objects_case_status_counts": {
+    "PASS": 7744
+  },
+  "primary_source_decisions": {
+    "uci_447": {
+      "Cstar_complete_bytes": 74318,
+      "Dstar_complete_bytes": 74318,
+      "incremental_curvature_savings_fraction": 0.0,
+      "losses": 0,
+      "minimum_savings_fraction": 0.05,
+      "minimum_strict_wins": 16,
+      "objects": 64,
+      "savings_gate_pass": false,
+      "source_decision_pass": false,
+      "strict_Dstar_wins": 0,
+      "strict_win_fraction": 0.0,
+      "ties": 64,
+      "win_gate_pass": false
+    },
+    "uci_791": {
+      "Cstar_complete_bytes": 297154,
+      "Dstar_complete_bytes": 297154,
+      "incremental_curvature_savings_fraction": 0.0,
+      "losses": 0,
+      "minimum_savings_fraction": 0.05,
+      "minimum_strict_wins": 28,
+      "objects": 112,
+      "savings_gate_pass": false,
+      "source_decision_pass": false,
+      "strict_Dstar_wins": 0,
+      "strict_win_fraction": 0.0,
+      "ties": 112,
+      "win_gate_pass": false
+    }
+  },
+  "source_level_and_channel_level_rankings": {
+    "joint_relL2_and_range_normalized_Linf": {
+      "uci_447|EPS1": {
+        "all_rows_winner_bytes": 22832,
+        "all_rows_winners_including_selectors": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "direct_method_winner_bytes": 22832,
+        "direct_method_winners": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_abs",
+          "sz3_rel",
+          "dense_shuffle_zstd",
+          "piecewise_linear_outer_zstd",
+          "dense_shuffle_zstd_outer_zstd"
+        ]
+      },
+      "uci_447|FS1": {
+        "all_rows_winner_bytes": 12074,
+        "all_rows_winners_including_selectors": [
+          "dense_shuffle_zstd"
+        ],
+        "direct_method_winner_bytes": 12074,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "zfp_fixed_accuracy",
+          "dct_outer_zstd",
+          "sz3_abs"
+        ]
+      },
+      "uci_447|PS1": {
+        "all_rows_winner_bytes": 35651,
+        "all_rows_winners_including_selectors": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "direct_method_winner_bytes": 35651,
+        "direct_method_winners": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_abs",
+          "sz3_rel",
+          "dct_outer_zstd",
+          "dst_outer_zstd",
+          "dct"
+        ]
+      },
+      "uci_447|TS1": {
+        "all_rows_winner_bytes": 2976,
+        "all_rows_winners_including_selectors": [
+          "zfp_fixed_accuracy"
+        ],
+        "direct_method_winner_bytes": 2976,
+        "direct_method_winners": [
+          "zfp_fixed_accuracy"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "zfp_fixed_accuracy",
+          "dct",
+          "dst",
+          "dense_shuffle_zstd",
+          "dct_outer_zstd"
+        ]
+      },
+      "uci_791|DV_pressure": {
+        "all_rows_winner_bytes": 25847,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 27093,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "lossless_zstd",
+          "lossless_zstd_outer_zstd",
+          "affine_outer_zstd"
+        ]
+      },
+      "uci_791|H1": {
+        "all_rows_winner_bytes": 23606,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 26546,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "sz3_abs",
+          "sz3_rel",
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd"
+        ]
+      },
+      "uci_791|Motor_current": {
+        "all_rows_winner_bytes": 50904,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 54565,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "piecewise_linear_outer_zstd",
+          "sz3_abs",
+          "sz3_rel"
+        ]
+      },
+      "uci_791|Oil_temperature": {
+        "all_rows_winner_bytes": 59491,
+        "all_rows_winners_including_selectors": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "direct_method_winner_bytes": 59491,
+        "direct_method_winners": [
+          "sz3_abs",
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_abs",
+          "sz3_rel",
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "dct_outer_zstd"
+        ]
+      },
+      "uci_791|Reservoirs": {
+        "all_rows_winner_bytes": 54537,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 56366,
+        "direct_method_winners": [
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_rel",
+          "sz3_abs",
+          "piecewise_linear_outer_zstd",
+          "dct_outer_zstd",
+          "dst_outer_zstd"
+        ]
+      },
+      "uci_791|TP2": {
+        "all_rows_winner_bytes": 29358,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 32420,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "piecewise_linear",
+          "sz3_rel"
+        ]
+      },
+      "uci_791|TP3": {
+        "all_rows_winner_bytes": 53203,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 54485,
+        "direct_method_winners": [
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_rel",
+          "sz3_abs",
+          "piecewise_linear_outer_zstd",
+          "dct_outer_zstd",
+          "dst_outer_zstd"
+        ]
+      }
+    },
+    "relL2_only": {
+      "uci_447|EPS1": {
+        "all_rows_winner_bytes": 8247,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 8707,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "sz3_rel",
+          "sz3_abs",
+          "piecewise_linear",
+          "sparse_curvature_outer_zstd"
+        ]
+      },
+      "uci_447|FS1": {
+        "all_rows_winner_bytes": 12074,
+        "all_rows_winners_including_selectors": [
+          "dense_shuffle_zstd"
+        ],
+        "direct_method_winner_bytes": 12074,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "zfp_fixed_accuracy",
+          "dct_outer_zstd",
+          "sz3_abs"
+        ]
+      },
+      "uci_447|PS1": {
+        "all_rows_winner_bytes": 7515,
+        "all_rows_winners_including_selectors": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "direct_method_winner_bytes": 7515,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "piecewise_linear",
+          "sz3_abs",
+          "sz3_rel",
+          "sparse_curvature_outer_zstd"
+        ]
+      },
+      "uci_447|TS1": {
+        "all_rows_winner_bytes": 795,
+        "all_rows_winners_including_selectors": [
+          "sparse_curvature"
+        ],
+        "direct_method_winner_bytes": 795,
+        "direct_method_winners": [
+          "sparse_curvature"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sparse_curvature",
+          "piecewise_linear",
+          "sparse_curvature_outer_zstd",
+          "piecewise_linear_outer_zstd",
+          "dct"
+        ]
+      },
+      "uci_791|DV_pressure": {
+        "all_rows_winner_bytes": 25847,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 27093,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "sz3_abs",
+          "sz3_rel",
+          "lossless_zstd"
+        ]
+      },
+      "uci_791|H1": {
+        "all_rows_winner_bytes": 18899,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 21089,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "sz3_abs",
+          "sz3_rel",
+          "piecewise_linear",
+          "dense_shuffle_zstd"
+        ]
+      },
+      "uci_791|Motor_current": {
+        "all_rows_winner_bytes": 45365,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 45752,
+        "direct_method_winners": [
+          "dense_shuffle_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "piecewise_linear_outer_zstd",
+          "sz3_abs",
+          "sz3_rel"
+        ]
+      },
+      "uci_791|Oil_temperature": {
+        "all_rows_winner_bytes": 24942,
+        "all_rows_winners_including_selectors": [
+          "sz3_abs"
+        ],
+        "direct_method_winner_bytes": 24942,
+        "direct_method_winners": [
+          "sz3_abs"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_abs",
+          "sz3_rel",
+          "piecewise_linear_outer_zstd",
+          "piecewise_linear",
+          "dct_outer_zstd"
+        ]
+      },
+      "uci_791|Reservoirs": {
+        "all_rows_winner_bytes": 22179,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 23677,
+        "direct_method_winners": [
+          "sz3_rel"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "sz3_rel",
+          "sz3_abs",
+          "piecewise_linear_outer_zstd",
+          "piecewise_linear",
+          "dense_shuffle_zstd"
+        ]
+      },
+      "uci_791|TP2": {
+        "all_rows_winner_bytes": 26118,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 28403,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "piecewise_linear",
+          "dense_shuffle_zstd",
+          "dense_shuffle_zstd_outer_zstd",
+          "sz3_rel"
+        ]
+      },
+      "uci_791|TP3": {
+        "all_rows_winner_bytes": 22741,
+        "all_rows_winners_including_selectors": [
+          "C*",
+          "D*"
+        ],
+        "direct_method_winner_bytes": 25023,
+        "direct_method_winners": [
+          "piecewise_linear_outer_zstd"
+        ],
+        "objects": 16,
+        "top_five_direct_methods": [
+          "piecewise_linear_outer_zstd",
+          "sz3_abs",
+          "sz3_rel",
+          "piecewise_linear",
+          "dense_shuffle_zstd"
+        ]
+      }
+    }
+  }
+}

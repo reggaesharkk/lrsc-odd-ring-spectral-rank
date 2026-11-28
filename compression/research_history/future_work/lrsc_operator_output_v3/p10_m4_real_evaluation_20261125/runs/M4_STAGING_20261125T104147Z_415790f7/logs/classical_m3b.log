@@ -1,0 +1,112 @@
+PREPARED uci_791__DV_pressure__00 M=4096
+CLASSICAL uci_791__DV_pressure__00 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__01 M=4096
+CLASSICAL uci_791__DV_pressure__01 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__02 M=4096
+CLASSICAL uci_791__DV_pressure__02 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__03 M=4096
+CLASSICAL uci_791__DV_pressure__03 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__04 M=4096
+CLASSICAL uci_791__DV_pressure__04 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__05 M=4096
+CLASSICAL uci_791__DV_pressure__05 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__06 M=4096
+CLASSICAL uci_791__DV_pressure__06 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__07 M=4096
+CLASSICAL uci_791__DV_pressure__07 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__08 M=4096
+CLASSICAL uci_791__DV_pressure__08 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__09 M=4096
+CLASSICAL uci_791__DV_pressure__09 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__10 M=4096
+CLASSICAL uci_791__DV_pressure__10 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__11 M=4096
+CLASSICAL uci_791__DV_pressure__11 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__12 M=4096
+CLASSICAL uci_791__DV_pressure__12 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__13 M=4096
+CLASSICAL uci_791__DV_pressure__13 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__14 M=4096
+CLASSICAL uci_791__DV_pressure__14 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__DV_pressure__15 M=4096
+CLASSICAL uci_791__DV_pressure__15 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__00 M=4096
+CLASSICAL uci_791__H1__00 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__01 M=4096
+CLASSICAL uci_791__H1__01 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__02 M=4096
+CLASSICAL uci_791__H1__02 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__03 M=4096
+CLASSICAL uci_791__H1__03 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__04 M=4096
+CLASSICAL uci_791__H1__04 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__05 M=4096
+CLASSICAL uci_791__H1__05 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__06 M=4096
+CLASSICAL uci_791__H1__06 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__07 M=4096
+CLASSICAL uci_791__H1__07 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__08 M=4096
+CLASSICAL uci_791__H1__08 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__09 M=4096
+CLASSICAL uci_791__H1__09 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__10 M=4096
+CLASSICAL uci_791__H1__10 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__11 M=4096
+CLASSICAL uci_791__H1__11 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__12 M=4096
+CLASSICAL uci_791__H1__12 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__13 M=4096
+CLASSICAL uci_791__H1__13 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__14 M=4096
+CLASSICAL uci_791__H1__14 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__H1__15 M=4096
+CLASSICAL uci_791__H1__15 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__00 M=4096
+CLASSICAL uci_791__Motor_current__00 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__01 M=4096
+CLASSICAL uci_791__Motor_current__01 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__02 M=4096
+CLASSICAL uci_791__Motor_current__02 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__03 M=4096
+CLASSICAL uci_791__Motor_current__03 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__04 M=4096
+CLASSICAL uci_791__Motor_current__04 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__05 M=4096
+CLASSICAL uci_791__Motor_current__05 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__06 M=4096
+CLASSICAL uci_791__Motor_current__06 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__07 M=4096
+CLASSICAL uci_791__Motor_current__07 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__08 M=4096
+CLASSICAL uci_791__Motor_current__08 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__09 M=4096
+CLASSICAL uci_791__Motor_current__09 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__10 M=4096
+CLASSICAL uci_791__Motor_current__10 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__11 M=4096
+CLASSICAL uci_791__Motor_current__11 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__12 M=4096
+CLASSICAL uci_791__Motor_current__12 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__13 M=4096
+CLASSICAL uci_791__Motor_current__13 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__14 M=4096
+CLASSICAL uci_791__Motor_current__14 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Motor_current__15 M=4096
+CLASSICAL uci_791__Motor_current__15 tau=0.001 criterion=relL2_only completed
+PREPARED uci_791__Oil_temperature__00 M=4096
+Traceback (most recent call last):
+  File "D:\2111\future_work\lrsc_operator_output_v3\p10_m4_real_evaluation_20261125\runs\M4_STAGING_20261125T104147Z_415790f7\engine\scripts\run_classical_m3b.py", line 721, in <module>
+    main()
+  File "D:\2111\future_work\lrsc_operator_output_v3\p10_m4_real_evaluation_20261125\runs\M4_STAGING_20261125T104147Z_415790f7\engine\scripts\run_classical_m3b.py", line 604, in main
+    outer_row = emit_method_case(
+                ^^^^^^^^^^^^^^^^^
+  File "D:\2111\future_work\lrsc_operator_output_v3\p10_m4_real_evaluation_20261125\runs\M4_STAGING_20261125T104147Z_415790f7\engine\scripts\run_classical_m3b.py", line 197, in emit_method_case
+    stream_path.write_bytes(payload)
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312-arm64\Lib\pathlib.py", line 1036, in write_bytes
+    with self.open(mode='wb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312-arm64\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_real_evaluation_20261125\\runs\\M4_STAGING_20261125T104147Z_415790f7\\engine\\streams\\per_method\\uci_791__Oil_temperature__00\\constant_near_constant_outer_zstd__joint_relL2_and_range_normalized_Linf__tau_1e-03.bin'

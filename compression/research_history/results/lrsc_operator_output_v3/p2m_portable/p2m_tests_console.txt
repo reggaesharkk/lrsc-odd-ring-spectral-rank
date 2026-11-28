@@ -1,0 +1,30 @@
+﻿test_archived_142_vectors (test_p2m.TestP2M.test_archived_142_vectors) ... ok
+test_bad_input_rejected (test_p2m.TestP2M.test_bad_input_rejected) ... ok
+test_cli_without_local_workspace (test_p2m.TestP2M.test_cli_without_local_workspace) ... ok
+test_corruption_and_unknown_magic (test_p2m.TestP2M.test_corruption_and_unknown_magic) ... ok
+test_dense_constant (test_p2m.TestP2M.test_dense_constant) ... ok
+test_determinism (test_p2m.TestP2M.test_determinism) ... ok
+test_fp32_fallback (test_p2m.TestP2M.test_fp32_fallback) ... ok
+test_huge_fallback_exact (test_p2m.TestP2M.test_huge_fallback_exact) ... ok
+test_metric_threshold (test_p2m.TestP2M.test_metric_threshold) ... ok
+test_p2b_all_locked_decodes (test_p2m.TestP2M.test_p2b_all_locked_decodes) ... ok
+test_p2b_rejects_unsupported_modes (test_p2m.TestP2M.test_p2b_rejects_unsupported_modes) ... ok
+test_p2c_index_rejects_dense_support (test_p2m.TestP2M.test_p2c_index_rejects_dense_support) ... ok
+test_p2c_index_structure (test_p2m.TestP2M.test_p2c_index_structure) ... ok
+test_p2c_malformed_indices (test_p2m.TestP2M.test_p2c_malformed_indices) ... ok
+test_p2c_malformed_version_and_mode (test_p2m.TestP2M.test_p2c_malformed_version_and_mode) ... ok
+test_portable_construction_needs_no_root (test_p2m.TestP2M.test_portable_construction_needs_no_root) ... ok
+test_priority_dense_first (test_p2m.TestP2M.test_priority_dense_first) ... ok
+test_raw64_signed_zero_bits (test_p2m.TestP2M.test_raw64_signed_zero_bits) ... ok
+test_robust_huge_finite (test_p2m.TestP2M.test_robust_huge_finite) ... ok
+test_robust_tiny_nonzero (test_p2m.TestP2M.test_robust_tiny_nonzero) ... ok
+test_tiny_fallback_exact (test_p2m.TestP2M.test_tiny_fallback_exact) ... ok
+test_zero_and_invalid_metric (test_p2m.TestP2M.test_zero_and_invalid_metric) ... ok
+test_zero_selects_index (test_p2m.TestP2M.test_zero_selects_index) ... ok
+test_zlib_bomb_and_trailing_rejected (test_p2m.TestP2M.test_zlib_bomb_and_trailing_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.699s
+
+OK
+P2M TEST GATE: 24/24; failures=0; errors=0

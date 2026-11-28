@@ -1,0 +1,110 @@
+{
+  "baseline_manifest_entries": 68,
+  "baseline_manifest_sha256": "388021d5e03859885a89588eceb80cc075190d09b95cc2832df8ababfea00bb5",
+  "candidate_thresholds_changed": false,
+  "coordinate_csv_unchanged": true,
+  "frozen_references_unchanged": true,
+  "new_review_implementation_files": {
+    "M4_RUN_PREFLIGHT.ps1": {
+      "bytes": 2895,
+      "sha256": "0dc1cbd8a9ab42d4ac896df53dce0811115a2463ac39dda8885dd4ae5fa8a4be"
+    },
+    "P10_M4_FINAL_REVIEW_REPORT.md": {
+      "bytes": 6395,
+      "sha256": "230abb0fec87c43e9fcddffc9c0825869638510e555bccf86c9585e6b8ef1e9e"
+    },
+    "P10_M4_OPEN_ITEMS.md": {
+      "bytes": 3410,
+      "sha256": "4c56040dc7a422bd57b01704a5f6afb86efff9d7e6d767b14ea063023a552a00"
+    },
+    "P10_M4_PROTOCOL_SETTINGS.json": {
+      "bytes": 16999,
+      "sha256": "510e4e0d9bf19d7a1ab9af04d0da6b0c2826a8c976807dcc2be116a00fc2ca48"
+    },
+    "P10_M4_RESOURCE_LIMITS.json": {
+      "bytes": 729,
+      "sha256": "8ebaa54e69f90c84fddac1b61ffbbf3c16c002f1bfcc61efa2846ffb3dc735a9"
+    },
+    "P10_M4_UCI_DOWNLOAD_LINKS.json": {
+      "bytes": 1276,
+      "sha256": "c8b62768c54d142bc6f08d531a3cc4adadbf4c36708e395432dddbb31208908b"
+    },
+    "PROPOSED_TELEMETRY_COORDINATES.csv": {
+      "bytes": 11118,
+      "sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b"
+    },
+    "RUN_M4_STAGED.ps1": {
+      "bytes": 1619,
+      "sha256": "42016ecdfb7832d42b3ae18006f83f5d95e61367bc40845a42dddd3da1bd1780"
+    },
+    "UCI_METADATA_AND_PARSER_CONTRACT.md": {
+      "bytes": 6358,
+      "sha256": "36ce1f2a6169f13fc75364c0d59e5f7cb0d40176f75a6bd69a76eaff1cdb02ac"
+    },
+    "scripts/build_final_review_evidence.py": {
+      "bytes": 13952,
+      "sha256": "e3a5f8b3d7a175088e05f8e7a7d1b672d425fb510284f598afba87acd5893cb0"
+    },
+    "scripts/inspect_uci_download_links.ps1": {
+      "bytes": 2074,
+      "sha256": "f6d1e76eee377982e2ce1cd6a47736d6975faac5089110d43c386d652f4eb3a2"
+    },
+    "scripts/m4_blosc2_remote.py": {
+      "bytes": 6292,
+      "sha256": "97436e9622d4aeede54d19642c17da2187b140c80c29684c966869f8f6308525"
+    },
+    "scripts/m4_native_frame_decode.py": {
+      "bytes": 3754,
+      "sha256": "a25df414a2bde6bb07d5854ce22bc5fede3a00b623b85ca6299924662a3b57f8"
+    },
+    "scripts/package_final_review_candidate.py": {
+      "bytes": 4412,
+      "sha256": "d1eb0348ad0f0c6eed6671c0f76b7dc1c0814cdc74dc57a721efa92657b9e30c"
+    },
+    "scripts/run_m4_staged.py": {
+      "bytes": 33881,
+      "sha256": "949345714b7cbfad55f48c25280237a400df5b4ea8f10db6ab3b1e86a877f6cc"
+    },
+    "scripts/run_m4_synthetic_smoke.py": {
+      "bytes": 11770,
+      "sha256": "59bdbf19b3f002920e4a93e8c73aeaf85a1c4289a02b8f88f43d3909740351dc"
+    },
+    "scripts/run_with_windows_job.py": {
+      "bytes": 14531,
+      "sha256": "40929e71df544bc7231dbefcc67f807c830902b3acaf2de6748b3484e8c3f08c"
+    },
+    "scripts/test_m4_preflight.py": {
+      "bytes": 13396,
+      "sha256": "0a8f300c8955de3071c4e431e32fbe0c77e1352f5eb3529e7fb62c4df7dd3ef9"
+    },
+    "scripts/test_wsl_cgroup_limit.sh": {
+      "bytes": 1253,
+      "sha256": "168caff60cdc0cc75628df433d1bd166ab9c3e56823447c8ab4933da20348904"
+    },
+    "scripts/verify_m4_runtime_precedence.sh": {
+      "bytes": 626,
+      "sha256": "0f930e34eb766267570070380668f35a75333f1fb20e459f313be5c0162f55ec"
+    },
+    "scripts/verify_m4_sanitized_loader.py": {
+      "bytes": 5075,
+      "sha256": "adee057db5802dbe63dbe1d9cd4026bb782382bcf8e3b56b5e5c469f22270572"
+    }
+  },
+  "pinned_implementation_manifest_unchanged": true,
+  "protocol_settings_unchanged": true,
+  "reviewed_resource_limits": {
+    "basis": "Windows host reports 16,758,587,392 total physical bytes, 3,971,567,616 available bytes at inspection, and 8 logical processors. WSL reports 8,106,524,672 bytes total and 7,514,603,520 available at inspection. Separate per-run caps bound Windows controller/classical descendants at 2 GiB and WSL codec descendants at 1 GiB; one WSL task is used for native execution.",
+    "scope": "per-run process tree limits; no persistent WSL or Windows system policy changes",
+    "status": "PROPOSED_FOR_REVIEW",
+    "windows_job_memory_max_bytes": 2147483648,
+    "windows_job_memory_max_mib": 2048,
+    "wsl_cgroup_memory_max_bytes": 1073741824,
+    "wsl_cgroup_memory_max_mib": 1024,
+    "wsl_swap_max_bytes": 0,
+    "wsl_tasks_max": 64
+  },
+  "run_evidence": "P10_M4_FINAL_REVIEW_TEST_EVIDENCE.json",
+  "scientific_algorithms_modified": false,
+  "status": "UNFROZEN_FINAL_REVIEW_CANDIDATE",
+  "timestamp_utc": "2026-11-25T09:22:04+00:00"
+}

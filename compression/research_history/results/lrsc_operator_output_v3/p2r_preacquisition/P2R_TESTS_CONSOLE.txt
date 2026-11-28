@@ -1,0 +1,18 @@
+test_constant_window_is_eligible (test_p2r.TestP2R.test_constant_window_is_eligible) ... ok
+test_csv_order_and_missing (test_p2r.TestP2R.test_csv_order_and_missing) ... ok
+test_fixed_slot_no_slide (test_p2r.TestP2R.test_fixed_slot_no_slide) ... ok
+test_gzip (test_p2r.TestP2R.test_gzip) ... ok
+test_header_duplicate (test_p2r.TestP2R.test_header_duplicate) ... ok
+test_mean_zero (test_p2r.TestP2R.test_mean_zero) ... ok
+test_nested_zip_gzip (test_p2r.TestP2R.test_nested_zip_gzip) ... ok
+test_nonfinite_input (test_p2r.TestP2R.test_nonfinite_input) ... ok
+test_shape (test_p2r.TestP2R.test_shape) ... ok
+test_small_data_rejected (test_p2r.TestP2R.test_small_data_rejected) ... ok
+test_zero (test_p2r.TestP2R.test_zero) ... ok
+test_zip_member (test_p2r.TestP2R.test_zip_member) ... ok
+test_zip_wrong_member (test_p2r.TestP2R.test_zip_wrong_member) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.008s
+
+OK

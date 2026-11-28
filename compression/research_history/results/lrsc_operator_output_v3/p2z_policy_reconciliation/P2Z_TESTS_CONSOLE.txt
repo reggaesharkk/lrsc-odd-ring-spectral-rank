@@ -1,0 +1,50 @@
+test_01_exact_three_sources (test_p2z.TestP2Z.test_01_exact_three_sources) ... ok
+test_02_valid_baseline (test_p2z.TestP2Z.test_02_valid_baseline) ... ok
+test_03_slot_indices (test_p2z.TestP2Z.test_03_slot_indices) ... ok
+test_04_start_positions (test_p2z.TestP2Z.test_04_start_positions) ... ok
+test_05_all_three_families (test_p2z.TestP2Z.test_05_all_three_families) ... ok
+test_06_blank_excludes_second (test_p2z.TestP2Z.test_06_blank_excludes_second) ... ok
+test_07_blank_no_sliding (test_p2z.TestP2Z.test_07_blank_no_sliding) ... ok
+test_08_sentinel_999 (test_p2z.TestP2Z.test_08_sentinel_999) ... ok
+test_09_sentinel_99_99 (test_p2z.TestP2Z.test_09_sentinel_99_99) ... ok
+test_10_numeric_equivalent_minus999 (test_p2z.TestP2Z.test_10_numeric_equivalent_minus999) ... ok
+test_11_numeric_equivalent_minus99_99 (test_p2z.TestP2Z.test_11_numeric_equivalent_minus99_99) ... ok
+test_12_sentinel_two_values (test_p2z.TestP2Z.test_12_sentinel_two_values) ... ok
+test_13_nearby_non_sentinel (test_p2z.TestP2Z.test_13_nearby_non_sentinel) ... ok
+test_14_other_negative_number (test_p2z.TestP2Z.test_14_other_negative_number) ... ok
+test_15_nan_exclusion (test_p2z.TestP2Z.test_15_nan_exclusion) ... ok
+test_16_inf_exclusion (test_p2z.TestP2Z.test_16_inf_exclusion) ... ok
+test_17_invalid_numeric_exclusion (test_p2z.TestP2Z.test_17_invalid_numeric_exclusion) ... ok
+test_18_existing_exclusion_stays_excluded (test_p2z.TestP2Z.test_18_existing_exclusion_stays_excluded) ... ok
+test_19_short_3167_fatal (test_p2z.TestP2Z.test_19_short_3167_fatal) ... ok
+test_20_short_200_fatal (test_p2z.TestP2Z.test_20_short_200_fatal) ... ok
+test_21_full_3168_ok (test_p2z.TestP2Z.test_21_full_3168_ok) ... ok
+test_22_extra_3169_keeps_slots (test_p2z.TestP2Z.test_22_extra_3169_keeps_slots) ... ok
+test_23_extra_malformed_row_rejected (test_p2z.TestP2Z.test_23_extra_malformed_row_rejected) ... ok
+test_24_archive_bound_enforced (test_p2z.TestP2Z.test_24_archive_bound_enforced) ... ok
+test_25_csv_bound_enforced (test_p2z.TestP2Z.test_25_csv_bound_enforced) ... ok
+test_26_wrong_source (test_p2z.TestP2Z.test_26_wrong_source) ... ok
+test_27_not_bytes (test_p2z.TestP2Z.test_27_not_bytes) ... ok
+test_28_empty_archive (test_p2z.TestP2Z.test_28_empty_archive) ... ok
+test_29_missing_member (test_p2z.TestP2Z.test_29_missing_member) ... ok
+test_30_malicious_traversal (test_p2z.TestP2Z.test_30_malicious_traversal) ... ok
+test_31_bad_crc (test_p2z.TestP2Z.test_31_bad_crc) ... ok
+test_32_metro_nested_gzip (test_p2z.TestP2Z.test_32_metro_nested_gzip) ... ok
+test_33_gzip_trailing_garbage (test_p2z.TestP2Z.test_33_gzip_trailing_garbage) ... ok
+test_34_ragged_row_rejected (test_p2z.TestP2Z.test_34_ragged_row_rejected) ... ok
+test_35_duplicate_header_rejected (test_p2z.TestP2Z.test_35_duplicate_header_rejected) ... ok
+test_36_missing_column_rejected (test_p2z.TestP2Z.test_36_missing_column_rejected) ... ok
+test_37_utf8_invalid_rejected (test_p2z.TestP2Z.test_37_utf8_invalid_rejected) ... ok
+test_38_tampered_source_mapping_rejected (test_p2z.TestP2Z.test_38_tampered_source_mapping_rejected) ... ok
+test_39_p2r_original_sentinel_difference (test_p2z.TestP2Z.test_39_p2r_original_sentinel_difference) ... ok
+test_40_p2r_original_short_difference (test_p2z.TestP2Z.test_40_p2r_original_short_difference) ... ok
+test_41_p2r_transform_zero_vector (test_p2z.TestP2Z.test_41_p2r_transform_zero_vector) ... ok
+test_42_p2x_original_sentinel_difference (test_p2z.TestP2Z.test_42_p2x_original_sentinel_difference) ... ok
+test_43_policy_manifest_shape (test_p2z.TestP2Z.test_43_policy_manifest_shape) ... ok
+test_44_no_target_generated_by_policy (test_p2z.TestP2Z.test_44_no_target_generated_by_policy) ... ok
+test_45_no_slot_replacement (test_p2z.TestP2Z.test_45_no_slot_replacement) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.159s
+
+OK

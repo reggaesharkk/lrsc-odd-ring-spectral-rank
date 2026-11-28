@@ -1,0 +1,29 @@
+{
+  "status": "P2S_SYNTHETIC_INTEGRATION_ONLY_NOT_FINAL_PREREGISTRATION",
+  "authority": "engineering preflight only",
+  "root": "D:\\2111",
+  "frozen_candidate": "P2O unchanged P2M encoder / decoder",
+  "comparator_implementation": "P2Q source-lock exactly as in P2R_STAGE_SUMMARY.json",
+  "ingestion_implementation": "P2R code SHA256 352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "sources": ["appliance_energy_374", "bike_hourly_275", "metro_traffic_492"],
+  "synthetic_fixture_only": true,
+  "slots_per_source": 32,
+  "target_slots": 96,
+  "window_size": 99,
+  "stride": 99,
+  "methods": ["p2m_frozen", "raw_fp64", "raw_fp32", "dense_fp16_zlib", "dense_fp16_zstd", "generic_identity_sparse", "generic_support_matched"],
+  "output_streams": 672,
+  "relative_l2_tolerance": 0.001,
+  "count_all_headers_fallbacks_and_metadata": true,
+  "production_approved": false,
+  "prospective_archive_data_acquired": false,
+  "reserved_holdouts_accessed": false,
+  "scientific_statement": "Only tests frozen source integration on synthetic artifacts; cannot establish compression advantage on independent data.",
+  "remaining_before_real_acquisition": [
+    "Validate exact archive URL endpoint and immutable read-once acquisition policy, without inspecting target observations beforehand",
+    "Freeze and hash an independent prospective runner and data-selection contract",
+    "Fix environment/backend versions and evaluation denominators/exclusions",
+    "Commit to per-window, per-dataset comparisons and no post hoc codec changes",
+    "Preserve both historical reserved holdouts untouched"
+  ]
+}

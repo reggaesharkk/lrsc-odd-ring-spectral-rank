@@ -1,0 +1,163 @@
+{
+  "all_candidates_roundtrip_decoded_using_frozen_p6_decoder": true,
+  "by_family": {
+    "fourier_control": {
+      "generic_sparse": {
+        "total_candidate_bytes": 6719,
+        "total_dense_bytes": 4171,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_rough": {
+        "total_candidate_bytes": 7648,
+        "total_dense_bytes": 7200,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_sparse": {
+        "total_candidate_bytes": 5959,
+        "total_dense_bytes": 3046,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      }
+    },
+    "lrsc_masked": {
+      "generic_sparse": {
+        "total_candidate_bytes": 6662,
+        "total_dense_bytes": 4171,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_rough": {
+        "total_candidate_bytes": 7648,
+        "total_dense_bytes": 7200,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_sparse": {
+        "total_candidate_bytes": 5955,
+        "total_dense_bytes": 3046,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      }
+    },
+    "orbit_shift_control": {
+      "generic_sparse": {
+        "total_candidate_bytes": 6685,
+        "total_dense_bytes": 4171,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_rough": {
+        "total_candidate_bytes": 7648,
+        "total_dense_bytes": 7200,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_sparse": {
+        "total_candidate_bytes": 5933,
+        "total_dense_bytes": 3046,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      }
+    },
+    "split_only": {
+      "generic_sparse": {
+        "total_candidate_bytes": 5914,
+        "total_dense_bytes": 4171,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_rough": {
+        "total_candidate_bytes": 7552,
+        "total_dense_bytes": 7200,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      },
+      "lrsc_sparse": {
+        "total_candidate_bytes": 4576,
+        "total_dense_bytes": 3046,
+        "windows": 32,
+        "windows_better_than_dense": 0
+      }
+    }
+  },
+  "candidate_dictionaries_actual_original_P5": true,
+  "candidate_trials_per_vector": 22,
+  "does_not_charge_shared_dictionary_distribution_cost": true,
+  "final_holdouts_evaluated": 0,
+  "fully_framed_dense_baseline_bytes": 14417,
+  "independent_decoder_implementation_used": false,
+  "interpretation": "Development-only diagnostics. Do not claim superiority if complete channel streams exceed dense fallback. Fixed real P5 dictionaries, P6 format and exact documented search budgets; no new tuning.",
+  "models": {
+    "fourier_control": {
+      "chosen_budget_distribution": {
+        "1": 96
+      },
+      "median_candidate_minus_dense_bytes": 73.5,
+      "minimum_candidate_minus_dense_bytes": 14,
+      "minimum_candidate_per_window_total_bytes": 20326,
+      "minimum_candidate_per_window_total_even_payload_bytes": 10295,
+      "minimum_candidate_per_window_total_odd_payload_bytes": 8207,
+      "minimum_candidate_per_window_total_over_dense_bytes": 5909,
+      "passing_streams": 672,
+      "tried_streams": 672,
+      "windows_with_candidate_smaller_than_dense": 0
+    },
+    "lrsc_masked": {
+      "chosen_budget_distribution": {
+        "1": 96
+      },
+      "median_candidate_minus_dense_bytes": 73.0,
+      "minimum_candidate_minus_dense_bytes": 14,
+      "minimum_candidate_per_window_total_bytes": 20265,
+      "minimum_candidate_per_window_total_even_payload_bytes": 10234,
+      "minimum_candidate_per_window_total_odd_payload_bytes": 8207,
+      "minimum_candidate_per_window_total_over_dense_bytes": 5848,
+      "passing_streams": 672,
+      "tried_streams": 672,
+      "windows_with_candidate_smaller_than_dense": 0
+    },
+    "orbit_shift_control": {
+      "chosen_budget_distribution": {
+        "1": 96
+      },
+      "median_candidate_minus_dense_bytes": 72.0,
+      "minimum_candidate_minus_dense_bytes": 14,
+      "minimum_candidate_per_window_total_bytes": 20266,
+      "minimum_candidate_per_window_total_even_payload_bytes": 10235,
+      "minimum_candidate_per_window_total_odd_payload_bytes": 8207,
+      "minimum_candidate_per_window_total_over_dense_bytes": 5849,
+      "passing_streams": 672,
+      "tried_streams": 672,
+      "windows_with_candidate_smaller_than_dense": 0
+    },
+    "split_only": {
+      "chosen_budget_distribution": {
+        "0": 96
+      },
+      "median_candidate_minus_dense_bytes": 41.5,
+      "minimum_candidate_minus_dense_bytes": 11,
+      "minimum_candidate_per_window_total_bytes": 18042,
+      "minimum_candidate_per_window_total_even_payload_bytes": 8299,
+      "minimum_candidate_per_window_total_odd_payload_bytes": 8207,
+      "minimum_candidate_per_window_total_over_dense_bytes": 3625,
+      "passing_streams": 96,
+      "tried_streams": 96,
+      "windows_with_candidate_smaller_than_dense": 0
+    }
+  },
+  "new_prospective_requests": 0,
+  "preregistration_frozen": false,
+  "rows": 2112,
+  "samples": 96,
+  "source_sha256": {
+    "P6_CASES.csv": "ce5cbc7348bf058dfe7d77aedd961de00cc3906e346c3e79d04a7fca1511c35e",
+    "development_index.json": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+    "development_outputs.npy": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+    "lrsc_p5_model.py": "804a387770f4cefac34f4a9b2e40483da450534bc162e097f9c0c7553a36401e",
+    "p6_codec.py": "ffea57a86c6fbf13b7c6890136137911a4b29b43ef1f1c45426433d570d31b65"
+  },
+  "status": "P6_D2_DEVELOPMENT_CANDIDATE_DIAGNOSTIC_NOT_NEW_CODEC_OR_FINAL",
+  "tolerance": 0.001
+}

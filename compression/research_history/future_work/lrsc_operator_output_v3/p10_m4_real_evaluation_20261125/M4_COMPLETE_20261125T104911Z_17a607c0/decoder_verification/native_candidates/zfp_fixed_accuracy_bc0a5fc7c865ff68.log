@@ -1,0 +1,2 @@
+Running as unit: run-p37951-i38265.scope; invocation ID: 47c33ffb2b7b43a798790483a03992ea
+{"decoded_bytes": 32768, "decoded_sha256": "87766d3d0c7b1fa023f704e08f610833960776b8d97f255d02d56de02d6a0c2d", "m2b2_parameter": "0.062494042968749983", "method": "zfp_fixed_accuracy", "samples": 4096, "status": "PASS"}

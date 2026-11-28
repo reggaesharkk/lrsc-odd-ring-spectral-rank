@@ -1,0 +1,31 @@
+test_cli_raw_file_round_trip (test_codec.TestCodec.test_cli_raw_file_round_trip) ... ok
+test_corrupt_header_and_trailing_bytes (test_codec.TestCodec.test_corrupt_header_and_trailing_bytes) ... ok
+test_independent_inverse_dft_reference (test_codec.TestCodec.test_independent_inverse_dft_reference) ... ok
+test_invalid_inputs (test_codec.TestCodec.test_invalid_inputs) ... ok
+test_lossy_numerical_budget_and_determinism (test_codec.TestCodec.test_lossy_numerical_budget_and_determinism) ... ok
+test_original_lrsc_rank_one_mask_transition (test_codec.TestCodec.test_original_lrsc_rank_one_mask_transition) ... ok
+test_original_lrsc_witness_reference (test_codec.TestCodec.test_original_lrsc_witness_reference) ... ok
+test_round_trip_lossless_exact_bits (test_codec.TestCodec.test_round_trip_lossless_exact_bits) ... ok
+test_sparse_spectrum_is_compact (test_codec.TestCodec.test_sparse_spectrum_is_compact) ... ok
+test_zlib_rejects_extra_trailing_data (test_codec.TestCodec.test_zlib_rejects_extra_trailing_data) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.173s
+
+OK
+{
+  "mode": "spectral32",
+  "n": 99,
+  "encoded_bytes": 30,
+  "raw_float64_bytes": 792,
+  "ratio_raw64_to_encoded": 26.4,
+  "requested_relative_l2_tolerance": 0.001
+}
+{
+  "mode": "zlib64",
+  "n": 99,
+  "encoded_bytes": 601,
+  "raw_float64_bytes": 792,
+  "ratio_raw64_to_encoded": 1.3178036605657237,
+  "requested_relative_l2_tolerance": 0.0
+}

@@ -1,0 +1,112 @@
+{
+  "actual_native_candidate_method": "zfp_fixed_accuracy",
+  "all_selected_reconstructions_passed_requested_error_gates": true,
+  "complete_bytes_include_payload_native_frame_and_m4_envelope": true,
+  "dataset_downloaded": false,
+  "decoy_candidate_streams_are_synthetic_and_not_codec_results": true,
+  "elapsed_seconds": 5.331110200000694,
+  "fixture_source": "archived M4 synthetic smoke only; no prospective measurement data",
+  "holdout_accessed": false,
+  "native_candidate_frame_reused_from_archived_synthetic_smoke": true,
+  "native_independent_decode_invocations": 10,
+  "sample_count": 256,
+  "saved_envelopes_verified_after_write": true,
+  "schema": "lrsc.p10-m4.native-selector-synthetic-test.v1",
+  "selection_fixture_note": "Only ZFP bytes/reconstruction are an actual native codec candidate. Other methods are deliberately oversized synthetic selector fixtures sharing the verified reconstruction; this test validates native winner routing, framing, decoder verification, gates, and accounting, not method performance.",
+  "selections": [
+    {
+      "candidate_count": 18,
+      "complete_saved_envelope_bytes": 433,
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "decoded_sha256": "1e06900c41756c0a3ff46bbbdb55b9c41ebf031f3c87ab78e771f9c6b3cf5c18",
+      "expected_complete_bytes": 433,
+      "m4_selector_framing_bytes": 13,
+      "metrics": {
+        "MAE": 0.000886717866247248,
+        "max_abs_error": 0.0028211481546120964,
+        "range_normalized_max": 0.0006535056106277174,
+        "relative_l2": 0.00023901365106231788
+      },
+      "native_framing_bytes": 44,
+      "native_m2b2_frame_bytes": 420,
+      "native_payload_bytes": 376,
+      "payload_sha256": "45ad0902d47c18056f87303e6b4cd11a7887aab95944b07e49cee65a36771534",
+      "saved_envelope_path": "selector_streams/Cstar__joint_relL2_and_range_normalized_Linf.m4s",
+      "saved_envelope_sha256": "2feec5338fa6cf85084dca7ddcb72f05adb01fa60b6751e2b84614981c33c892",
+      "saved_envelope_verification": "PASS",
+      "selected_method": "zfp_fixed_accuracy",
+      "selector": "C*"
+    },
+    {
+      "candidate_count": 20,
+      "complete_saved_envelope_bytes": 433,
+      "criterion": "joint_relL2_and_range_normalized_Linf",
+      "decoded_sha256": "1e06900c41756c0a3ff46bbbdb55b9c41ebf031f3c87ab78e771f9c6b3cf5c18",
+      "expected_complete_bytes": 433,
+      "m4_selector_framing_bytes": 13,
+      "metrics": {
+        "MAE": 0.000886717866247248,
+        "max_abs_error": 0.0028211481546120964,
+        "range_normalized_max": 0.0006535056106277174,
+        "relative_l2": 0.00023901365106231788
+      },
+      "native_framing_bytes": 44,
+      "native_m2b2_frame_bytes": 420,
+      "native_payload_bytes": 376,
+      "payload_sha256": "45ad0902d47c18056f87303e6b4cd11a7887aab95944b07e49cee65a36771534",
+      "saved_envelope_path": "selector_streams/Dstar__joint_relL2_and_range_normalized_Linf.m4s",
+      "saved_envelope_sha256": "2feec5338fa6cf85084dca7ddcb72f05adb01fa60b6751e2b84614981c33c892",
+      "saved_envelope_verification": "PASS",
+      "selected_method": "zfp_fixed_accuracy",
+      "selector": "D*"
+    },
+    {
+      "candidate_count": 18,
+      "complete_saved_envelope_bytes": 385,
+      "criterion": "relL2_only",
+      "decoded_sha256": "7d97756c355d0c0cd9ba5e6ad73ac315dac503142a83f671c1945592b815199c",
+      "expected_complete_bytes": 385,
+      "m4_selector_framing_bytes": 13,
+      "metrics": {
+        "MAE": 0.0030280872056043535,
+        "max_abs_error": 0.01097383288297138,
+        "range_normalized_max": 0.0025420364213728434,
+        "relative_l2": 0.0008274992244332616
+      },
+      "native_framing_bytes": 44,
+      "native_m2b2_frame_bytes": 372,
+      "native_payload_bytes": 328,
+      "payload_sha256": "f6c7f41e435b869d371f89fc7057ea3c945ccab0ab8fbf9bf2f55ba3a3616b94",
+      "saved_envelope_path": "selector_streams/Cstar__relL2_only.m4s",
+      "saved_envelope_sha256": "bddbf0d78ff0717686bca21e8f6630bd536205b215dc80879715f060f20f159e",
+      "saved_envelope_verification": "PASS",
+      "selected_method": "zfp_fixed_accuracy",
+      "selector": "C*"
+    },
+    {
+      "candidate_count": 20,
+      "complete_saved_envelope_bytes": 385,
+      "criterion": "relL2_only",
+      "decoded_sha256": "7d97756c355d0c0cd9ba5e6ad73ac315dac503142a83f671c1945592b815199c",
+      "expected_complete_bytes": 385,
+      "m4_selector_framing_bytes": 13,
+      "metrics": {
+        "MAE": 0.0030280872056043535,
+        "max_abs_error": 0.01097383288297138,
+        "range_normalized_max": 0.0025420364213728434,
+        "relative_l2": 0.0008274992244332616
+      },
+      "native_framing_bytes": 44,
+      "native_m2b2_frame_bytes": 372,
+      "native_payload_bytes": 328,
+      "payload_sha256": "f6c7f41e435b869d371f89fc7057ea3c945ccab0ab8fbf9bf2f55ba3a3616b94",
+      "saved_envelope_path": "selector_streams/Dstar__relL2_only.m4s",
+      "saved_envelope_sha256": "bddbf0d78ff0717686bca21e8f6630bd536205b215dc80879715f060f20f159e",
+      "saved_envelope_verification": "PASS",
+      "selected_method": "zfp_fixed_accuracy",
+      "selector": "D*"
+    }
+  ],
+  "series_id": "uci_791__TP2__00",
+  "status": "PASS_NATIVE_CODEC_WINS_CSTAR_AND_DSTAR"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "V3_P0_SCOPING_ONLY",
+  "historical_development_cases": 96,
+  "new_development_cases": 0,
+  "final_test_cases_evaluated": 0,
+  "zero_operator_outputs": 84,
+  "nonzero_operator_outputs": 12,
+  "spectral_spatial_identity_passed": true,
+  "zero_majority_cases": 96,
+  "nonzero_case_mean_preimage_nonzeros": 5.333333333333333,
+  "nonzero_case_mean_output_nonzeros": 13.583333333333334,
+  "maximum_source_blind_output_error": 2.8850795332317217e-16,
+  "maximum_source_blind_preimage_error": 1.3531496947490151e-14,
+  "source_sha256": "6da4c079da6edb2251773e616b7c97a9342b296862fc34dd8dadf16454e7a8bd",
+  "historical_data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "scope": "Algebraic and numerical feasibility only. No quantized coefficients, serialized file sizes, or codec superiority established.",
+  "next_required_controls": [
+    "Zero-output baseline",
+    "Direct sparse output coding",
+    "Sparse preimage coding",
+    "FP16/FP32 and Zstandard",
+    "Independent decoder",
+    "Nondegenerate prospective evaluation data",
+    "Complete index and coefficient byte accounting"
+  ]
+}

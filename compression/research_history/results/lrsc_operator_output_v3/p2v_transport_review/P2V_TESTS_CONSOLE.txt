@@ -1,0 +1,31 @@
+test_01_exact_https (test_p2v.Tests.test_01_exact_https) ... ok
+test_02_redirect_rejected (test_p2v.Tests.test_02_redirect_rejected) ... ok
+test_03_http_rejected (test_p2v.Tests.test_03_http_rejected) ... ok
+test_04_host_rejected (test_p2v.Tests.test_04_host_rejected) ... ok
+test_05_wrong_port_rejected (test_p2v.Tests.test_05_wrong_port_rejected) ... ok
+test_06_query_rejected_even_matching (test_p2v.Tests.test_06_query_rejected_even_matching) ... ok
+test_07_head_ok (test_p2v.Tests.test_07_head_ok) ... ok
+test_08_bad_status (test_p2v.Tests.test_08_bad_status) ... ok
+test_09_no_get (test_p2v.Tests.test_09_no_get) ... ok
+test_10_html_rejected (test_p2v.Tests.test_10_html_rejected) ... ok
+test_11_length_cap (test_p2v.Tests.test_11_length_cap) ... ok
+test_12_length_invalid (test_p2v.Tests.test_12_length_invalid) ... ok
+test_13_header_smuggling_rejected (test_p2v.Tests.test_13_header_smuggling_rejected) ... ok
+test_14_header_budget (test_p2v.Tests.test_14_header_budget) ... ok
+test_15_injected_head_never_reads_body (test_p2v.Tests.test_15_injected_head_never_reads_body) ... ok
+test_16_injected_redirect_detected (test_p2v.Tests.test_16_injected_redirect_detected) ... ok
+test_17_redirect_handler_disallows (test_p2v.Tests.test_17_redirect_handler_disallows) ... ok
+test_18_single_pass_chunks (test_p2v.Tests.test_18_single_pass_chunks) ... ok
+test_19_body_cap (test_p2v.Tests.test_19_body_cap) ... ok
+test_20_short_body (test_p2v.Tests.test_20_short_body) ... ok
+test_21_empty_body (test_p2v.Tests.test_21_empty_body) ... ok
+test_22_wrong_body_type (test_p2v.Tests.test_22_wrong_body_type) ... ok
+test_23_atomic_create (test_p2v.Tests.test_23_atomic_create) ... ok
+test_24_atomic_refuses_overwrite (test_p2v.Tests.test_24_atomic_refuses_overwrite) ... ok
+test_25_no_empty_atomic_snapshot (test_p2v.Tests.test_25_no_empty_atomic_snapshot) ... ok
+test_26_no_head_content_hash_claim (test_p2v.Tests.test_26_no_head_content_hash_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.008s
+
+OK

@@ -1,0 +1,2 @@
+Running as unit: run-p5453-i5747.scope; invocation ID: c32739de22a243359b831b2f6c818607
+{"decoded_bytes": 480, "decoded_sha256": "0c9e6de86eda69405c1b361109bb8bd841bda50a079d9ac20883342608d88c1b", "m2b2_parameter": "0", "method": "fpzip_lossless", "samples": 60, "status": "PASS"}

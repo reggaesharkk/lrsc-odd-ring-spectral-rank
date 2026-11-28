@@ -1,0 +1,469 @@
+{
+  "D_drive_native_library_hashes": {
+    "libfpzip.so.1": {
+      "access_status": "NOT_FRESHLY_ACCESSIBLE_FROM_WINDOWS: OSError: [WinError 1920] The file cannot be accessed by the system: 'D:\\\\2111\\\\future_work\\\\lrsc_operator_output_v3\\\\p10_m2b2\\\\native_build\\\\fpzip\\\\lib\\\\libfpzip.so.1'",
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "fresh_hash_from_windows_on_D_drive": false,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_build\\fpzip\\lib\\libfpzip.so.1",
+      "recorded_m2b2_bytes": 214152,
+      "recorded_m2b2_sha256": "2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc"
+    },
+    "libzfp.so.1": {
+      "access_status": "NOT_FRESHLY_ACCESSIBLE_FROM_WINDOWS: OSError: [WinError 1920] The file cannot be accessed by the system: 'D:\\\\2111\\\\future_work\\\\lrsc_operator_output_v3\\\\p10_m2b2\\\\native_build\\\\zfp\\\\lib\\\\libzfp.so.1'",
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "fresh_hash_from_windows_on_D_drive": false,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_build\\zfp\\lib\\libzfp.so.1",
+      "recorded_m2b2_bytes": 351584,
+      "recorded_m2b2_sha256": "081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108"
+    },
+    "libzstd.so": {
+      "access_status": "FRESHLY_HASHED_FROM_WINDOWS",
+      "actual_bytes": 1034416,
+      "actual_sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b",
+      "fresh_hash_from_windows_on_D_drive": true,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_codecs\\sz3\\lib\\libzstd.so",
+      "recorded_m2b2_bytes": 1034416,
+      "recorded_m2b2_sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b"
+    }
+  },
+  "archive": {
+    "actual_sha256": "116e5f8fe49359b45cbbd4c11c2c5287575c4123f1ec7ec9e1671cea9b4080e7",
+    "expected_sha256": "116e5f8fe49359b45cbbd4c11c2c5287575c4123f1ec7ec9e1671cea9b4080e7",
+    "internal_manifest_checks": [
+      {
+        "actual_sha256": "731074df43563cf2cb142b93e4a40856b652bfd3520ce6e3f81af94bc5436df7",
+        "archive_and_extracted_match": true,
+        "bytes": 3030,
+        "expected_sha256": "731074df43563cf2cb142b93e4a40856b652bfd3520ce6e3f81af94bc5436df7",
+        "path": "CODEX_M4_PREFREEZE_TASK.md"
+      },
+      {
+        "actual_sha256": "e9557ffc1594e098f00d358df66152804e5105611230ef7fe40971a5d2e37d8c",
+        "archive_and_extracted_match": true,
+        "bytes": 7809,
+        "expected_sha256": "e9557ffc1594e098f00d358df66152804e5105611230ef7fe40971a5d2e37d8c",
+        "path": "LRSC_TECHNICAL_CLOSURE_THROUGH_M3B.md"
+      },
+      {
+        "actual_sha256": "c66a7443d7c03a1acdd6bd850fdb7c8bc107ef2303a9d9ab4c16e135d39c5953",
+        "archive_and_extracted_match": true,
+        "bytes": 3227,
+        "expected_sha256": "c66a7443d7c03a1acdd6bd850fdb7c8bc107ef2303a9d9ab4c16e135d39c5953",
+        "path": "M3B_REPORT_LEVEL_REAUDIT.json"
+      },
+      {
+        "actual_sha256": "c38796d63d9906a239d79d14e37694d68fef0f9a4fda8ae63a6d3788fec804b9",
+        "archive_and_extracted_match": true,
+        "bytes": 12373,
+        "expected_sha256": "c38796d63d9906a239d79d14e37694d68fef0f9a4fda8ae63a6d3788fec804b9",
+        "path": "P10_M4_TELEMETRY_PROTOCOL_DRAFT_v0_1.md"
+      },
+      {
+        "actual_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b",
+        "archive_and_extracted_match": true,
+        "bytes": 11118,
+        "expected_sha256": "8a767e1984b622d490492e59741bb24e8685aa9e5b08407f6be3b00a1503c59b",
+        "path": "PROPOSED_TELEMETRY_COORDINATES.csv"
+      }
+    ],
+    "matches": true,
+    "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_prefreeze_runtime_revision_20261125\\LRSC_P10_M4_Closure_And_PreFreeze.zip",
+    "source_download_available": true,
+    "source_download_path": "C:\\Users\\Asus\\Downloads\\LRSC_P10_M4_Closure_And_PreFreeze.zip",
+    "source_download_sha256": "116e5f8fe49359b45cbbd4c11c2c5287575c4123f1ec7ec9e1671cea9b4080e7",
+    "source_matches_copy": true
+  },
+  "blosc2_package_file_hashes": {
+    "all_files_match": true,
+    "comparison_sha256": "ba180186294f5c473715a6b2fddbf5f52b41958f1343bc15693effc4eff6d768",
+    "file_inventory_csv": "P10_M4_BLOSC2_PACKAGE_FILE_HASHES_V4.csv",
+    "file_inventory_csv_sha256": "47a00b346ad8eb0b96c0a6d93229a329022222a8c018f9f60aa3bcfd30fb6a42",
+    "mismatch_cause": "Platform-dependent pathlib component sort order; no package files changed.",
+    "status": "ALL_BLOSC2_PACKAGE_FILES_IDENTICAL; aggregate mismatch is hashing-order procedure"
+  },
+  "candidate_status": "NOT_APPROVED_NOT_FROZEN",
+  "copied_reference_trees": [
+    {
+      "copy": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_prefreeze_runtime_revision_20261125\\references\\m3b\\scripts",
+      "files": [
+        {
+          "copy_exists": true,
+          "copy_sha256": "84a158a1b728bf68e97a06420a3f32fe53e7e82ec89938b717140920a34290b1",
+          "match": true,
+          "path": "run_classical_m3b.py",
+          "source_exists": true,
+          "source_sha256": "84a158a1b728bf68e97a06420a3f32fe53e7e82ec89938b717140920a34290b1"
+        },
+        {
+          "copy_exists": true,
+          "copy_sha256": "e678274e048f79996626115104ee4f9f82938f8ebc1b9fea1a835b80db7c856b",
+          "match": true,
+          "path": "run_native_m3b.py",
+          "source_exists": true,
+          "source_sha256": "e678274e048f79996626115104ee4f9f82938f8ebc1b9fea1a835b80db7c856b"
+        },
+        {
+          "copy_exists": true,
+          "copy_sha256": "c9d7ba14ac8771707a4565c62427702a959f95aab1ef7da2beb4bb1f9644552c",
+          "match": true,
+          "path": "m3b_encoders.py",
+          "source_exists": true,
+          "source_sha256": "c9d7ba14ac8771707a4565c62427702a959f95aab1ef7da2beb4bb1f9644552c"
+        },
+        {
+          "copy_exists": true,
+          "copy_sha256": "6c341eb3f5f0f0bdb40a712b8781ae29b573ec7c0b54897f51c49dce9b2c93ea",
+          "match": true,
+          "path": "m3b_wire.py",
+          "source_exists": true,
+          "source_sha256": "6c341eb3f5f0f0bdb40a712b8781ae29b573ec7c0b54897f51c49dce9b2c93ea"
+        },
+        {
+          "copy_exists": true,
+          "copy_sha256": "8168436677bc111b23dc747f018e87431636bf1e830d77b2299b7e2e7585d3be",
+          "match": true,
+          "path": "blosc2_remote.py",
+          "source_exists": true,
+          "source_sha256": "8168436677bc111b23dc747f018e87431636bf1e830d77b2299b7e2e7585d3be"
+        },
+        {
+          "copy_exists": true,
+          "copy_sha256": "26c7a8e3d3b2519edbaac256843dad26499e0f1db4d5d96fb4cf75e60fb8129d",
+          "match": true,
+          "path": "blosc2_worker.py",
+          "source_exists": true,
+          "source_sha256": "26c7a8e3d3b2519edbaac256843dad26499e0f1db4d5d96fb4cf75e60fb8129d"
+        }
+      ],
+      "match": true,
+      "original": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\scripts",
+      "selected_file_count": 6
+    },
+    {
+      "changed_or_unmatched_copies": [],
+      "copied_files": 12,
+      "copied_files_are_byte_exact_subset": true,
+      "copy": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_prefreeze_runtime_revision_20261125\\references\\m3b\\frozen_m2a",
+      "intentionally_not_copied": [
+        "fixtures/affine.f64",
+        "fixtures/chirp.f64",
+        "fixtures/decimal_sensor.f64",
+        "fixtures/index.json",
+        "fixtures/large_offset.f64",
+        "fixtures/near_zero_blocks.f64",
+        "fixtures/piecewise_linear.f64",
+        "fixtures/random_walk.f64",
+        "fixtures/rough_noise.f64",
+        "fixtures/single_spike.f64",
+        "fixtures/smooth_sine.f64",
+        "fixtures/steps.f64",
+        "fixtures/tail2.f64",
+        "fixtures/zero.f64"
+      ],
+      "original": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\references\\frozen_m2a",
+      "original_files": 26
+    },
+    {
+      "changed_or_unmatched_copies": [],
+      "copied_files": 2,
+      "copied_files_are_byte_exact_subset": true,
+      "copy": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_prefreeze_runtime_revision_20261125\\references\\m3b\\frozen_m2b1",
+      "intentionally_not_copied": [
+        "LRSC_P10_M2A_Raw_Signal_Development.zip",
+        "local_evidence/P10_M2B1_CASES.csv",
+        "local_evidence/P10_M2B1_SHA256.txt",
+        "local_evidence/P10_M2B1_SUMMARY.json",
+        "local_evidence/primary_streams/affine_curvature.bin",
+        "local_evidence/primary_streams/affine_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/affine_dct.bin",
+        "local_evidence/primary_streams/affine_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/affine_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/affine_dst.bin",
+        "local_evidence/primary_streams/affine_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/affine_lossless_zstd.bin",
+        "local_evidence/primary_streams/chirp_curvature.bin",
+        "local_evidence/primary_streams/chirp_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/chirp_dct.bin",
+        "local_evidence/primary_streams/chirp_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/chirp_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/chirp_dst.bin",
+        "local_evidence/primary_streams/chirp_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/chirp_lossless_zstd.bin",
+        "local_evidence/primary_streams/decimal_sensor_curvature.bin",
+        "local_evidence/primary_streams/decimal_sensor_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/decimal_sensor_dct.bin",
+        "local_evidence/primary_streams/decimal_sensor_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/decimal_sensor_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/decimal_sensor_dst.bin",
+        "local_evidence/primary_streams/decimal_sensor_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/decimal_sensor_lossless_zstd.bin",
+        "local_evidence/primary_streams/large_offset_curvature.bin",
+        "local_evidence/primary_streams/large_offset_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/large_offset_dct.bin",
+        "local_evidence/primary_streams/large_offset_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/large_offset_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/large_offset_dst.bin",
+        "local_evidence/primary_streams/large_offset_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/large_offset_lossless_zstd.bin",
+        "local_evidence/primary_streams/near_zero_blocks_curvature.bin",
+        "local_evidence/primary_streams/near_zero_blocks_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/near_zero_blocks_dct.bin",
+        "local_evidence/primary_streams/near_zero_blocks_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/near_zero_blocks_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/near_zero_blocks_dst.bin",
+        "local_evidence/primary_streams/near_zero_blocks_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/near_zero_blocks_lossless_zstd.bin",
+        "local_evidence/primary_streams/piecewise_linear_curvature.bin",
+        "local_evidence/primary_streams/piecewise_linear_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/piecewise_linear_dct.bin",
+        "local_evidence/primary_streams/piecewise_linear_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/piecewise_linear_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/piecewise_linear_dst.bin",
+        "local_evidence/primary_streams/piecewise_linear_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/piecewise_linear_lossless_zstd.bin",
+        "local_evidence/primary_streams/random_walk_curvature.bin",
+        "local_evidence/primary_streams/random_walk_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/random_walk_dct.bin",
+        "local_evidence/primary_streams/random_walk_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/random_walk_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/random_walk_dst.bin",
+        "local_evidence/primary_streams/random_walk_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/random_walk_lossless_zstd.bin",
+        "local_evidence/primary_streams/rough_noise_curvature.bin",
+        "local_evidence/primary_streams/rough_noise_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/rough_noise_dct.bin",
+        "local_evidence/primary_streams/rough_noise_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/rough_noise_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/rough_noise_dst.bin",
+        "local_evidence/primary_streams/rough_noise_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/rough_noise_lossless_zstd.bin",
+        "local_evidence/primary_streams/single_spike_curvature.bin",
+        "local_evidence/primary_streams/single_spike_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/single_spike_dct.bin",
+        "local_evidence/primary_streams/single_spike_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/single_spike_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/single_spike_dst.bin",
+        "local_evidence/primary_streams/single_spike_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/single_spike_lossless_zstd.bin",
+        "local_evidence/primary_streams/smooth_sine_curvature.bin",
+        "local_evidence/primary_streams/smooth_sine_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/smooth_sine_dct.bin",
+        "local_evidence/primary_streams/smooth_sine_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/smooth_sine_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/smooth_sine_dst.bin",
+        "local_evidence/primary_streams/smooth_sine_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/smooth_sine_lossless_zstd.bin",
+        "local_evidence/primary_streams/steps_curvature.bin",
+        "local_evidence/primary_streams/steps_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/steps_dct.bin",
+        "local_evidence/primary_streams/steps_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/steps_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/steps_dst.bin",
+        "local_evidence/primary_streams/steps_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/steps_lossless_zstd.bin",
+        "local_evidence/primary_streams/tail2_curvature.bin",
+        "local_evidence/primary_streams/tail2_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/tail2_dct.bin",
+        "local_evidence/primary_streams/tail2_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/tail2_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/tail2_dst.bin",
+        "local_evidence/primary_streams/tail2_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/tail2_lossless_zstd.bin",
+        "local_evidence/primary_streams/zero_curvature.bin",
+        "local_evidence/primary_streams/zero_curvature_outer_zstd.bin",
+        "local_evidence/primary_streams/zero_dct.bin",
+        "local_evidence/primary_streams/zero_dct_outer_zstd.bin",
+        "local_evidence/primary_streams/zero_dense_shuffle_zstd.bin",
+        "local_evidence/primary_streams/zero_dst.bin",
+        "local_evidence/primary_streams/zero_dst_outer_zstd.bin",
+        "local_evidence/primary_streams/zero_lossless_zstd.bin"
+      ],
+      "original": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\references\\frozen_m2b1",
+      "original_files": 110
+    },
+    {
+      "changed_or_unmatched_copies": [],
+      "copied_files": 5,
+      "copied_files_are_byte_exact_subset": true,
+      "copy": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_prefreeze_runtime_revision_20261125\\references\\m3b\\m2b2_native",
+      "intentionally_not_copied": [],
+      "original": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\references\\m2b2_native",
+      "original_files": 5
+    }
+  ],
+  "dataset_access": false,
+  "github_or_cloud_changes": false,
+  "historical_evidence_modified": false,
+  "holdout_access": false,
+  "independence": "UNRESOLVED; user attestation and provenance review are still required.",
+  "license_and_source_layout": "Metadata/license claims are copied from the supplied draft; exact official endpoint, license evidence, archive/member layout, file names and full headers remain pending review.",
+  "m3b_local_evidence_manifest": {
+    "all_entries_match": true,
+    "entries_declared": 892,
+    "entries_parsed": 892,
+    "manifest_sha256": "0ba38e0f44203991ce311d5b7a0f43918e953a4a86d8639a0e2dcbf0c069f515",
+    "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\P10_M3B_EVIDENCE_SHA256.txt"
+  },
+  "m3b_uploaded_report_level_audit": {
+    "cases_checked": 480,
+    "checks": [
+      {
+        "actual": {
+          "bytes": 514593,
+          "sha256": "9fde292aa434cac9d7a67d09542dbf79b4131e98f1ceb37577a0eaeda7c353f1"
+        },
+        "expected": {
+          "bytes": 514593,
+          "sha256": "9fde292aa434cac9d7a67d09542dbf79b4131e98f1ceb37577a0eaeda7c353f1"
+        },
+        "match": true,
+        "path": "P10_M3B_CASES.csv"
+      },
+      {
+        "actual": {
+          "bytes": 17670,
+          "sha256": "627f1939e96f720c0b883d781ac4234c0549da98162f2d1fef627371cfca89a5"
+        },
+        "expected": {
+          "bytes": 17670,
+          "sha256": "627f1939e96f720c0b883d781ac4234c0549da98162f2d1fef627371cfca89a5"
+        },
+        "match": true,
+        "path": "P10_M3B_ABLATION.csv"
+      },
+      {
+        "actual": {
+          "bytes": 26080,
+          "sha256": "71df92c8f06affad04efe7750e4a055544cc79ca03110a9d6e219776f7e5c035"
+        },
+        "expected": {
+          "bytes": 26080,
+          "sha256": "71df92c8f06affad04efe7750e4a055544cc79ca03110a9d6e219776f7e5c035"
+        },
+        "match": true,
+        "path": "P10_M3B_REGIME_BLOCKS.csv"
+      },
+      {
+        "actual": {
+          "bytes": 129630,
+          "sha256": "018e0e3179afb1abf41afa57323246d918bf6bf5084f97e4ec71812845909107"
+        },
+        "expected": {
+          "bytes": 129630,
+          "sha256": "018e0e3179afb1abf41afa57323246d918bf6bf5084f97e4ec71812845909107"
+        },
+        "match": true,
+        "path": "P10_M3B_SUMMARY.json"
+      },
+      {
+        "actual": {
+          "bytes": 18565,
+          "sha256": "9f89370483dd9f4cbf14931c7b3dcfc8779d273af3496748463d271dd0aebfdf"
+        },
+        "expected": {
+          "bytes": 18565,
+          "sha256": "9f89370483dd9f4cbf14931c7b3dcfc8779d273af3496748463d271dd0aebfdf"
+        },
+        "match": true,
+        "path": "P10_M3B_ENVIRONMENT.json"
+      },
+      {
+        "actual": {
+          "bytes": 58457,
+          "sha256": "a2b1c5f4e263f0589676ecc4b468321b7b844acc7ab11d4dfc15d8d70e6c1187"
+        },
+        "expected": {
+          "bytes": 58457,
+          "sha256": "a2b1c5f4e263f0589676ecc4b468321b7b844acc7ab11d4dfc15d8d70e6c1187"
+        },
+        "match": true,
+        "path": "P10_M3B_INPUT_MANIFEST.json"
+      },
+      {
+        "actual": {
+          "bytes": 5807,
+          "sha256": "701e72b3bc0ef5d14a89e84d0bce4d3f6fac82edfb613b4d39d874fcf71aca49"
+        },
+        "expected": {
+          "bytes": 5807,
+          "sha256": "701e72b3bc0ef5d14a89e84d0bce4d3f6fac82edfb613b4d39d874fcf71aca49"
+        },
+        "match": true,
+        "path": "P10_M3B_TECHNICAL_REPORT.md"
+      },
+      {
+        "actual": {
+          "bytes": 1902,
+          "sha256": "6205a9407148e95ec609797933b98b677a506c92bc7969c170feaf29b7454b38"
+        },
+        "expected": {
+          "bytes": 1902,
+          "sha256": "6205a9407148e95ec609797933b98b677a506c92bc7969c170feaf29b7454b38"
+        },
+        "match": true,
+        "path": "RUN_M3B.ps1"
+      }
+    ],
+    "payload_replay": false,
+    "status": "M3B_REPORT_LEVEL_REAUDIT_PASS_NOT_PAYLOAD_REPLAY"
+  },
+  "native_binary_hashes": {
+    "fpzip": {
+      "actual_sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee",
+      "bytes": 71544,
+      "matches_build_record": true,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_codecs\\bin\\fpzip",
+      "recorded_sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee"
+    },
+    "sz3": {
+      "actual_sha256": "7b7d9b59f6117889ac0aafd67ba8126da11cef29de3dfeb11e163978a6c3180a",
+      "bytes": 3137104,
+      "matches_build_record": true,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_codecs\\bin\\sz3",
+      "recorded_sha256": "7b7d9b59f6117889ac0aafd67ba8126da11cef29de3dfeb11e163978a6c3180a"
+    },
+    "sz3_m2b2_helper": {
+      "actual_sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d",
+      "bytes": 942600,
+      "matches_build_record": true,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_codecs\\bin\\sz3_m2b2_helper",
+      "recorded_sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+    },
+    "zfp": {
+      "actual_sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30",
+      "bytes": 72752,
+      "matches_build_record": true,
+      "path": "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m2b2\\native_codecs\\bin\\zfp",
+      "recorded_sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30"
+    }
+  },
+  "network_or_prospective_download": false,
+  "schema": "P10-M4-PRECHECK-v0.1",
+  "status": "PASS_PREFREEZE_AUDIT_WITH_OPEN_ITEMS",
+  "synthetic_preflight": {
+    "evidence_bytes": 1529,
+    "evidence_path": "P10_M4_TESTS.txt",
+    "evidence_sha256": "ad2eb98651b2ab7895443746f0aeba3a3a7990e4618df5c00d05443786b43ae4",
+    "status": "PASS",
+    "test_count": 10
+  },
+  "wsl_execution": "CHILD_BASH_RUNTIME_DIAGNOSTICS_PASS; exact M2b2 LD_LIBRARY_PATH order applied; all ldd-resolved dependency paths and hashes match P10_M2B2_ENVIRONMENT.json, with every D:-resident runtime library also cross-checked against P10_M2B2_EVIDENCE_SHA256.txt; no codec was executed.",
+  "wsl_runtime_validation": {
+    "alternate_installed_zfp_copy_matches_historical_hash": true,
+    "diagnostic_log": "P10_M4_RUNTIME_DIAGNOSTICS_V4.txt",
+    "diagnostic_log_sha256": "c0216def77f5790971f21dc472930d06169c55c8079cb4f2c9bae95d510ebc0f",
+    "direct_dependencies_verified": 18,
+    "evidence_json": "P10_M4_RUNTIME_VALIDATION_V4.json",
+    "evidence_sha256": "9bc57559b9f267ddd741d7d50c3b2cb3c493d562d1ec7896414b2950d17d2045",
+    "historical_m2b2_evidence_manifest_sha256": "19b8d756463cfaeca446d71f699826986417140433a31cb1ef4b0dc2fd2f4cea",
+    "ldd_executables": {
+      "fpzip": "PASS",
+      "sz3": "PASS",
+      "sz3_m2b2_helper": "PASS",
+      "zfp": "PASS"
+    },
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,2 @@
+Running as unit: run-p5412-i5706.scope; invocation ID: a6059ead4f1e4dff9287f33eb0532ccf
+{"decoded_bytes": 2048, "decoded_sha256": "e8a795dd3bbfdc44128791f3e251fc7975e6ce32e517c947a6b4e6dd3c304ffc", "m2b2_parameter": "0.001", "method": "sz3_rel", "samples": 256, "status": "PASS"}

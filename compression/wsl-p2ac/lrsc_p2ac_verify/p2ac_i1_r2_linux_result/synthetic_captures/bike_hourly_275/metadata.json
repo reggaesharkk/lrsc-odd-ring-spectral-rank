@@ -1,0 +1,19 @@
+{
+  "body_length": 9909,
+  "csv_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+  "excluded_slots": 1,
+  "headers": {
+    "declared_encoding": null,
+    "declared_length": 9909,
+    "declared_mime": null,
+    "transfer_encoding": null
+  },
+  "live_network_used": false,
+  "member_sha256": "be1267253221a9d9f20f1d3162d16ff4bc4d1b92c4fa249a20bacc94fd4e4d2d",
+  "origin": "INJECTED_TEST_RESPONSE_ONLY",
+  "preregistration_frozen": false,
+  "sha256": "9ba09d5bd2587eaffb0a987a96caaf7efd47274bda5dc7c5f87ea3841da68eed",
+  "source_id": "bike_hourly_275",
+  "url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+  "valid_slots": 31
+}

@@ -1,0 +1,7 @@
+{
+  "no_holdout_access": true,
+  "p2l_embedded_manifest_checks_verified": 5,
+  "p2l_snapshot_archive_sha256": "a64376ab5774ec55437e09adb006577a2fcee94ebcb0bf80a624e5d86de49d1d",
+  "p2y_evidence_sha256_file": "4db0ee386ad7a3a9e2e0bf5373cb1dbadb99d7a78c6edd56cb8df9361a5a09ce",
+  "source_status": "previously explored development and synthetic fixtures; no new data"
+}

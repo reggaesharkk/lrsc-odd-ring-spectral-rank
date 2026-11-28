@@ -1,0 +1,66 @@
+{
+  "status": "planned_pending_native_build_permission",
+  "platform_preference": "Ubuntu WSL, native ARM64 build",
+  "input_source": "references/m2a/fixtures/*.f64",
+  "input_policy": "Use the 13 exact hash-pinned little-endian binary64 files from the verified M2a archive; never regenerate them.",
+  "series_policy": "Compress each complete series as one native codec object. Do not apply M2a/M2b1 256-sample blocking.",
+  "thresholds": [0.1, 0.01, 0.001, 0.0001, 0.00001],
+  "criteria": ["relL2_only", "joint_relL2_and_range_normalized_Linf"],
+  "metrics": {
+    "relative_l2": "sqrt(sum((x-xhat)^2))/sqrt(sum(x^2)); zero denominator yields 0 only for exact reconstruction, otherwise infinity.",
+    "range_normalized_max": "max(abs(x-xhat))/(max(x)-min(x)); zero range yields 0 only for exact reconstruction, otherwise infinity.",
+    "mae": "sum(abs(x-xhat))/sample_count"
+  },
+  "methods": {
+    "zfp_fixed_accuracy": {
+      "upstream": "https://github.com/LLNL/zfp",
+      "tag": "1.0.1",
+      "expected_commit_prefix": "f40868a",
+      "mode": "fixed accuracy (-a); use native stream header (-h)",
+      "parameter_search": "Start from a sufficient absolute-error bound derived from the requested measured metric; test actual independent decode; geometric bracket followed by deterministic bisection. Retain only candidates that pass the requested measured criterion."
+    },
+    "sz3_abs": {
+      "upstream": "https://github.com/szcompressor/SZ3",
+      "tag": "v3.3.2",
+      "expected_commit_prefix": "0ebe6fa",
+      "mode": "Official SZ3 v3.3.2 C++ API wrapper, Config errorBoundMode=EB_ABS; wrapper uses the official allocating SZ_compress API and its SZ_compress_size_bound buffer.",
+      "parameter_search": "Start from a sufficient absolute-error bound derived from the requested measured metric; test actual independent decode; geometric bracket followed by deterministic bisection. Retain only candidates that pass the requested measured criterion."
+    },
+    "sz3_rel": {
+      "upstream": "https://github.com/szcompressor/SZ3",
+      "tag": "v3.3.2",
+      "expected_commit_prefix": "0ebe6fa",
+      "mode": "Official SZ3 v3.3.2 C++ API wrapper, Config errorBoundMode=EB_REL; wrapper uses the official allocating SZ_compress API and its SZ_compress_size_bound buffer.",
+      "parameter_search": "Start from a sufficient range-relative bound derived from the requested measured metric; test actual independent decode; geometric bracket followed by deterministic bisection. Retain only candidates that pass the requested measured criterion."
+    },
+    "fpzip_lossless": {
+      "upstream": "https://github.com/LLNL/fpzip",
+      "tag": "1.3.0",
+      "expected_commit_prefix": "4a539c0",
+      "mode": "lossless, full 64-bit precision, native stream metadata enabled",
+      "admission": "Independent decode must exactly reproduce the 13 original files byte-for-byte."
+    }
+  },
+  "charged_outer_frame": {
+    "format": "<8sBBBBQQdI header followed by payload and uint32 payload CRC-32/ISO-HDLC",
+    "header_bytes": 40,
+    "payload_crc_bytes": 4,
+    "total_outer_metadata_bytes": 44,
+    "purpose": "Carry magic/version, codec and mode IDs, binary64 type, sample count, native payload length, parameter, header CRC, and payload CRC.",
+    "timing": "Encoder/decoder wall time is measured around native codec CLI or official API-helper processes. Framing time is reported separately. Parameter-search time is also reported."
+  },
+  "build_settings": {
+    "cmake_build_type": "Release",
+    "c_flags_release": "-O3 -DNDEBUG",
+    "cxx_flags_release": "-O3 -DNDEBUG",
+    "fast_math": false,
+    "openmp": false,
+    "threads": 1,
+    "max_parallel_jobs": 1,
+    "zfp_with_openmp": false,
+    "fpzip_cmake_policy_version_minimum": "3.5 (CMake 4.2 compatibility; upstream source unchanged)",
+    "sz3_api_wrapper": "sz3_m2b2_helper.cpp compiled with g++ -std=c++17 -O3 -DNDEBUG; links the pinned official SZ3 v3.3.2 public API and its bundled zstd.",
+    "source_builds_in_workspace": true
+  },
+  "decoder_distribution": "Report executable and unique shared-library dependency sizes separately from per-stream bytes; do not charge decoder binaries to each stream."
+}

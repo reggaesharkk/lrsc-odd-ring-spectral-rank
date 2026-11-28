@@ -1,0 +1,15 @@
+test_absolute_slot_indices_not_reassigned (test_p2t.TestP2T.test_absolute_slot_indices_not_reassigned) ... ok
+test_duplicate_source_rejected (test_p2t.TestP2T.test_duplicate_source_rejected) ... ok
+test_invalid_fixed_slot_not_replaced (test_p2t.TestP2T.test_invalid_fixed_slot_not_replaced) ... ok
+test_missing_method_rejected (test_p2t.TestP2T.test_missing_method_rejected) ... ok
+test_no_mutation_of_archive_bytes (test_p2t.TestP2T.test_no_mutation_of_archive_bytes) ... ok
+test_not_bytes_rejected (test_p2t.TestP2T.test_not_bytes_rejected) ... ok
+test_report_paired_accounting (test_p2t.TestP2T.test_report_paired_accounting) ... ok
+test_short_source_fails (test_p2t.TestP2T.test_short_source_fails) ... ok
+test_two_slots_seven_methods (test_p2t.TestP2T.test_two_slots_seven_methods) ... ok
+test_zero_sources_rejected (test_p2t.TestP2T.test_zero_sources_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.009s
+
+OK

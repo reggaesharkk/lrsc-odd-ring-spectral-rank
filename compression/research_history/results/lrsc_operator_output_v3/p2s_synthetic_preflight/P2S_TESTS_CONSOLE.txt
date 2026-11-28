@@ -1,0 +1,17 @@
+test_fixture_columns (test_p2s.TestP2S.test_fixture_columns) ... ok
+test_fixture_count (test_p2s.TestP2S.test_fixture_count) ... ok
+test_fixture_hashes_deterministic (test_p2s.TestP2S.test_fixture_hashes_deterministic) ... ok
+test_fixture_member_names (test_p2s.TestP2S.test_fixture_member_names) ... ok
+test_fixture_nested_gzip (test_p2s.TestP2S.test_fixture_nested_gzip) ... ok
+test_fixture_stable (test_p2s.TestP2S.test_fixture_stable) ... ok
+test_fixture_zip_valid (test_p2s.TestP2S.test_fixture_zip_valid) ... ok
+test_frozen_portable_present (test_p2s.TestP2S.test_frozen_portable_present) ... ok
+test_no_duplicates (test_p2s.TestP2S.test_no_duplicates) ... ok
+test_nonconstant_next_window (test_p2s.TestP2S.test_nonconstant_next_window) ... ok
+test_sparse_control_present (test_p2s.TestP2S.test_sparse_control_present) ... ok
+test_zero_window (test_p2s.TestP2S.test_zero_window) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.223s
+
+OK

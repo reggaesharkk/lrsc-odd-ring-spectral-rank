@@ -1,0 +1,29 @@
+test_01_source_ids (test_p2aa.TestP2AA.test_01_source_ids) ... ok
+test_02_appliance_positive (test_p2aa.TestP2AA.test_02_appliance_positive) ... ok
+test_03_appliance_zero (test_p2aa.TestP2AA.test_03_appliance_zero) ... ok
+test_04_appliance_negative (test_p2aa.TestP2AA.test_04_appliance_negative) ... ok
+test_05_appliance_fraction_allowed (test_p2aa.TestP2AA.test_05_appliance_fraction_allowed) ... ok
+test_06_bike_count_negative (test_p2aa.TestP2AA.test_06_bike_count_negative) ... ok
+test_07_bike_fraction_rejected (test_p2aa.TestP2AA.test_07_bike_fraction_rejected) ... ok
+test_08_bike_integer_positive (test_p2aa.TestP2AA.test_08_bike_integer_positive) ... ok
+test_09_bike_zero (test_p2aa.TestP2AA.test_09_bike_zero) ... ok
+test_10_traffic_negative (test_p2aa.TestP2AA.test_10_traffic_negative) ... ok
+test_11_traffic_fraction (test_p2aa.TestP2AA.test_11_traffic_fraction) ... ok
+test_12_traffic_integer (test_p2aa.TestP2AA.test_12_traffic_integer) ... ok
+test_13_sentinel_preserved (test_p2aa.TestP2AA.test_13_sentinel_preserved) ... ok
+test_14_existing_invalid_preserved (test_p2aa.TestP2AA.test_14_existing_invalid_preserved) ... ok
+test_15_nonfinite_preserved (test_p2aa.TestP2AA.test_15_nonfinite_preserved) ... ok
+test_16_short_rejection (test_p2aa.TestP2AA.test_16_short_rejection) ... ok
+test_17_no_slot_shift (test_p2aa.TestP2AA.test_17_no_slot_shift) ... ok
+test_18_two_domain_invalids (test_p2aa.TestP2AA.test_18_two_domain_invalids) ... ok
+test_19_no_archive_access (test_p2aa.TestP2AA.test_19_no_archive_access) ... ok
+test_20_wrong_source_rejected (test_p2aa.TestP2AA.test_20_wrong_source_rejected) ... ok
+test_21_float_negative_zero_count (test_p2aa.TestP2AA.test_21_float_negative_zero_count) ... ok
+test_22_extra_rows_still_static (test_p2aa.TestP2AA.test_22_extra_rows_still_static) ... ok
+test_23_artificial_fixture_semantics (test_p2aa.TestP2AA.test_23_artificial_fixture_semantics) ... ok
+test_24_limit_from_p2z (test_p2aa.TestP2AA.test_24_limit_from_p2z) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.139s
+
+OK

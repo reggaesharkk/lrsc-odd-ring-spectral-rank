@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "P2AA_domain": "355d85f35f977a8f6c71f0c8eca0d08de0a644df53a19808e8edb29905ee7011",
+    "P2AA_policy": "a2b09c9a576c74528e58ba99ff395265c9598673aa8c2a14134c377a132afaa0",
+    "P2AA_report": "09763abf9f4669f24f0276a32c6f1ac09210ca1ebac59e23d47dcbe4e811c41e",
+    "P2M_encoder": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+    "P2R_transform": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+    "P2X_ingest": "028f04658a99882d2e739597910d46bc6fa41ca0831161eaa1979e8795a7ca5f",
+    "P2Y_cases": "c6b035dda45e73481b5fb3cd74a07574be3cb47369caee60557b8ec1a4a4f4c1",
+    "P2Y_core": "3d20b9c85d3b8d71e441e76fda83f727618604dbe0e5afb34ec50bc268b8e6e2",
+    "P2Y_fixtures": "bba8db833725edb605e3795532065d39edf27b8f94dc0fab58db28d8bf281928",
+    "P2Y_report": "3314201acd1ee3b0df9907ee04c78f4488a9d224dd542d22cde59e5e359008f3",
+    "P2Z_policy": "79491881111f3e35fb1865adc645930ee6684da4e47a3f7a39a5df32fb60577b"
+  },
+  "status": "P2AB_EXPECTED_PREVIOUS_HASHES"
+}

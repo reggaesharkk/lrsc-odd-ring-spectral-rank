@@ -1,0 +1,8 @@
+K10 (50 dps): 0.00103982061909946120203690940019
+K11 (50 dps): 0.000962369127664989575581436711945
+double-precision K10 value: 0.0010398206190990497 (this companion) / 0.0010398206190990441 (bundle)
+double-precision K11 value: 0.00096236912766441347 (bundle)
+50-digit vs double abs diff, K10: 4.115e-16
+50-digit vs double abs diff, K11: 5.7611e-16
+K10 margin ABOVE 0.001 threshold: 3.98206191e-5
+K11 margin BELOW 0.001 threshold: 3.763087234e-5

@@ -1,0 +1,19 @@
+{
+  "body_length": 7728,
+  "csv_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+  "excluded_slots": 0,
+  "headers": {
+    "declared_encoding": null,
+    "declared_length": 7728,
+    "declared_mime": null,
+    "transfer_encoding": null
+  },
+  "live_network_used": false,
+  "member_sha256": "e5bc92ca3ff60f2d2c494538d2b124242917c67458cf529018a03c55b1eedd6a",
+  "origin": "INJECTED_TEST_RESPONSE_ONLY",
+  "preregistration_frozen": false,
+  "sha256": "daf2f4fbc86915f3e5ef0fa7fc6eb91bdfece7a2d8251fc4c0e75525d6d09dbe",
+  "source_id": "appliance_energy_374",
+  "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+  "valid_slots": 32
+}

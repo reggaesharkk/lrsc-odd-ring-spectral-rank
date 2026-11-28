@@ -1,0 +1,47 @@
+test_19_no_content_headers_allowed_only_with_full_archive (test_p2ab.CaptureTests.test_19_no_content_headers_allowed_only_with_full_archive) ... ok
+test_20_archive_readback_hash (test_p2ab.CaptureTests.test_20_archive_readback_hash) ... ok
+test_21_many_small_chunks (test_p2ab.CaptureTests.test_21_many_small_chunks) ... ok
+test_22_declared_length_accepted_if_exact (test_p2ab.CaptureTests.test_22_declared_length_accepted_if_exact) ... ok
+test_23_declared_length_mismatch_abort (test_p2ab.CaptureTests.test_23_declared_length_mismatch_abort) ... ok
+test_24_wrong_mime_fail_closed (test_p2ab.CaptureTests.test_24_wrong_mime_fail_closed) ... ok
+test_25_wrong_url_fail_closed (test_p2ab.CaptureTests.test_25_wrong_url_fail_closed) ... ok
+test_26_non_200_fail_closed (test_p2ab.CaptureTests.test_26_non_200_fail_closed) ... ok
+test_27_content_encoding_fail_closed (test_p2ab.CaptureTests.test_27_content_encoding_fail_closed) ... ok
+test_28_empty_chunk_rejected (test_p2ab.CaptureTests.test_28_empty_chunk_rejected) ... ok
+test_29_nonbyte_chunk_rejected (test_p2ab.CaptureTests.test_29_nonbyte_chunk_rejected) ... ok
+test_30_cap_enforced_before_commit (test_p2ab.CaptureTests.test_30_cap_enforced_before_commit) ... ok
+test_31_non_zip_rejected (test_p2ab.CaptureTests.test_31_non_zip_rejected) ... ok
+test_32_incomplete_generator_abort (test_p2ab.CaptureTests.test_32_incomplete_generator_abort) ... ok
+test_33_no_pending_files_after_failure (test_p2ab.CaptureTests.test_33_no_pending_files_after_failure) ... ok
+test_34_repeated_write_refuses_overwrite (test_p2ab.CaptureTests.test_34_repeated_write_refuses_overwrite) ... ok
+test_35_tampered_raw_detected (test_p2ab.CaptureTests.test_35_tampered_raw_detected) ... ok
+test_36_tampered_metadata_detected (test_p2ab.CaptureTests.test_36_tampered_metadata_detected) ... ok
+test_37_all_three_sources_commit_and_verify (test_p2ab.CaptureTests.test_37_all_three_sources_commit_and_verify) ... ok
+test_38_truncated_zip_rejected (test_p2ab.CaptureTests.test_38_truncated_zip_rejected) ... ok
+test_39_source_is_not_external_input_string (test_p2ab.CaptureTests.test_39_source_is_not_external_input_string) ... ok
+test_40_bad_type_for_length (test_p2ab.CaptureTests.test_40_bad_type_for_length) ... ok
+test_41_bad_declared_mime_even_if_zip_is_valid (test_p2ab.CaptureTests.test_41_bad_declared_mime_even_if_zip_is_valid) ... ok
+test_42_no_extra_files_in_commit (test_p2ab.CaptureTests.test_42_no_extra_files_in_commit) ... ok
+test_01_all_three_targets_integer (test_p2ab.DomainTests.test_01_all_three_targets_integer) ... ok
+test_02_appliance_integer_accepted (test_p2ab.DomainTests.test_02_appliance_integer_accepted) ... ok
+test_03_appliance_fraction_rejected (test_p2ab.DomainTests.test_03_appliance_fraction_rejected) ... ok
+test_04_appliance_fraction_unrounded (test_p2ab.DomainTests.test_04_appliance_fraction_unrounded) ... ok
+test_05_negative_appliance_preserves_p2aa_exclusion (test_p2ab.DomainTests.test_05_negative_appliance_preserves_p2aa_exclusion) ... ok
+test_06_negative_zero_accepted (test_p2ab.DomainTests.test_06_negative_zero_accepted) ... ok
+test_07_bike_fraction_still_excluded (test_p2ab.DomainTests.test_07_bike_fraction_still_excluded) ... ok
+test_08_traffic_fraction_still_excluded (test_p2ab.DomainTests.test_08_traffic_fraction_still_excluded) ... ok
+test_09_bike_integer_accepted (test_p2ab.DomainTests.test_09_bike_integer_accepted) ... ok
+test_10_traffic_integer_accepted (test_p2ab.DomainTests.test_10_traffic_integer_accepted) ... ok
+test_11_old_sentinels_remain_excluded_without_approval (test_p2ab.DomainTests.test_11_old_sentinels_remain_excluded_without_approval) ... ok
+test_12_short_source_remains_rejected (test_p2ab.DomainTests.test_12_short_source_remains_rejected) ... ok
+test_13_no_shift (test_p2ab.DomainTests.test_13_no_shift) ... ok
+test_14_two_new_invalids_counted (test_p2ab.DomainTests.test_14_two_new_invalids_counted) ... ok
+test_15_existing_p2x_exclusion_is_not_reparsed (test_p2ab.DomainTests.test_15_existing_p2x_exclusion_is_not_reparsed) ... ok
+test_16_source_mapping_guard (test_p2ab.DomainTests.test_16_source_mapping_guard) ... ok
+test_17_artificial_fixtures_unchanged (test_p2ab.DomainTests.test_17_artificial_fixtures_unchanged) ... ok
+test_18_parent_metadata_has_not_been_rewritten (test_p2ab.DomainTests.test_18_parent_metadata_has_not_been_rewritten) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.413s
+
+OK

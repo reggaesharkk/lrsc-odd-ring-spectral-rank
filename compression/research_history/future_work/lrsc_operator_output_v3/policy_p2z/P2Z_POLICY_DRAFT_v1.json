@@ -1,0 +1,30 @@
+{
+  "identifier": "LRSC_V3_P2Z_POLICY_DRAFT_v1",
+  "status": "OFFLINE_ENGINEERING_DRAFT_NOT_FINAL_PREREGISTRATION",
+  "scope": "Three approved, fixed source identities, 32 consecutive 99-row slots each",
+  "source_id_order": ["appliance_energy_374", "bike_hourly_275", "metro_traffic_492"],
+  "source_selection": "No new data acquired, inspected, downloaded or selected by this package",
+  "source_minimum_data_rows": 3168,
+  "short_source_behavior": "Reject entire source; never pad, move or replace windows",
+  "extra_source_rows": "Require structurally valid CSV; they do not contribute to 32 fixed slots",
+  "fixed_window_size": 99,
+  "fixed_stride": 99,
+  "windows_per_source": 32,
+  "missing_numeric_sentinels": [-999, -99.99],
+  "missing_numeric_policy": "Treat mathematically identical numeric spellings as missing; exclude the entire fixed slot if present in an otherwise P2X-valid vector",
+  "existing_p2x_excluded_slots": "Remain excluded; no reparse or recovery of constituent readings",
+  "zip_body_limit_bytes": 50000000,
+  "expanded_csv_limit_bytes": 100000000,
+  "inherited_p2x_checks": "Retain smaller source/member/row/entry limits, CRC, ZIP path safety, GZIP EOF and strict CSV structure; use unchanged original P2X extraction and parser",
+  "csv_parser": "Only frozen P2X parse_fixed_windows",
+  "transform": "Only frozen P2R make_target for valid 99-value samples",
+  "numerical_target": "99-element periodic stress-masked output; no modifications to P2R transform",
+  "selection": "No posthoc source or window substitutions",
+  "preregistered_scientific_comparison": "NOT FROZEN; primary proposed P2M vs dense FP16+zlib as in P2Y",
+  "acquisition": "DISABLED: no HEAD, GET, network, real archive access, or use of the historical holdouts",
+  "disclosures": [
+    "P2X discards constituent values from already-excluded slots; sentinel counts apply only to otherwise-valid P2X slots",
+    "Synthetic success does not validate prospective URL metadata, download integrity or external scientific performance",
+    "Full transport, raw write-once provenance, evaluator, and independent final review remain separate future gates"
+  ]
+}

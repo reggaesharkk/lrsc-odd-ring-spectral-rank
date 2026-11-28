@@ -1,0 +1,16 @@
+{
+  "architecture": "aarch64",
+  "candidate_frozen": false,
+  "cases": 142,
+  "cross_platform_matching_fingerprints": 142,
+  "decoded_fp64_combined_sha256": "d69437ef604cc8d583f7a79ec1e7c6a591df2e4526312af0cda3ea14166ee8fb",
+  "final_holdouts_evaluated": 0,
+  "frozen_decoder_sha256": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+  "limit": "Historical decoded streams only; no re-evaluation of source-relative L2 on this stage.",
+  "python_version": "3.14.4",
+  "reverified_p2j_evidence": 155,
+  "stage": "ubuntu",
+  "status": "P2K_DEVELOPMENT_CROSS_PLATFORM_DECODER_AUDIT",
+  "total_serialized_bytes": 12251,
+  "verifier_sha256": "2cfe08b0a6db2883363b2650b4951090c324675a52568c070665243744308bb4"
+}

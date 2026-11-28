@@ -1,0 +1,28 @@
+{
+  "candidate_approved_for_production": false,
+  "development_serialized_bytes": 12251,
+  "development_windows_replayed": 142,
+  "final_holdouts_accessed_in_this_step": false,
+  "frozen_package_files": 161,
+  "frozen_source_sha256": {
+    "decoder": "0fd946ed4ec238de7e76ca110a5b7693b727290f39ebdeaecdb6e54e7fe39616",
+    "encoder": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+    "metric": "c406bd6dc49495dc4937955ab6e1cad0944a97186b3e1d635f8e72b0155f6aad"
+  },
+  "future_source_manifest_lock_required": true,
+  "input": "99 finite float64 operator-output samples",
+  "lrsc_specific_superiority_established": false,
+  "p2n_preflight_sha256": "ef756d0d8804a842df73eb9b91349943170f449b6f4ccd14c36959dd65926551",
+  "p2n_review_sha256": "b1bb17629c5009dd2ce8f97c64dfaec0afe67e09aabc9671fed897a93792e24b",
+  "prospective_protocol_finalized": false,
+  "reference_format_signatures": [
+    "L3C1 v1 mode0",
+    "P2B1 v1"
+  ],
+  "scope": "Source and archived development fixtures only",
+  "selection": "smallest complete valid bytes; dense wins tie",
+  "source_manifest_sha256": "a38bf25b70fa15abffadd53c539226f4cdb2cd6e73c6d0565c8bf38fcb50e66e",
+  "source_package_contract": "LRSC_OPERATOR_OUTPUT_V3_P2M_PORTABLE_DEVELOPMENT_V1",
+  "status": "P2O_CANDIDATE_SOURCE_SNAPSHOT_FROZEN_NOT_PRODUCTION",
+  "tolerance_relative_l2": 0.001
+}

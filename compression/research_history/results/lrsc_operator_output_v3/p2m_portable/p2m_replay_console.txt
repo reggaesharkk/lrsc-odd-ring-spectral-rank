@@ -1,0 +1,4 @@
+PASS: P2M PORTABLE EXACT ENCODER REPLAY 142/142
+Bitstream bytes: 12251; modes: P2C:index=117 P2B:dense_fp16_zlib=25
+Decoded fingerprints: 142/142; corruption rejected: 142/142
+Final holdouts evaluated: 0; candidate frozen: false

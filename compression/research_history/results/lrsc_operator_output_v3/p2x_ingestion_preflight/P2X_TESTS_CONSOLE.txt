@@ -1,0 +1,45 @@
+test_01_all_three_valid (test_p2x.P2XTests.test_01_all_three_valid) ... ok
+test_02_fixed_row_positions (test_p2x.P2XTests.test_02_fixed_row_positions) ... ok
+test_03_one_missing_number_excludes_only_one (test_p2x.P2XTests.test_03_one_missing_number_excludes_only_one) ... ok
+test_04_nonfinite_NaN_excluded (test_p2x.P2XTests.test_04_nonfinite_NaN_excluded) ... ok
+test_05_nonfinite_infinity_excluded (test_p2x.P2XTests.test_05_nonfinite_infinity_excluded) ... ok
+test_06_float_overflow_excluded (test_p2x.P2XTests.test_06_float_overflow_excluded) ... ok
+test_07_zero_is_valid (test_p2x.P2XTests.test_07_zero_is_valid) ... ok
+test_08_excess_short_input_not_reallocated (test_p2x.P2XTests.test_08_excess_short_input_not_reallocated) ... ok
+test_09_more_rows_does_not_create_more_windows (test_p2x.P2XTests.test_09_more_rows_does_not_create_more_windows) ... ok
+test_10_missing_column_rejected (test_p2x.P2XTests.test_10_missing_column_rejected) ... ok
+test_11_duplicate_column_rejected (test_p2x.P2XTests.test_11_duplicate_column_rejected) ... ok
+test_12_empty_csv_rejected (test_p2x.P2XTests.test_12_empty_csv_rejected) ... ok
+test_13_invalid_utf8_rejected (test_p2x.P2XTests.test_13_invalid_utf8_rejected) ... ok
+test_14_column_count_rejected (test_p2x.P2XTests.test_14_column_count_rejected) ... ok
+test_15_nul_rejected (test_p2x.P2XTests.test_15_nul_rejected) ... ok
+test_16_utf8_bom_supported (test_p2x.P2XTests.test_16_utf8_bom_supported) ... ok
+test_17_archive_source_unknown (test_p2x.P2XTests.test_17_archive_source_unknown) ... ok
+test_18_archive_html_rejected (test_p2x.P2XTests.test_18_archive_html_rejected) ... ok
+test_19_archive_missing_expected_member (test_p2x.P2XTests.test_19_archive_missing_expected_member) ... ok
+test_20_archive_duplicate (test_p2x.P2XTests.test_20_archive_duplicate) ... ok
+test_21_archive_traversal (test_p2x.P2XTests.test_21_archive_traversal) ... ok
+test_22_archive_backslash (test_p2x.P2XTests.test_22_archive_backslash) ... ok
+test_23_archive_absolute (test_p2x.P2XTests.test_23_archive_absolute) ... ok
+test_24_archive_symlink (test_p2x.P2XTests.test_24_archive_symlink) ... ok
+test_25_zip_member_expansion_limit (test_p2x.P2XTests.test_25_zip_member_expansion_limit) ... ok
+test_26_zip_ratio_limit (test_p2x.P2XTests.test_26_zip_ratio_limit) ... ok
+test_27_zip_wrong_crc (test_p2x.P2XTests.test_27_zip_wrong_crc) ... ok
+test_28_zip_bzip2_mode_rejected (test_p2x.P2XTests.test_28_zip_bzip2_mode_rejected) ... ok
+test_29_nested_gzip_success (test_p2x.P2XTests.test_29_nested_gzip_success) ... ok
+test_30_gzip_truncation_rejected (test_p2x.P2XTests.test_30_gzip_truncation_rejected) ... ok
+test_31_gzip_trailing_bytes_rejected (test_p2x.P2XTests.test_31_gzip_trailing_bytes_rejected) ... ok
+test_32_gzip_concatenation_rejected (test_p2x.P2XTests.test_32_gzip_concatenation_rejected) ... ok
+test_33_gzip_expansion_limit (test_p2x.P2XTests.test_33_gzip_expansion_limit) ... ok
+test_34_member_hash_matches (test_p2x.P2XTests.test_34_member_hash_matches) ... ok
+test_35_csv_quoted_number (test_p2x.P2XTests.test_35_csv_quoted_number) ... ok
+test_36_unsupported_gzip_is_not_accepted (test_p2x.P2XTests.test_36_unsupported_gzip_is_not_accepted) ... ok
+test_37_extra_corrupt_member_crc_rejected (test_p2x.P2XTests.test_37_extra_corrupt_member_crc_rejected) ... ok
+test_38_no_network_imports (test_p2x.P2XTests.test_38_no_network_imports) ... ok
+test_39_missing_in_next_slot_not_imputed (test_p2x.P2XTests.test_39_missing_in_next_slot_not_imputed) ... ok
+test_40_csv_malformed_quote_rejected (test_p2x.P2XTests.test_40_csv_malformed_quote_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.065s
+
+OK

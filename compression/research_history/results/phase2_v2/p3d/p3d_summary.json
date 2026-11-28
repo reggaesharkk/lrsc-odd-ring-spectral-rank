@@ -1,0 +1,54 @@
+{
+  "status": "P3D_NUMERICAL_PREFLIGHT_NOT_CODEC",
+  "development_windows": 96,
+  "final_windows_evaluated": 0,
+  "tolerance": 0.001,
+  "reference": {
+    "rank": 41,
+    "active_mask_nodes": 81,
+    "closure_error": 3.980044646919608e-16,
+    "original_k11_witness_error": 0.0009623691276652463
+  },
+  "dictionary_comparison": "50 original LRSC channel atoms versus 50 non-DC orthonormal DCT atoms",
+  "coefficient_method": "FP64 OMP plus least-squares projection",
+  "full_encoded_bytes_measured": false,
+  "fixed_k11_certificate_transferred": false,
+  "source_sha256": "8eb9d4866922ec0bbfd67670e7bd2067af2b3b5c1fb5ed2352d0f46ea4a1bfb4",
+  "development_data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "family_results": {
+    "masked_redistribution": {
+      "windows": 32,
+      "lrsc_k11_passing": 0,
+      "dct50_k11_passing": 0,
+      "lrsc_k24_passing": 0,
+      "dct50_k24_passing": 0,
+      "lrsc_full_span_passing": 0,
+      "mean_lrsc_k11_error": 0.11708166528487313,
+      "mean_dct50_k11_error": 0.03602683881728243,
+      "mean_lrsc_full_span_error": 0.11366946668953976
+    },
+    "ungated_transport_control": {
+      "windows": 32,
+      "lrsc_k11_passing": 0,
+      "dct50_k11_passing": 0,
+      "lrsc_k24_passing": 0,
+      "dct50_k24_passing": 0,
+      "lrsc_full_span_passing": 0,
+      "mean_lrsc_k11_error": 0.1160106875801453,
+      "mean_dct50_k11_error": 0.03387816363881273,
+      "mean_lrsc_full_span_error": 0.11284380566227276
+    },
+    "phase_randomized_control": {
+      "windows": 32,
+      "lrsc_k11_passing": 0,
+      "dct50_k11_passing": 0,
+      "lrsc_k24_passing": 0,
+      "dct50_k24_passing": 0,
+      "lrsc_full_span_passing": 0,
+      "mean_lrsc_k11_error": 0.11757452442405479,
+      "mean_dct50_k11_error": 0.03328969068464345,
+      "mean_lrsc_full_span_error": 0.11405903427546232
+    }
+  },
+  "limitations": "Numerical approximation only. Fitted weights are not the fixed LRSC certificate's unit channel weights. No quantization, coefficient headers, indices or bitstream are accounted for."
+}

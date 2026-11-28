@@ -1,0 +1,200 @@
+{
+  "codec_executed": false,
+  "codecs": [
+    {
+      "binary": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip",
+      "codec": "fpzip_lossless",
+      "ldd": "\tlinux-vdso.so.1 (0x0000fbdcbf5cc000)\n\tlibfpzip.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1 (0x0000fbdcbf510000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000fbdcbf270000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000fbdcbf0a0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000fbdcbf590000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000fbdcbf060000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000fbdcbef90000)\n",
+      "resolved_files": [
+        {
+          "bytes": 201872,
+          "historical_pin_status": "OS_ELF_INTERPRETER_OBSERVED_NOT_LISTED_IN_HISTORICAL_CODEC_INVENTORY",
+          "path": "/lib/ld-linux-aarch64.so.1",
+          "sha256": "68ebd4663bc9febdf9a12640c1e5266123da66e46bf890b4b0106ee58176ffa5"
+        },
+        {
+          "bytes": 214152,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1",
+          "sha256": "2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc"
+        },
+        {
+          "bytes": 71544,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/fpzip",
+          "sha256": "7b07a3dd7bbd46ac75819d101fdbeb100d1a548c5119901f548e9e9b658e14ee"
+        },
+        {
+          "bytes": 1788240,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        },
+        {
+          "bytes": 133776,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 723144,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 2699072,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "binary": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+      "codec": "sz3_abs",
+      "ldd": "\tlinux-vdso.so.1 (0x0000f6e04083e000)\n\tlibzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000f6e040630000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f6e040390000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f6e0402c0000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f6e040280000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f6e0400b0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000f6e0407f0000)\n",
+      "resolved_files": [
+        {
+          "bytes": 201872,
+          "historical_pin_status": "OS_ELF_INTERPRETER_OBSERVED_NOT_LISTED_IN_HISTORICAL_CODEC_INVENTORY",
+          "path": "/lib/ld-linux-aarch64.so.1",
+          "sha256": "68ebd4663bc9febdf9a12640c1e5266123da66e46bf890b4b0106ee58176ffa5"
+        },
+        {
+          "bytes": 942600,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+          "sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+        },
+        {
+          "bytes": 1034416,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so",
+          "sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b"
+        },
+        {
+          "bytes": 1788240,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        },
+        {
+          "bytes": 133776,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 723144,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 2699072,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "binary": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+      "codec": "sz3_rel",
+      "ldd": "\tlinux-vdso.so.1 (0x0000fec372f3c000)\n\tlibzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000fec372d40000)\n\tlibstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000fec372aa0000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000fec3729d0000)\n\tlibgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000fec372990000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000fec3727c0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000fec372f00000)\n",
+      "resolved_files": [
+        {
+          "bytes": 201872,
+          "historical_pin_status": "OS_ELF_INTERPRETER_OBSERVED_NOT_LISTED_IN_HISTORICAL_CODEC_INVENTORY",
+          "path": "/lib/ld-linux-aarch64.so.1",
+          "sha256": "68ebd4663bc9febdf9a12640c1e5266123da66e46bf890b4b0106ee58176ffa5"
+        },
+        {
+          "bytes": 942600,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3_m2b2_helper",
+          "sha256": "4de86fe75bedb90ac397faa6cb8badb31d51fec8fe0fd8a2005d0e553b38615d"
+        },
+        {
+          "bytes": 1034416,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so",
+          "sha256": "70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b"
+        },
+        {
+          "bytes": 1788240,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        },
+        {
+          "bytes": 133776,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1",
+          "sha256": "a886d874bfcc27b5b3de47504eb861af8f15cf8c2aea160bd3b973e1a1a95255"
+        },
+        {
+          "bytes": 723144,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        },
+        {
+          "bytes": 2699072,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libstdc++.so.6",
+          "sha256": "d604f900ea3d02c57ad0a97b48b1666262759be4accc08bf37150b36715d48ef"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "binary": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp",
+      "codec": "zfp_fixed_accuracy",
+      "ldd": "\tlinux-vdso.so.1 (0x0000ff4efae8c000)\n\tlibzfp.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1 (0x0000ff4efadb0000)\n\tlibm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000ff4eface0000)\n\tlibc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000ff4efab10000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000ff4efae50000)\n",
+      "resolved_files": [
+        {
+          "bytes": 201872,
+          "historical_pin_status": "OS_ELF_INTERPRETER_OBSERVED_NOT_LISTED_IN_HISTORICAL_CODEC_INVENTORY",
+          "path": "/lib/ld-linux-aarch64.so.1",
+          "sha256": "68ebd4663bc9febdf9a12640c1e5266123da66e46bf890b4b0106ee58176ffa5"
+        },
+        {
+          "bytes": 351584,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1",
+          "sha256": "081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108"
+        },
+        {
+          "bytes": 72752,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/zfp",
+          "sha256": "10054cb0e01cd7d2287e81cf749d1d2e43ffca4f19b0ae0b3a0e6093e8735f30"
+        },
+        {
+          "bytes": 1788240,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libc.so.6",
+          "sha256": "6a1058bb2b4ff41de40dec5bf243ed0728ed81268cb04be4cf23523fc1f60ba5"
+        },
+        {
+          "bytes": 723144,
+          "historical_pin_status": "MATCHES_HISTORICAL_M2B2_ENVIRONMENT",
+          "path": "/usr/lib/aarch64-linux-gnu/libm.so.6",
+          "sha256": "b1857e535d7f6fcf1fdcea753c6e7312304306f5e0673d7bfb011ca7f72ef254"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "historical_manifest": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/P10_M2B2_ENVIRONMENT.json",
+  "inherited_ld_library_path_suffix": false,
+  "ld_library_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/sz3/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib",
+  "ld_preload_ld_audit_pythonpath_pythonhome_removed": true,
+  "shell_profile_loaded": false,
+  "status": "PASS_SANITIZED_M2B2_RUNTIME_PRECEDENCE",
+  "timestamp_unix": 1795597008.1968558
+}

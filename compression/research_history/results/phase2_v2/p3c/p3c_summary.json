@@ -1,0 +1,47 @@
+{
+  "status": "P3C_FEASIBILITY_NOT_AN_ENCODED_CODEC",
+  "development_windows": 96,
+  "final_windows_evaluated": 0,
+  "step_candidates": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "tolerance": 0.001,
+  "estimated_header_bytes": 13,
+  "baseline_total_bytes": 18035,
+  "best_without_gate_estimated_bytes": 17994,
+  "best_with_gate_estimated_bytes": 17963,
+  "additional_gated_savings_estimated_bytes": 31,
+  "estimated_total_saving_pct": 0.39922373163293595,
+  "per_window_selection_overhead_included": false,
+  "full_bitstream_implemented": false,
+  "source_sha256": "5c435d5122ec86d907a3f1c286ac07ba45332cd65a19b0800bcafc6948493bd1",
+  "development_data_sha256": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+  "family_results": {
+    "masked_redistribution": {
+      "cases": 32,
+      "gated_wins_beyond_ungated": 5,
+      "gated_additional_saving_bytes": 10,
+      "mean_baseline_bytes": 198.59375,
+      "mean_best_with_gate_estimated_bytes": 197.46875
+    },
+    "ungated_transport_control": {
+      "cases": 32,
+      "gated_wins_beyond_ungated": 2,
+      "gated_additional_saving_bytes": 7,
+      "mean_baseline_bytes": 166.1875,
+      "mean_best_with_gate_estimated_bytes": 165.8125
+    },
+    "phase_randomized_control": {
+      "cases": 32,
+      "gated_wins_beyond_ungated": 6,
+      "gated_additional_saving_bytes": 14,
+      "mean_baseline_bytes": 198.8125,
+      "mean_best_with_gate_estimated_bytes": 198.0625
+    }
+  },
+  "interpretation": "Optimistic feasibility screen only. All viable latents were forward-replayed after FP16 rounding. No P3C bitstream or independent P3C decoder exists. The estimates exclude cross-codec selection overhead."
+}

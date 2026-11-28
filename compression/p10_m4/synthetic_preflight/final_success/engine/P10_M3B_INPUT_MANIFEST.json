@@ -1,0 +1,33 @@
+{
+  "scope": "synthetic fixtures only; not source coordinates",
+  "series": [
+    {
+      "binary64_le_bytes": 2048,
+      "binary64_le_sha256": "ef61cd719a5cf3c94bffda38b6575eb148a3288beea03f9a59e293117f930c9b",
+      "column": "TP2",
+      "prefix_path": "inputs/uci_791__TP2__00.f64",
+      "row_end_exclusive_0based": 2304,
+      "row_start_0based": 2048,
+      "samples": 256,
+      "series_id": "uci_791__TP2__00",
+      "source_file": "SYNTHETIC_FIXTURE_ONLY_NOT_DATA",
+      "source_id": "uci_791"
+    },
+    {
+      "binary64_le_bytes": 480,
+      "binary64_le_sha256": "0c9e6de86eda69405c1b361109bb8bd841bda50a079d9ac20883342608d88c1b",
+      "column": "TS1",
+      "prefix_path": "inputs/uci_447__TS1__00.f64",
+      "row_end_exclusive_0based": 130,
+      "row_start_0based": 129,
+      "samples": 60,
+      "series_id": "uci_447__TS1__00",
+      "source_file": "SYNTHETIC_FIXTURE_ONLY_NOT_DATA",
+      "source_id": "uci_447"
+    }
+  ],
+  "status": "PASS_INPUTS_PINNED_AND_PREFIX_COORDINATES_VERIFIED",
+  "total_raw_binary64_bytes": 2528,
+  "total_samples": 316,
+  "total_series": 2
+}

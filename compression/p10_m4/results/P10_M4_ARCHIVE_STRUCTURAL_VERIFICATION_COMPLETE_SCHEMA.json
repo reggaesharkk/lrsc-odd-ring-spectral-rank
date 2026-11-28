@@ -1,0 +1,651 @@
+{
+  "archive_limits": {
+    "compressed_bytes_per_archive": 2147483648,
+    "max_archive_entries_including_directories": 32,
+    "max_file_members": 32,
+    "total_uncompressed_bytes_per_archive": 2147483648
+  },
+  "datasets": {
+    "uci_447": {
+      "archive_bytes": 76601704,
+      "archive_path": "downloads/UCI_447_Hydraulic_Condition_Monitoring.zip",
+      "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+      "directories": [],
+      "file_member_count": 20,
+      "files_by_channel": {
+        "EPS1": "EPS1.txt",
+        "FS1": "FS1.txt",
+        "PS1": "PS1.txt",
+        "TS1": "TS1.txt"
+      },
+      "member_entry_count_including_directories": 20,
+      "member_records": {
+        "CE.txt": {
+          "bytes": 911516,
+          "compressed_bytes": 220629,
+          "crc32_zip": "7a58d188",
+          "sha256": "2adc6e258be8e3b7a303b7962f485a7984099cea21248c3bf9f18c7d87283c09",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "CE.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "CP.txt": {
+          "bytes": 779343,
+          "compressed_bytes": 139340,
+          "crc32_zip": "96870479",
+          "sha256": "63f60132cb5a30879c6f5c73640a39c69e416013195fe62dafe5133b0747baf4",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "CP.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "EPS1.txt": {
+          "bytes": 87411594,
+          "compressed_bytes": 5963787,
+          "crc32_zip": "7df374f4",
+          "sha256": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "EPS1.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "FS1.txt": {
+          "bytes": 7581926,
+          "compressed_bytes": 1822302,
+          "crc32_zip": "419ba2e5",
+          "sha256": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "FS1.txt",
+            "row_width_set": [
+              600
+            ],
+            "samples_per_cycle": 600,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "FS2.txt": {
+          "bytes": 8271923,
+          "compressed_bytes": 1353203,
+          "crc32_zip": "e131ba00",
+          "sha256": "5ee983f88e15ee054846b183224ebcab568b07e3bbe70a4f7f838e603cf1177f",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "FS2.txt",
+            "row_width_set": [
+              600
+            ],
+            "samples_per_cycle": 600,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS1.txt": {
+          "bytes": 91391892,
+          "compressed_bytes": 13958273,
+          "crc32_zip": "0d5d1c64",
+          "sha256": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS1.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS2.txt": {
+          "bytes": 82373611,
+          "compressed_bytes": 13268963,
+          "crc32_zip": "e12742d7",
+          "sha256": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS2.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS3.txt": {
+          "bytes": 69916801,
+          "compressed_bytes": 10282091,
+          "crc32_zip": "439ce40f",
+          "sha256": "e671e83d99f37bcfe001fed22cb429002a9da8cad026f8abe4c1b7b284c8637f",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS3.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS4.txt": {
+          "bytes": 46698180,
+          "compressed_bytes": 5031431,
+          "crc32_zip": "e710efb6",
+          "sha256": "fb58417e4a2c4f11d5614b31813b6942eb97f50690688d045090e3e4db2b252f",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS4.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS5.txt": {
+          "bytes": 77776429,
+          "compressed_bytes": 11765046,
+          "crc32_zip": "2dd6cb89",
+          "sha256": "42b08cddc1fda06ae0b1c665e208680deb7ad1fff9b9cd9b9879a5820fdf4eca",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS5.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "PS6.txt": {
+          "bytes": 77875407,
+          "compressed_bytes": 11962951,
+          "crc32_zip": "6b029331",
+          "sha256": "9588d363210ab250cf179d930b6b8831643b55bfd8460e54374df18f37456573",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS6.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "SE.txt": {
+          "bytes": 824838,
+          "compressed_bytes": 164145,
+          "crc32_zip": "035cfaf2",
+          "sha256": "4c04994cb28b82c001b4931acecf8099e9fe5c864f361c0a7435fbf8745361a1",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "SE.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "TS1.txt": {
+          "bytes": 904586,
+          "compressed_bytes": 138072,
+          "crc32_zip": "b0cbaf13",
+          "sha256": "49cae5e9013d8e230698d95f53a98bb77fedfe3c86985b812cf701dcc9ef06d8",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS1.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "TS2.txt": {
+          "bytes": 910594,
+          "compressed_bytes": 142687,
+          "crc32_zip": "bf0b5f54",
+          "sha256": "34115a5b86886d83c0592c1ed259605634a8c83d3a051e97bf3e5790f1db58fa",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS2.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "TS3.txt": {
+          "bytes": 908805,
+          "compressed_bytes": 121394,
+          "crc32_zip": "8219ef36",
+          "sha256": "cc271852b4caad39a3b8f5c36d948b57f6cab761dad8b4c7bdd7cb7e99c0b980",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS3.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "TS4.txt": {
+          "bytes": 910127,
+          "compressed_bytes": 117953,
+          "crc32_zip": "10518e19",
+          "sha256": "548b903f7cd4ea7f2497c0063bdda4bdf8793d55ff43a7d694b8cb835eaf2f55",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS4.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "VS1.txt": {
+          "bytes": 778499,
+          "compressed_bytes": 142586,
+          "crc32_zip": "42874b00",
+          "sha256": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99",
+          "structural_schema": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "VS1.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "description.txt": {
+          "bytes": 4044,
+          "compressed_bytes": 1752,
+          "crc32_zip": "26bd1a01",
+          "sha256": "a115e362976a4532bc7d28c471caa257514584bb3f4f6f06f760ca1236761a63"
+        },
+        "documentation.txt": {
+          "bytes": 4719,
+          "compressed_bytes": 1991,
+          "crc32_zip": "02359f89",
+          "sha256": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4"
+        },
+        "profile.txt": {
+          "bytes": 31196,
+          "compressed_bytes": 562,
+          "crc32_zip": "f6d1e285",
+          "sha256": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a"
+        }
+      },
+      "status": "PASS",
+      "structural_schema": {
+        "all_raw_sensor_matrices_headerless_and_uniform": true,
+        "complete_raw_sensor_schemas": {
+          "CE": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "CE.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "CP": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "CP.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "EPS1": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "EPS1.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "FS1": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "FS1.txt",
+            "row_width_set": [
+              600
+            ],
+            "samples_per_cycle": 600,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "FS2": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "FS2.txt",
+            "row_width_set": [
+              600
+            ],
+            "samples_per_cycle": 600,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS1": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS1.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS2": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS2.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS3": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS3.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS4": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS4.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS5": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS5.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "PS6": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "PS6.txt",
+            "row_width_set": [
+              6000
+            ],
+            "samples_per_cycle": 6000,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "SE": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "SE.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "TS1": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS1.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "TS2": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS2.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "TS3": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS3.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "TS4": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "TS4.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          },
+          "VS1": {
+            "cycles": 2205,
+            "encoding_contract": "UTF-8-SIG decoded; headerless tab-delimited matrix",
+            "measurement_values_converted_or_summarized": false,
+            "member_path": "VS1.txt",
+            "row_width_set": [
+              60
+            ],
+            "samples_per_cycle": 60,
+            "structural_status": "PASS",
+            "utf8_bom_present": false
+          }
+        },
+        "cycle_rows_expected": 2205,
+        "documented_total_signal_width_per_cycle": 43680,
+        "measurement_values_converted_or_summarized": false,
+        "raw_sensor_channel_count": 17,
+        "raw_sensor_width_sum_per_cycle": 43680,
+        "selected_channel_widths": {
+          "EPS1": 6000,
+          "FS1": 600,
+          "PS1": 6000,
+          "TS1": 60
+        },
+        "structural_status": "PASS",
+        "verified_file_map": {
+          "EPS1": "EPS1.txt",
+          "FS1": "FS1.txt",
+          "PS1": "PS1.txt",
+          "TS1": "TS1.txt"
+        }
+      },
+      "total_uncompressed_file_bytes": 556266030
+    },
+    "uci_791": {
+      "archive_bytes": 218381995,
+      "archive_path": "downloads/UCI_791_MetroPT3.zip",
+      "archive_sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+      "directories": [],
+      "file_member_count": 2,
+      "files_by_channel": {
+        "__single_metropt_csv__": "MetroPT3(AirCompressor).csv"
+      },
+      "member_entry_count_including_directories": 2,
+      "member_records": {
+        "Data Description_Metro.pdf": {
+          "bytes": 81208,
+          "compressed_bytes": 81208,
+          "crc32_zip": "66e2f03d",
+          "sha256": "b00fac0e8899854078309bef4adaa480d82ecf14dc81c5097c3646973e824127"
+        },
+        "MetroPT3(AirCompressor).csv": {
+          "bytes": 218300507,
+          "compressed_bytes": 218300507,
+          "crc32_zip": "a58d0c9f",
+          "sha256": "db30ccb4ea402e3c8bf2c99db06e288d4f2a772f6928f9dbe26a920d69793e24"
+        }
+      },
+      "status": "PASS",
+      "structural_schema": {
+        "csv_member": "MetroPT3(AirCompressor).csv",
+        "data_rows": 1516948,
+        "encoding_contract": "UTF-8-SIG decoded; comma CSV parsed with Python csv.reader",
+        "header_exact": [
+          "",
+          "timestamp",
+          "TP2",
+          "TP3",
+          "H1",
+          "DV_pressure",
+          "Reservoirs",
+          "Oil_temperature",
+          "Motor_current",
+          "COMP",
+          "DV_eletric",
+          "Towers",
+          "MPG",
+          "LPS",
+          "Pressure_switch",
+          "Oil_level",
+          "Caudal_impulses"
+        ],
+        "header_field_count": 17,
+        "measurement_values_converted_or_summarized": false,
+        "metadata_label_difference": "UCI metadata labels an index variable; the archive's first literal header token is empty. The parser contract requires the exact observed header and named channel columns, not an index alias; no renaming or semantic inference is applied.",
+        "required_channels_present_exactly": [
+          "TP2",
+          "TP3",
+          "H1",
+          "DV_pressure",
+          "Reservoirs",
+          "Oil_temperature",
+          "Motor_current"
+        ],
+        "row_width_set": [
+          17
+        ],
+        "structural_status": "PASS",
+        "utf8_bom_present": false
+      },
+      "total_uncompressed_file_bytes": 218381715
+    }
+  },
+  "schema": "lrsc.p10-m4.archive-structural-verification.v1",
+  "scope": "archive and source schema only; measurement values were not converted, summarized, plotted, or used for algorithm decisions",
+  "status": "PASS_SOURCE_STRUCTURE_MATCHES_REVIEWED_PARSER_CONTRACT",
+  "verified_utc": "2026-11-25T10:37:58+00:00"
+}

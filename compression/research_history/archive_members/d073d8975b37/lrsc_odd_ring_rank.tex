@@ -1,0 +1,186 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdfauthor={Prince Upadhyay},pdftitle={Exact Rank of a Masked Near-Nyquist Channel Map on Odd Cyclic Lattices}}
+\title{Exact Rank of a Masked Near-Nyquist Channel Map on Odd Cyclic Lattices}
+\author{Prince Upadhyay\\Independent Researcher, India}
+\date{Draft for author review --- 10 October 2026}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a specified single-step local-shedding profile on an odd cyclic lattice, this paper determines exactly the rank of its reflection-even, masked Fourier channel map after a fixed circulant stencil. If at least one reflection orbit is inactive, the rank equals the number of active reflection orbits for every odd ring size $M\geq9$. The proof derives explicit Fourier coefficients in the two residue classes modulo four, proves nonvanishing at every required mode, and combines a Chebyshev--Vandermonde argument with injectivity of the stencil on the masked channel space. The result concerns this finite operator only; it does not imply a universal channel-subset compression number or a physical law.
+\end{abstract}
+\section{Definitions and statement}
+Let $M\geq9$ be odd, $k=(M-1)/2$, and identify the cyclic lattice with $\mathbb Z_M$. Fix $A>0$ and define
+\[
+ X_t=1+A\cos\!\left(\frac{2\pi kt}{M}\right),\qquad
+ j_t=X_t-\min\{X_{t-1},X_t,X_{t+1}\}.
+\]
+Let $m:\mathbb Z_M\to\{0,1\}$ satisfy $m_t=m_{-t}$. Reflection orbits are the sets $\{t,-t\}$; suppose at least one such orbit is inactive, and let $p$ be the number of active orbits.
+
+Use the discrete Fourier convention
+\[
+ \widehat j_r=\frac1M\sum_{t\in\mathbb Z_M}j_t e^{-2\pi i rt/M}.
+\]
+The conjugate-balanced pre-stencil columns are the real vectors
+\[
+ w_0(i)=\widehat j_0m_i,\qquad
+ w_r(i)=2\widehat j_r m_i\cos(2\pi ri/M)\quad(1\leq r\leq k),
+\]
+where $\widehat j_r$ is real by reflection symmetry. Let $S$ be the circulant operator whose Fourier multiplier is $s_q=\cos(2\pi q/M)-1$, and write $V=SW$ for the matrix with columns $Sw_r$.
+
+\begin{theorem}\label{thm:rank}
+Under these hypotheses, $\operatorname{rank}(V)=p$.
+\end{theorem}
+
+The theorem is a statement about the displayed finite operator. In particular, $p$ is the matrix/channel rank, not the minimum number $K_\tau$ of columns selected to meet a separate approximation tolerance.
+
+\section{The local-shedding profile}
+Put $\alpha=\pi/M$ and take centered representatives $t=-k,\ldots,k$. Since
+\[
+ \cos(2\pi kt/M)=\cos((\pi-\alpha)t)=(-1)^t\cos(\alpha t),
+\]
+it follows that $X_t=1+A(-1)^t\cos(\alpha t)$. For odd $|t|$, $X_t$ is the local minimum and $j_t=0$. At the origin, $j_0=A(1+\cos\alpha)$. For even $|t|>0$, the smaller neighboring value is at the site with absolute index $|t|-1$, so
+\begin{equation}\label{eq:jprofile}
+ j_t=A\{\cos(|t|\alpha)+\cos((|t|-1)\alpha)\}.
+\end{equation}
+Thus $j$ is real and even. With $L=\lfloor(M-1)/4\rfloor$, its Fourier coefficients are
+\begin{equation}\label{eq:fourierfinite}
+ \widehat j_r=\frac1M\left(j_0+2\sum_{u=1}^{L}j_{2u}\cos(4\pi ru/M)\right).
+\end{equation}
+
+For $1\leq u\leq L$, the adjacent cosines combine to
+\[
+ j_{2u}=2A\cos(\alpha/2)\cos((4u-1)\alpha/2),
+ \qquad j_0=2A\cos^2(\alpha/2).
+\]
+Consequently
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}M B_r,
+ \quad B_r=\cos(\alpha/2)+2\sum_{u=1}^L
+ \cos((4u-1)\alpha/2)\cos(4ru\alpha).
+\]
+The product-to-sum identity converts this into two finite arithmetic progressions:
+\[
+ B_r=\cos(\alpha/2)+\sum_{u=1}^{L}\cos\!\left(\left[2(2r+1)u-\tfrac12\right]\alpha\right)
+ +\sum_{u=1}^{L}\cos\!\left(\left[2(2r-1)u+\tfrac12\right]\alpha\right).
+\]
+Their sum follows from the geometric-series identity
+\[
+ \sum_{u=1}^L\cos(ud+\beta)=
+ \frac{\sin(Ld/2)}{\sin(d/2)}
+ \cos\left(\beta+\frac{(L+1)d}{2}\right).
+\]
+For clarity, the residue-class substitutions are
+\[
+ (L\alpha,(L+1)\alpha)=
+ \begin{cases}
+ (\pi/4-3\alpha/4,\,\pi/4+\alpha/4),&M=4L+3,\\
+ (\pi/4-\alpha/4,\,\pi/4+3\alpha/4),&M=4L+1.
+ \end{cases}
+\]
+Before collecting terms over the common denominator, put $u=(2r-1)\alpha$ and $v=(2r+1)\alpha$. Product-to-sum gives
+\begin{align*}
+ 2D_rB_r={}&2D_r\cos(\alpha/2)
+ +\sin u\{\sin((2L+1)v-\alpha/2)-\sin(v-\alpha/2)\}\\
+ &+\sin v\{\sin((2L+1)u+\alpha/2)-\sin(u+\alpha/2)\}.
+\end{align*}
+Substituting the cases above and using $2\sin x\cos y=\sin(x+y)+\sin(x-y)$ gives, for
+$D_r=\sin((2r-1)\alpha)\sin((2r+1)\alpha)$,
+\begin{align*}
+ D_rB_r&=-\frac{\sin(2\alpha)}2
+ \left[(-1)^r\cos(r\alpha)+\sin(\alpha/2)\right],&&M=4L+3,\\
+ D_rB_r&=-\sin\alpha
+ \left[(-1)^r\cos(r\alpha)\cos(2r\alpha)
+ +\cos\alpha\sin(\alpha/2)\right],&&M=4L+1.
+\end{align*}
+This supplies the finite-sum reduction used below.
+
+\section{Nonvanishing of the required Fourier coefficients}
+\begin{lemma}\label{lem:nonzero}
+For every odd $M\geq9$, $\widehat j_r\neq0$ for each integer $0\leq r<k$.
+\end{lemma}
+\begin{proof}
+Finite trigonometric summation in \eqref{eq:fourierfinite} gives the following expressions. The denominators displayed below are nonzero for $0\leq r<k$.
+
+If $M=4L+3$, then
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}{M}B_r,\quad
+ B_r=-\frac{\sin(2\alpha)\{(-1)^r\cos(r\alpha)+\sin(\alpha/2)\}}
+ {2\sin((2r-1)\alpha)\sin((2r+1)\alpha)}.
+\]
+For even $r$ the brace is positive. For odd $r$,
+\[
+ r\alpha\leq(k-1)\alpha=\frac\pi2-\frac{3\alpha}{2},
+ \qquad \cos(r\alpha)\geq\sin(3\alpha/2)>\sin(\alpha/2),
+\]
+so the brace is strictly negative. Hence $B_r\neq0$.
+
+If $M=4L+1$, then $k=2L$ and
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}{M}B_r,\quad
+ B_r=-\frac{\sin\alpha\{(-1)^r\cos(r\alpha)\cos(2r\alpha)+c\}}
+ {\sin((2r-1)\alpha)\sin((2r+1)\alpha)},
+ \qquad c=\cos\alpha\sin(\alpha/2).
+\]
+A zero would require $|\cos(r\alpha)\cos(2r\alpha)|=c$. The four ranges below exclude equality.
+
+For $0\leq r\leq L-1$, $f(x)=\cos x\cos2x$ is strictly decreasing on $[0,\pi/4)$, because
+\[
+ f'(x)=-\sin x\{\cos(2x)+4\cos^2x\}<0.
+\]
+It follows that
+\[
+ |\cos(r\alpha)\cos(2r\alpha)|\geq
+ \cos(\pi/4-5\alpha/4)\sin(5\alpha/2)
+ >\frac{5\alpha}{\pi\sqrt2}>\frac\alpha2>c.
+\]
+Here $\alpha\leq\pi/9$, $\sin x\geq2x/\pi$ for $0\leq x\leq\pi/2$, and $c<\alpha/2$.
+
+At $r=L$, the absolute product is $\cos(L\alpha)\sin(\alpha/2)<c$, since $L\alpha=\pi/4-\alpha/4>\alpha$ and cosine decreases on this interval.
+
+For $L+1\leq r\leq2L-1$, set $s=2L-r$ and $t=(s+1/2)\alpha$. Then the absolute product is $h(t)=\sin t\cos2t$ on
+\[
+ 3\alpha/2\leq t\leq\pi/4-3\alpha/4.
+\]
+Since $h'(t)=\cos t(1-6\sin^2t)$, its only possible interior critical point is a maximum; its minimum occurs at an endpoint. At the lower endpoint,
+\[
+ \frac{h(3\alpha/2)}c
+ =\frac{(1+2\cos\alpha)\cos3\alpha}{\cos\alpha}>1,
+\]
+because $\cos3\alpha\geq1/2$. At the upper endpoint,
+\[
+ \frac{h(\pi/4-3\alpha/4)}c
+ =\sin(\pi/4-3\alpha/4)\frac{1+2\cos\alpha}{\cos\alpha}>1,
+\]
+because $\sin(\pi/4-3\alpha/4)\geq1/2$. Thus the absolute product is greater than $c$ throughout this range.
+
+The ranges cover all $0\leq r<2L$. The strict inequalities exclude equality with $c$, proving the assertion for $M\equiv1\pmod4$ and completing the lemma.
+\end{proof}
+
+\section{Rank before and after the stencil}
+\begin{proof}[Proof of Theorem~\ref{thm:rank}]
+An odd ring has $k+1$ reflection orbits. Since one orbit is inactive, $p\leq k$. Choose one representative $i_s$ from each active orbit, and set $x_s=\cos(2\pi i_s/M)$. These $p$ numbers are distinct: equality of cosines on the cyclic grid implies equality of the corresponding reflection orbits.
+
+The first $p$ pre-stencil channel columns, indexed by $r=0,\ldots,p-1$, have nonzero Fourier scales by Lemma~\ref{lem:nonzero}. Restrict them to the $p$ orbit representatives. After removing nonzero row and column factors, the resulting matrix is $[T_r(x_s)]_{0\leq r,s<p}$, where $T_r$ is the Chebyshev polynomial of degree $r$. Its determinant is a nonzero constant times $\prod_{i<j}(x_j-x_i)$, so the columns are independent and $\operatorname{rank}(W)\geq p$.
+
+Every column is reflection-even and vanishes on inactive sites. The vector space of reflection-even functions supported on the $p$ active orbits has dimension $p$, so $\operatorname{rank}(W)\leq p$. Hence $\operatorname{rank}(W)=p$.
+
+The multiplier $s_q$ vanishes only for $q=0$ in $\mathbb Z_M$, so $\ker S$ consists of constant vectors. Every vector in $\operatorname{span}(W)$ vanishes at an inactive site. Thus $\ker S\cap\operatorname{span}(W)=\{0\}$, and $S$ is injective on this span. Therefore $\operatorname{rank}(V)=\operatorname{rank}(W)=p$.
+\end{proof}
+
+\section{Relation to prior work and scope}
+Circulant matrices are diagonalized by the discrete Fourier transform, and general rank questions for circulants have a long history; see Ingleton~\cite{ingleton}. Delvaux and Van Barel study maximal rank-deficient submatrices of Fourier matrices of prime-power order~\cite{delvauxvanbarel}; their object is a Fourier submatrix, rather than the profile-generated, reflection-masked cosine-channel map considered here. The present conclusion is narrower and uses additional structure: the specified nonlinear local-min profile, reflection-symmetric binary mask, conjugate-balanced channels, and a stencil with constant kernel. Neither comparison establishes novelty. Conversely, this paper does not offer a new general theorem about circulant rank.
+
+The theorem does not imply a universal fixed-tolerance compression cardinality, does not concern multiple iterations of the redistribution map, and does not derive a microscopic physical mechanism. Finite benchmark subset searches are outside the theorem and are not used in the proof.
+
+\section*{Reproducibility and evidence boundary}
+The proof is analytic and finite-dimensional; it does not depend on a numerical sweep. The \href{https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/blob/89aadb0fca3733b0156efc3c21d523f43a496e5/odd-ring-rank-theorem/v1.2/verify_lrsc_odd_ring_rank_v1_2.py}{pinned v1.2 verification companion} is publicly available. The frozen theorem release has \href{https://doi.org/10.17605/OSF.IO/NM5BW}{OSF DOI 10.17605/OSF.IO/NM5BW}. The independent \href{https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/tree/89aadb0fca3733b0156efc3c21d523f43a496e5/odd-ring-rank-theorem/v1.2.1-supplement}{v1.2.1 proof clarification} and \href{https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/tree/89aadb0fca3733b0156efc3c21d523f43a496e5/odd-ring-rank-theorem/v1.2.2-supplement}{v1.2.2 errata and replication supplement} are also archived. These finite checks are corroborative; their historical outputs are not represented as fresh reproductions. A new verifier run remains a pre-submission task.
+
+\bibliographystyle{plain}
+\bibliography{lrsc_references}
+\end{document}

@@ -1,0 +1,57 @@
+{
+  "experiment": "LRSC_v1_dictionary_span",
+  "scope": "Floating-point exploratory diagnostic; not a codec or a mathematical certificate",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "script_sha256": "f136c1bd551afffbeef0dcebf10c99f54c7d83370479e39a25cfa7c4d435f448",
+  "results": [
+    {
+      "theta": 0.07,
+      "active_nodes": 83,
+      "dictionary_rank": 42,
+      "full_channel_closure_error": 2.4415610607636444e-16,
+      "projection_error": {
+        "constant": 1.0,
+        "one_tone": 0.3409423960732609,
+        "near_nyquist": 0.06778456243767897,
+        "random": 0.805430222353159,
+        "impulse": 0.1084652289093281,
+        "LRSC_fixed_target": 3.492405807248269e-15
+      },
+      "max_dictionary_column_mean": 1.2265721547310757e-19
+    },
+    {
+      "theta": 0.08,
+      "active_nodes": 81,
+      "dictionary_rank": 41,
+      "full_channel_closure_error": 3.9661469629334962e-16,
+      "projection_error": {
+        "constant": 1.0,
+        "one_tone": 0.36675802007123787,
+        "near_nyquist": 0.08273036327220962,
+        "random": 0.805908667743866,
+        "impulse": 0.10976425998969025,
+        "LRSC_fixed_target": 3.4537911948233806e-15
+      },
+      "max_dictionary_column_mean": 3.5044918706602167e-20,
+      "K11_unit_weight_error": 0.0009623691276652709,
+      "K11_fitted_weight_error": 0.00038823261817849154
+    },
+    {
+      "theta": 0.09,
+      "active_nodes": 79,
+      "dictionary_rank": 40,
+      "full_channel_closure_error": 2.436547316592828e-16,
+      "projection_error": {
+        "constant": 1.0,
+        "one_tone": 0.40633701965934926,
+        "near_nyquist": 0.0985788008598587,
+        "random": 0.8078800726047091,
+        "impulse": 0.11111111111111145,
+        "LRSC_fixed_target": 2.6117197355411856e-15
+      },
+      "max_dictionary_column_mean": 5.2567378059903247e-20
+    }
+  ]
+}

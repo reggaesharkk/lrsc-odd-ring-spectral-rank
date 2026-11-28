@@ -1,0 +1,96 @@
+P10-M4 WSL runtime and Blosc2 file diagnostics
+UTC: 2026-11-25T07:27:43.272568+00:00
+
+Exact M2b2 LD_LIBRARY_PATH precedence (from RUN_M2B2_UBUNTU.sh):
+/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/sz3/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/sz3/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/fpzip/lib:/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib:
+
+ldd outputs:
+[zfp] PASS
+	linux-vdso.so.1 (0x0000f92037c8c000)
+	libzfp.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1 (0x0000f92037ba0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f92037ad0000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f92037900000)
+	/lib/ld-linux-aarch64.so.1 (0x0000f92037c40000)
+  libzfp.so.1: /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/zfp/lib/libzfp.so.1 sha256=081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108 expected=081294294dcadba42d4eba7c3c3811c6bb9582ecd1da641c3f073be0ae9c8108 path_match=True hash_match=True
+[sz3] PASS
+	linux-vdso.so.1 (0x0000ff68f3acc000)
+	libzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000ff68f3760000)
+	libstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000ff68f34c0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000ff68f33f0000)
+	libgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000ff68f33b0000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000ff68f31e0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000ff68f3a90000)
+  libzstd.so: /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so sha256=70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b expected=70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b path_match=True hash_match=True
+[sz3_m2b2_helper] PASS
+	linux-vdso.so.1 (0x0000fd293064c000)
+	libzstd.so => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so (0x0000fd2930440000)
+	libstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000fd29301a0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000fd29300d0000)
+	libgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000fd2930090000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000fd292fec0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000fd2930600000)
+  libzstd.so: /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/sz3/lib/libzstd.so sha256=70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b expected=70cc0cecac1d51c37b28566773bc8c8403db7ea58fbb1955bb044e740ca9fa9b path_match=True hash_match=True
+[fpzip] PASS
+	linux-vdso.so.1 (0x0000f2c516e2e000)
+	libfpzip.so.1 => /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1 (0x0000f2c516d60000)
+	libstdc++.so.6 => /usr/lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000f2c516ac0000)
+	libc.so.6 => /usr/lib/aarch64-linux-gnu/libc.so.6 (0x0000f2c5168f0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000f2c516de0000)
+	libgcc_s.so.1 => /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000f2c5168b0000)
+	libm.so.6 => /usr/lib/aarch64-linux-gnu/libm.so.6 (0x0000f2c5167e0000)
+  libfpzip.so.1: /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_build/fpzip/lib/libfpzip.so.1 sha256=2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc expected=2dba8e65fc03a50e8e22162db118cca80e7f4f23dc9a473e8be6d1c9f362ccdc path_match=True hash_match=True
+
+Alternate installed ZFP library:
+{"actual_sha256": "78f2c71e9a5188c9949a8bff208f5c2596f8ffd747bc99c15a91fbca77c543e6", "historical_manifest_sha256": "78f2c71e9a5188c9949a8bff208f5c2596f8ffd747bc99c15a91fbca77c543e6", "matches_historical_manifest": true, "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/zfp/lib/libzfp.so.1"}
+
+Blosc2 package comparison verdict:
+ALL_BLOSC2_PACKAGE_FILES_IDENTICAL; aggregate mismatch is hashing-order procedure
+{
+  "blosc2_dist_info": {
+    "all_individual_files_match": true,
+    "changed_paths": [],
+    "current_aggregate_canonical_posix_path_sort": "1701df2a6cde39969ab1a52858e449882489f23a29d449f0ec17b52dca0eddd4",
+    "current_file_count": 7,
+    "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages/blosc2-4.3.3.dist-info",
+    "current_total_bytes": 17762,
+    "extra_current_paths": [],
+    "missing_current_paths": [],
+    "pinned_aggregate_as_stored": "dd3ad4ad41b6c13af6494122ec0f629965b502749aab4da09f17d355464ba3ff",
+    "pinned_aggregate_canonical_posix_path_sort": "1701df2a6cde39969ab1a52858e449882489f23a29d449f0ec17b52dca0eddd4",
+    "pinned_aggregate_recomputed_stored_order": "dd3ad4ad41b6c13af6494122ec0f629965b502749aab4da09f17d355464ba3ff",
+    "pinned_file_count": 7,
+    "pinned_total_bytes": 17762
+  },
+  "blosc2_package": {
+    "all_individual_files_match": true,
+    "changed_paths": [],
+    "current_aggregate_canonical_posix_path_sort": "9e3a1c0114c637c0f08c2f02543a04f25c47592a599af3b967b636611e073450",
+    "current_file_count": 80,
+    "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages/blosc2",
+    "current_total_bytes": 15930377,
+    "extra_current_paths": [],
+    "missing_current_paths": [],
+    "pinned_aggregate_as_stored": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+    "pinned_aggregate_canonical_posix_path_sort": "9e3a1c0114c637c0f08c2f02543a04f25c47592a599af3b967b636611e073450",
+    "pinned_aggregate_recomputed_stored_order": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+    "pinned_file_count": 80,
+    "pinned_total_bytes": 15930377
+  },
+  "site_packages": {
+    "all_individual_files_match": true,
+    "changed_paths": [],
+    "current_aggregate_canonical_posix_path_sort": "7b79eb62f1bd7cdb76a4b2c6972337ef0eb0d2ea688c90176557c2d86f2a18fe",
+    "current_file_count": 769,
+    "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages",
+    "current_total_bytes": 33682137,
+    "extra_current_paths": [],
+    "missing_current_paths": [],
+    "pinned_aggregate_as_stored": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+    "pinned_aggregate_canonical_posix_path_sort": "7b79eb62f1bd7cdb76a4b2c6972337ef0eb0d2ea688c90176557c2d86f2a18fe",
+    "pinned_aggregate_recomputed_stored_order": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+    "pinned_file_count": 769,
+    "pinned_total_bytes": 33682137
+  }
+}
+
+No codec execution, dataset access, install, rebuild, or historical write was performed.

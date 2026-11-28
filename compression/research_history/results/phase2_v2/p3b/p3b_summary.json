@@ -1,0 +1,56 @@
+{
+  "status": "P3B_EXPLORATORY_NOT_FROZEN",
+  "development_windows": 96,
+  "final_windows_evaluated": 0,
+  "tolerance": 0.001,
+  "operator": "One-step periodic threshold-gated flux divergence plus diffusion",
+  "model_threshold": 0.06,
+  "latent_quantization": "float16",
+  "entropy_coder": "Zstandard level 9",
+  "mode_pass_counts": {
+    "identity": 96,
+    "ungated_transport": 96,
+    "gated_transport": 96
+  },
+  "baseline_total_bytes": 18035,
+  "best_without_gate_total_bytes": 17986,
+  "best_with_gate_total_bytes": 17971,
+  "gated_additional_savings_bytes": 15,
+  "total_savings_vs_baseline_pct": 0.3548655392292764,
+  "source_sha256": {
+    "runner": "7c299797cdd76891f1eaaed0c8d8aa84117e57e759548748da49856fe40891e4",
+    "decoder": "463489f0a2ddcaa8c4db4ac9f2ab4e1df5896497040270c74698d64e12e5a010",
+    "development_data": "1503856aafe4e248010c61bc5dc6eb5e77527ce81321d3190d4f6600492bbfb1",
+    "p2_cases": "1d649a764cf9ab5c1b43e4b2fe1ab8f5f66a0d46774572a00d70ff3bd97560c6"
+  },
+  "interpretation": "Operator-derived exploratory experiment, not proof of original LRSC theorem or general compression superiority",
+  "summary": {
+    "masked_redistribution": {
+      "windows": 32,
+      "gated_passing": 32,
+      "ungated_passing": 32,
+      "gated_strict_wins": 4,
+      "mean_baseline_bytes": 198.59375,
+      "mean_best_without_gate": 197.75,
+      "mean_best_with_gate": 197.5625
+    },
+    "ungated_transport_control": {
+      "windows": 32,
+      "gated_passing": 32,
+      "ungated_passing": 32,
+      "gated_strict_wins": 1,
+      "mean_baseline_bytes": 166.1875,
+      "mean_best_without_gate": 166.0625,
+      "mean_best_with_gate": 165.96875
+    },
+    "phase_randomized_control": {
+      "windows": 32,
+      "gated_passing": 32,
+      "ungated_passing": 32,
+      "gated_strict_wins": 4,
+      "mean_baseline_bytes": 198.8125,
+      "mean_best_without_gate": 198.25,
+      "mean_best_with_gate": 198.0625
+    }
+  }
+}

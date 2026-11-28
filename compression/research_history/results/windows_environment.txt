@@ -1,0 +1,5 @@
+LRSC Codec Lab - Windows ARM64
+Date: 2026-11-21T01:47:42.6924382+05:30
+Platform: Microsoft Windows 10.0.26300
+Architecture: 
+Python 3.12.10

@@ -1,0 +1,1072 @@
+{
+  "status": "development_only",
+  "protocol": "LRSC_PHASE2_v1",
+  "shape": [
+    96,
+    99
+  ],
+  "dtype": "float64",
+  "numpy": "2.5.5",
+  "generator_sha256": "a3397b3b7221ee3e9d2b85d2463009dcf7ab27d0caf507ea9c73566f6e6b459a",
+  "contract_sha256": "8c6fc49fe90ae9772baf193a200bdac7828aead2ad77ae45d557fed41f23541e",
+  "data_sha256": "acc08a6f9bbf43f47b370b2d41a283bf4458dbb0bd397c7e374dfc2f6780412d",
+  "rows": [
+    {
+      "index": 0,
+      "seed": 210000,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 1,
+      "seed": 210000,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 2,
+      "seed": 210000,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 3,
+      "seed": 210000,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 4,
+      "seed": 210000,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 5,
+      "seed": 210000,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 6,
+      "seed": 210000,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 7,
+      "seed": 210000,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 8,
+      "seed": 210000,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 9,
+      "seed": 210000,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 10,
+      "seed": 210000,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 11,
+      "seed": 210000,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 0.22797176085978424,
+        "center": 98
+      }
+    },
+    {
+      "index": 12,
+      "seed": 210001,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 13,
+      "seed": 210001,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 14,
+      "seed": 210001,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 15,
+      "seed": 210001,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 16,
+      "seed": 210001,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 17,
+      "seed": 210001,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 18,
+      "seed": 210001,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 19,
+      "seed": 210001,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 20,
+      "seed": 210001,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 21,
+      "seed": 210001,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 22,
+      "seed": 210001,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 23,
+      "seed": 210001,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 49,
+        "phi": 1.438845669716021,
+        "center": 82
+      }
+    },
+    {
+      "index": 24,
+      "seed": 210002,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 25,
+      "seed": 210002,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 26,
+      "seed": 210002,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 27,
+      "seed": 210002,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 28,
+      "seed": 210002,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 29,
+      "seed": 210002,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 30,
+      "seed": 210002,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 31,
+      "seed": 210002,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 32,
+      "seed": 210002,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 33,
+      "seed": 210002,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 34,
+      "seed": 210002,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 35,
+      "seed": 210002,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 7,
+        "phi": 3.225344922629398,
+        "center": 60
+      }
+    },
+    {
+      "index": 36,
+      "seed": 210003,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 37,
+      "seed": 210003,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 38,
+      "seed": 210003,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 39,
+      "seed": 210003,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 40,
+      "seed": 210003,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 41,
+      "seed": 210003,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 42,
+      "seed": 210003,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 43,
+      "seed": 210003,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 44,
+      "seed": 210003,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 45,
+      "seed": 210003,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 46,
+      "seed": 210003,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 47,
+      "seed": 210003,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 0.6630968420715028,
+        "center": 29
+      }
+    },
+    {
+      "index": 48,
+      "seed": 210004,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 49,
+      "seed": 210004,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 50,
+      "seed": 210004,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 51,
+      "seed": 210004,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 52,
+      "seed": 210004,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 53,
+      "seed": 210004,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 54,
+      "seed": 210004,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 55,
+      "seed": 210004,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 56,
+      "seed": 210004,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 57,
+      "seed": 210004,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 58,
+      "seed": 210004,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 59,
+      "seed": 210004,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 3.896322409685433,
+        "center": 10
+      }
+    },
+    {
+      "index": 60,
+      "seed": 210005,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 61,
+      "seed": 210005,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 62,
+      "seed": 210005,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 63,
+      "seed": 210005,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 64,
+      "seed": 210005,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 65,
+      "seed": 210005,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 66,
+      "seed": 210005,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 67,
+      "seed": 210005,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 68,
+      "seed": 210005,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 69,
+      "seed": 210005,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 70,
+      "seed": 210005,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 71,
+      "seed": 210005,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 4.431195183607721,
+        "center": 20
+      }
+    },
+    {
+      "index": 72,
+      "seed": 210006,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 73,
+      "seed": 210006,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 74,
+      "seed": 210006,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 75,
+      "seed": 210006,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 76,
+      "seed": 210006,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 77,
+      "seed": 210006,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 78,
+      "seed": 210006,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 79,
+      "seed": 210006,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 80,
+      "seed": 210006,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 81,
+      "seed": 210006,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 82,
+      "seed": 210006,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 83,
+      "seed": 210006,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 3,
+        "phi": 5.090277703763595,
+        "center": 11
+      }
+    },
+    {
+      "index": 84,
+      "seed": 210007,
+      "family": "masked_redistribution",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 85,
+      "seed": 210007,
+      "family": "masked_redistribution",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 86,
+      "seed": 210007,
+      "family": "masked_redistribution",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 87,
+      "seed": 210007,
+      "family": "masked_redistribution",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 88,
+      "seed": 210007,
+      "family": "ungated_transport_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 89,
+      "seed": 210007,
+      "family": "ungated_transport_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 90,
+      "seed": 210007,
+      "family": "ungated_transport_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 91,
+      "seed": 210007,
+      "family": "ungated_transport_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 92,
+      "seed": 210007,
+      "family": "phase_randomized_control",
+      "step": 16,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 93,
+      "seed": 210007,
+      "family": "phase_randomized_control",
+      "step": 32,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 94,
+      "seed": 210007,
+      "family": "phase_randomized_control",
+      "step": 48,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    },
+    {
+      "index": 95,
+      "seed": 210007,
+      "family": "phase_randomized_control",
+      "step": 64,
+      "parameters": {
+        "k": 17,
+        "phi": 1.4476621069596038,
+        "center": 84
+      }
+    }
+  ],
+  "warning": "Seed and model parameters are provenance only. Do not pass them to a compressor or decoder."
+}

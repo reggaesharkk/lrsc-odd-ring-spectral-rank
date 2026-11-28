@@ -1,0 +1,60 @@
+{
+  "status": "P2H_EXPLORATORY_SELECTOR_TIMING_NOT_FINAL",
+  "cases": 142,
+  "timing_repeats": 3,
+  "prior_winner_files_byte_for_byte_replayed": 142,
+  "prior_full_selector_total_bytes": 12169,
+  "final_windows_evaluated": 0,
+  "target": "operator outputs from archived public measured series",
+  "selector_modes": {
+    "conventional": "dense FP16 zlib; fallback dense FP32 raw, then FP64 raw",
+    "two_mode": "P2C index and dense FP16 zlib; fallback dense FP32 raw, then FP64 raw",
+    "exhaustive": "all existing P2B candidates and P2C index/runs"
+  },
+  "totals": {
+    "conventional": {
+      "encoded_bytes": 16524,
+      "median_case_encoding_ms": 0.0426,
+      "sum_per_case_median_ms": 6.3997,
+      "max_relative_l2": 0.0003669284457106531,
+      "modes": {
+        "P2B:dense_fp16_zlib": 142
+      }
+    },
+    "two_mode": {
+      "encoded_bytes": 12251,
+      "median_case_encoding_ms": 0.1184,
+      "sum_per_case_median_ms": 17.5438,
+      "max_relative_l2": 0.0004901638698996472,
+      "modes": {
+        "P2C:index": 117,
+        "P2B:dense_fp16_zlib": 25
+      }
+    },
+    "exhaustive": {
+      "encoded_bytes": 12169,
+      "median_case_encoding_ms": 1.13995,
+      "sum_per_case_median_ms": 163.7554,
+      "max_relative_l2": 0.0004901638698996472,
+      "modes": {
+        "P2C:index": 103,
+        "P2C:runs": 7,
+        "P2B:sparse_preimage_fp16_zlib": 7,
+        "P2B:dense_fp16_zlib": 19,
+        "P2B:dense_fp16_zstd": 6
+      }
+    }
+  },
+  "p2f_source_sha256": "9858fee4ba6cd778b771036bb9cad1b2b6cf536b8cdf2ca12c04b87456e9d7fa",
+  "p2h_script_sha256": "c92534900361d39ccb784944b1a3cbe7de62683fc422fad294dc1b84c3e0d7d8",
+  "limitations": [
+    "Replays previously explored data: not a fresh blind evaluation",
+    "All three selectors contain full stream headers; no external format tag required",
+    "Per-window median timings reflect this CPU and software state, not independently benchmarked performance",
+    "Time includes generating and validating candidates; does not measure disk I/O or energy",
+    "Mode choice uses only the output samples y",
+    "Original measurements are not compressed",
+    "No LRSC-specific advantage established; generic sparse Laplacian mechanism",
+    "Neither reserved final holdout was read"
+  ]
+}

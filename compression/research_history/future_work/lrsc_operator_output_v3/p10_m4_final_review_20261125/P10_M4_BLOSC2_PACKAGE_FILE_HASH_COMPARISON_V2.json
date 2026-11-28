@@ -1,0 +1,82 @@
+{
+  "aggregate_sort_diagnosis": {
+    "diagnosis": "The prior aggregate mismatch is caused by platform-dependent pathlib component ordering (case-sensitive POSIX versus case-folded Windows); every individual file path, byte count, and SHA-256 matches.",
+    "observed_prior_wsl_aggregate_matches_posix_component_sort": true,
+    "pinned_aggregate_matches_casefolded_component_sort": true
+  },
+  "baseline_inventory_source": "The prior M4 candidate pin contains per-file inventory arrays for all 769 site-packages files and both Blosc2 package trees; the standalone M2b2 environment JSON contains runtime library inventory, not this Python package tree.",
+  "baseline_pin_path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m4_prefreeze_runtime_revision_20261125/P10_M4_PINNED_IMPLEMENTATION_BASELINE_PRE_RUNTIME_REVISION.json",
+  "baseline_pin_sha256": "5072aa9524d32fae846469e4aa9946ece8b274605cd2675cf73315d866cdaa62",
+  "normalization": {
+    "aggregate_line_format": "sha256 + single space + decimal byte count + single space + relative path + LF",
+    "encoding": "UTF-8",
+    "exclusions": [
+      "directories containing __pycache__",
+      "files ending .pyc",
+      "files ending .pyo"
+    ],
+    "line_ending": "LF",
+    "path_representation": "POSIX relative path via Path.relative_to(...).as_posix()",
+    "relative_path_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages",
+    "sort": "Unicode code-point lexicographic order of POSIX relative-path strings"
+  },
+  "package_verdict": "ALL_BLOSC2_PACKAGE_FILES_IDENTICAL; aggregate mismatch is hashing-order procedure",
+  "previous_wsl_reported_site_packages_aggregate": "f9521cef438baad04b827a6e38c97aa054a05e32b183e0ce1a51f63dcea5140c",
+  "previous_wsl_reported_site_packages_expected_aggregate": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+  "previous_wsl_runtime_log": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m4_prefreeze_runtime_revision_20261125/P10_M4_WSL_RUNTIME_CHECK_20261125T070017Z.txt",
+  "schema": "P10-M4-BLOSC2-FILE-COMPARISON-v0.1",
+  "timestamp_utc": "2026-11-25T07:32:00.105250+00:00",
+  "tree_comparisons": {
+    "blosc2_dist_info": {
+      "all_individual_files_match": true,
+      "changed_paths": [],
+      "current_aggregate_canonical_posix_path_sort": "1701df2a6cde39969ab1a52858e449882489f23a29d449f0ec17b52dca0eddd4",
+      "current_file_count": 7,
+      "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages/blosc2-4.3.3.dist-info",
+      "current_total_bytes": 17762,
+      "extra_current_paths": [],
+      "missing_current_paths": [],
+      "pinned_aggregate_as_stored": "dd3ad4ad41b6c13af6494122ec0f629965b502749aab4da09f17d355464ba3ff",
+      "pinned_aggregate_canonical_posix_path_sort": "1701df2a6cde39969ab1a52858e449882489f23a29d449f0ec17b52dca0eddd4",
+      "pinned_aggregate_casefolded_path_component_sort": "dd3ad4ad41b6c13af6494122ec0f629965b502749aab4da09f17d355464ba3ff",
+      "pinned_aggregate_posix_path_component_sort": "1701df2a6cde39969ab1a52858e449882489f23a29d449f0ec17b52dca0eddd4",
+      "pinned_aggregate_recomputed_stored_order": "dd3ad4ad41b6c13af6494122ec0f629965b502749aab4da09f17d355464ba3ff",
+      "pinned_file_count": 7,
+      "pinned_total_bytes": 17762
+    },
+    "blosc2_package": {
+      "all_individual_files_match": true,
+      "changed_paths": [],
+      "current_aggregate_canonical_posix_path_sort": "9e3a1c0114c637c0f08c2f02543a04f25c47592a599af3b967b636611e073450",
+      "current_file_count": 80,
+      "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages/blosc2",
+      "current_total_bytes": 15930377,
+      "extra_current_paths": [],
+      "missing_current_paths": [],
+      "pinned_aggregate_as_stored": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+      "pinned_aggregate_canonical_posix_path_sort": "9e3a1c0114c637c0f08c2f02543a04f25c47592a599af3b967b636611e073450",
+      "pinned_aggregate_casefolded_path_component_sort": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+      "pinned_aggregate_posix_path_component_sort": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+      "pinned_aggregate_recomputed_stored_order": "3e084c69e282e58b522ff289014905fb4e7b4b540574122c04fd11dfe8573cba",
+      "pinned_file_count": 80,
+      "pinned_total_bytes": 15930377
+    },
+    "site_packages": {
+      "all_individual_files_match": true,
+      "changed_paths": [],
+      "current_aggregate_canonical_posix_path_sort": "7b79eb62f1bd7cdb76a4b2c6972337ef0eb0d2ea688c90176557c2d86f2a18fe",
+      "current_file_count": 769,
+      "current_root": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/lib/python3.14/site-packages",
+      "current_total_bytes": 33682137,
+      "extra_current_paths": [],
+      "missing_current_paths": [],
+      "pinned_aggregate_as_stored": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+      "pinned_aggregate_canonical_posix_path_sort": "7b79eb62f1bd7cdb76a4b2c6972337ef0eb0d2ea688c90176557c2d86f2a18fe",
+      "pinned_aggregate_casefolded_path_component_sort": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+      "pinned_aggregate_posix_path_component_sort": "f9521cef438baad04b827a6e38c97aa054a05e32b183e0ce1a51f63dcea5140c",
+      "pinned_aggregate_recomputed_stored_order": "2ebb87bcb3d3f6b994d58acb0d87f5ef2703f16a0d55b1e16a60ce1cf20e4e9a",
+      "pinned_file_count": 769,
+      "pinned_total_bytes": 33682137
+    }
+  }
+}

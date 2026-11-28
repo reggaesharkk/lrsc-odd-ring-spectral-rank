@@ -1,0 +1,50 @@
+test_blosc2_worker_is_bounded_and_frozen_adapter_copy_is_preserved (__main__.M4PreflightTests.test_blosc2_worker_is_bounded_and_frozen_adapter_copy_is_preserved) ... ok
+test_coordinate_plan_is_exact (__main__.M4PreflightTests.test_coordinate_plan_is_exact) ... ok
+test_cstar_dstar_envelope_membership_ties_and_decode (__main__.M4PreflightTests.test_cstar_dstar_envelope_membership_ties_and_decode) ... ok
+test_fail_closed_without_freeze_receipt_and_no_acquisition_code (__main__.M4PreflightTests.test_fail_closed_without_freeze_receipt_and_no_acquisition_code) ... ok
+test_freeze_receipt_requires_exact_approved_archive_endpoints (__main__.M4PreflightTests.test_freeze_receipt_requires_exact_approved_archive_endpoints) ... FAIL
+test_hydraulic_parser_selects_one_native_cycle_only (__main__.M4PreflightTests.test_hydraulic_parser_selects_one_native_cycle_only) ... ok
+test_metro_parser_selects_rows_and_does_not_convert_excluded_tokens (__main__.M4PreflightTests.test_metro_parser_selects_rows_and_does_not_convert_excluded_tokens) ... ok
+test_native_runner_adapter_and_m2b2_wsl_library_precedence (__main__.M4PreflightTests.test_native_runner_adapter_and_m2b2_wsl_library_precedence) ... ok
+test_safe_archive_extraction_is_allowlisted_and_hash_checked (__main__.M4PreflightTests.test_safe_archive_extraction_is_allowlisted_and_hash_checked) ... ok
+test_saved_evidence_selector_rechecks_metrics_hashes_and_timing (__main__.M4PreflightTests.test_saved_evidence_selector_rechecks_metrics_hashes_and_timing) ... ok
+test_selected_malformed_tokens_fail_closed (__main__.M4PreflightTests.test_selected_malformed_tokens_fail_closed) ... ok
+test_zero_denominator_and_joint_quality_gates (__main__.M4PreflightTests.test_zero_denominator_and_joint_quality_gates) ... ok
+
+======================================================================
+FAIL: test_freeze_receipt_requires_exact_approved_archive_endpoints (__main__.M4PreflightTests.test_freeze_receipt_requires_exact_approved_archive_endpoints)
+----------------------------------------------------------------------
+m4_harness.AuthorizationRequired: approved_data_endpoints must exactly equal the two reviewed UCI ZIP endpoints
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\2111\future_work\lrsc_operator_output_v3\p10_m4_final_review_corrections_20261125\scripts\test_m4_preflight.py", line 271, in test_freeze_receipt_requires_exact_approved_archive_endpoints
+    with self.assertRaisesRegex(m4.AuthorizationRequired, "exactly the two reviewed UCI ZIP endpoints"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "exactly the two reviewed UCI ZIP endpoints" does not match "approved_data_endpoints must exactly equal the two reviewed UCI ZIP endpoints"
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.242s
+
+FAILED (failures=1)
+{
+  "status": "PROCESS_COMPLETED_UNDER_WINDOWS_JOB_OBJECT",
+  "timestamp_utc": "2026-11-25T09:59:21+00:00",
+  "memory_limit_bytes": 536870912,
+  "memory_limit_mib": 512,
+  "configured_job_memory_limit_bytes": 536870912,
+  "configured_process_memory_limit_bytes": 536870912,
+  "peak_job_memory_bytes": 37851136,
+  "peak_job_memory_within_limit": true,
+  "peak_process_memory_bytes": 36626432,
+  "peak_process_memory_within_limit": true,
+  "job_limit_flags": 8960,
+  "job_name": "Local\\LRSC_M4_21616_c96bb3afa4d24c68afad63d0593fefd4",
+  "process_id": 27916,
+  "process_exit_code": 1,
+  "command": [
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m3b_real_regime\\venv\\Scripts\\python.exe",
+    "D:\\2111\\future_work\\lrsc_operator_output_v3\\p10_m4_final_review_corrections_20261125\\scripts\\test_m4_preflight.py"
+  ]
+}

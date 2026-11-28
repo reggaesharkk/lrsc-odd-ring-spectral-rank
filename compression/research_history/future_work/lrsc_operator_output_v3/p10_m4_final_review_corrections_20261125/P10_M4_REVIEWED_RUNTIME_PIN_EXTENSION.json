@@ -1,0 +1,50 @@
+{
+  "schema": "lrsc.p10-m4.reviewed-runtime-pin-extension.v1",
+  "captured_utc": "2026-11-25",
+  "reviewed_v3_archive": {
+    "path": "references/reviewed_v3_archive/P10_M4_FINAL_REVIEW_V3.zip",
+    "sha256": "8f7e6673591307e504f06ff079183c12cb9d3067debbed3b83f319ee6fbb8b68",
+    "internal_candidate_manifest_sha256": "b0c526f47b58209f6bc29f7c2df2e91646652faa6fec2495a051f7a608b72373",
+    "archive_root": "p10_m4_final_review_20261125"
+  },
+  "reviewed_inventory_sources": {
+    "p10_m4_pinned_implementation": "P10_M4_PINNED_IMPLEMENTATION.json",
+    "p10_m2b2_environment": "references/m3b/m2b2_native/P10_M2B2_ENVIRONMENT.json",
+    "internal_checksum_manifest": "P10_M4_FREEZE_CANDIDATE_SHA256.txt"
+  },
+  "required_worker_sources": [
+    "scripts/m4_blosc2_remote.py",
+    "references/m3b/scripts/blosc2_worker.py",
+    "references/m3b/scripts/run_classical_m3b.py",
+    "references/m3b/scripts/run_native_m3b.py",
+    "references/m3b/scripts/m3b_encoders.py",
+    "references/m3b/scripts/m3b_wire.py",
+    "scripts/run_native_m3b_m4.py",
+    "scripts/m4_native_frame_decode.py"
+  ],
+  "additional_wsl_interpreter_pin": {
+    "path": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m3b_real_regime/venv_wsl/bin/python",
+    "bytes": 7503184,
+    "sha256": "d1b87c365d0cf5a985cfedfc227ff613a5bc6ff56e841202eb9330d263bbeee9",
+    "machine": "aarch64",
+    "python_version": "3.14.4",
+    "blosc2_version": "4.3.3",
+    "numpy_version": "2.3.5",
+    "site_packages_file_count": 769,
+    "pin_scope_note": "The reviewed v3 inventory pins Python version and the complete site-packages tree but does not include the WSL interpreter executable hash. This additional executable hash was captured on 2026-11-25 for review in this revised candidate."
+  },
+  "runtime_launch_policy": {
+    "library_directory_order": [
+      "native_build/zfp/lib",
+      "native_build/fpzip/lib",
+      "native_build/sz3/lib",
+      "native_codecs/zfp/lib",
+      "native_codecs/fpzip/lib",
+      "native_codecs/sz3/lib"
+    ],
+    "loader_and_python_injection_variables_removed": ["LD_PRELOAD", "LD_AUDIT", "PYTHONPATH", "PYTHONHOME"],
+    "wsl_memory_max_bytes": 1073741824,
+    "wsl_memory_swap_max_bytes": 0,
+    "wsl_tasks_max": 64
+  }
+}

@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.84in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdfauthor={Prince Upadhyay},pdftitle={Exact Rank of Symmetry-Masked Fourier Channels on Odd Cycles}}
+\title{Exact Rank of Symmetry-Masked Fourier Channels on Odd Cycles}
+\author{Prince Upadhyay\\Independent Researcher, India\\\small ORCID: \href{https://orcid.org/0009-0002-1170-4487}{0009-0002-1170-4487}}
+\date{11 October 2026}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a finite odd cycle whose coordinates are paired by reflection. Starting from a specified cosine profile, this paper builds an even Fourier-channel matrix, keeps only the coordinates selected by a reflection-symmetric binary mask, and applies the discrete nearest-neighbor Laplacian. For every odd cycle length $M\geq9$, provided at least one reflection orbit is omitted, the resulting matrix has rank exactly $p$, the number of retained reflection orbits. The calculation rests on nonvanishing Fourier coefficients and a Chebyshev--Vandermonde minor; the discrete Laplacian does not reduce this rank. A nine-site worked example makes the matrices explicit. The theorem is limited to this finite construction and does not prove universal compression or a physical law.
+\end{abstract}
+\section{Introduction: which matrix is being ranked?}
+A rank calculation is meaningful only after the underlying matrix has been specified. Here its rows correspond to sites of a finite cycle, and its columns are sampled cosine waves. A binary mask deletes selected rows \emph{before} a nearest-neighbor difference operator is applied. The question is whether the surviving columns retain all the degrees of freedom allowed by reflection symmetry.
+
+There are three ingredients. First, the cycle has an odd number $M$ of sites, so a site $t$ and its reflected site $-t$ form a pair, except for the origin. Second, the frequency-dependent weights come from a particular, explicit nonnegative sequence $j_t$ obtained by comparing a cosine profile with its nearest neighbors. The phrase \emph{near-Nyquist} refers only to the chosen frequency $k=(M-1)/2$, the highest nonredundant discrete frequency for odd $M$. Third, the last operation is the standard periodic second difference, divided by two. No spectral-theory background is needed to define any of these finite matrices.
+
+The result concerns a \emph{rank}, not a singular-value threshold, an approximation error, or the number of Fourier channels sufficient for a prescribed numerical tolerance. The theorem and its proof are given below, followed by a small example and the exact trigonometric step that establishes nonzero channel weights.
+
+\section{Construction and exact rank statement}
+Let $M\geq9$ be odd, $k=(M-1)/2$, and identify the cyclic lattice with $\mathbb Z_M$. Fix $A>0$ and define
+\[
+ X_t=1+A\cos\!\left(\frac{2\pi kt}{M}\right),\qquad
+ j_t=X_t-\min\{X_{t-1},X_t,X_{t+1}\}.
+\]
+Let $m:\mathbb Z_M\to\{0,1\}$ satisfy $m_t=m_{-t}$. It is a \emph{mask}: a site is retained when $m_t=1$ and deleted when $m_t=0$. Reflection orbits are the sets $\{t,-t\}$, with the singleton $\{0\}$. An orbit is \emph{active} when its sites are retained. Assume at least one orbit is inactive, and denote the number of active orbits by $p$. The case $p=0$ is allowed.
+
+Use the discrete Fourier convention
+\[
+ \widehat j_r=\frac1M\sum_{t\in\mathbb Z_M}j_t e^{-2\pi i rt/M}.
+\]
+The conjugate-balanced pre-stencil columns are the real vectors
+\[
+ w_0(i)=\widehat j_0m_i,\qquad
+ w_r(i)=2\widehat j_r m_i\cos(2\pi ri/M)\quad(1\leq r\leq k),
+\]
+where $\widehat j_r$ is real because $j$ is reflection-even, as verified below. The real $M\times(k+1)$ matrix $W$ has these $w_r$ as its columns. Let $S$ be the cyclic nearest-neighbor averaging difference,
+\[
+ (Sf)_i=\frac{f_{i-1}+f_{i+1}}2-f_i,\qquad i\in\mathbb Z_M.
+\]
+Its discrete Fourier multiplier is $s_q=\cos(2\pi q/M)-1$. The matrix whose rank we study is $V=SW$, with columns $Sw_r$. In ordinary matrix notation, $W$ is a masked, diagonally weighted real cosine matrix; the multiplication by $S$ is performed \emph{after} masking.
+
+\begin{theorem}\label{thm:rank}
+Under these hypotheses, $\operatorname{rank}(V)=p$.
+\end{theorem}
+
+The bound on the mask is essential: when every orbit is active, the constant vector belongs to the even coordinate space and may be annihilated by $S$. The number $p$ here is an exact matrix rank, not the minimum number $K_\tau$ of columns needed to meet a separate approximation tolerance.
+
+\section{A nine-site example}
+Take $M=9$, $A=1$, and retain exactly the three reflection orbits
+\[
+ \{0\},\qquad \{1,8\}=\{\pm1\},\qquad \{2,7\}=\{\pm2\}.
+\]
+All other sites are masked out. Thus $p=3$ and $k=4$. With $\alpha=\pi/9$, the profile on centered sites $-4,\ldots,4$ is
+\[
+ (j_{-4},\ldots,j_4)\approx
+ (0.673648,0,1.705737,0,1.939693,0,1.705737,0,0.673648).
+\]
+The first three Fourier weights (to six decimal places) are
+\[
+ (\widehat j_0,\widehat j_1,\widehat j_2)
+ \approx (0.744274,\,0.140672,\,-0.025995).
+\]
+Restricting the first three columns of $W$ to orbit representatives $i=0,1,2$ gives
+\[
+ \left.W_{:,0:2}\right|_{i=0,1,2}\ \approx\
+ \begin{pmatrix}
+ 0.744274&0.281343&-0.051990\\
+ 0.744274&0.215521&-0.009028\\
+ 0.744274&0.048855& 0.048855
+ \end{pmatrix},
+ \qquad\det\approx 0.00249362\neq0.
+\]
+The displayed decimal values are illustrative, not a numerical proof that the determinant is nonzero. Algebraically, dividing the columns by the nonzero Fourier factors gives the evaluation matrix of $1,T_1,T_2$ at the three distinct numbers
+$1,\cos(2\pi/9),\cos(4\pi/9)$. Its Chebyshev--Vandermonde determinant is nonzero. Hence $\operatorname{rank}(W)=3$.
+
+Why does the final difference operator preserve rank? On a cycle, $Sf=0$ holds precisely for constant vectors. Every column combination in $\operatorname{span}(W)$ vanishes at the omitted sites $3,4,5,6$, so no nonzero constant vector lies in this span. Therefore $S$ is injective there, and $\operatorname{rank}(V)=3$ as well. The subsequent proof establishes the corresponding statement for every odd $M\geq9$ and every permitted symmetric mask.
+
+\section{The specified nearest-neighbor profile}
+The assumption $M\geq9$ gives $L=\lfloor(M-1)/4\rfloor\geq2$ and $\alpha=\pi/M\leq\pi/9$. Both facts are used in the uniform nonvanishing estimates below. Smaller odd cycles are outside the scope of the present proof; no failure of the rank identity for those cases is asserted.
+
+Put $\alpha=\pi/M$ and take centered representatives $t=-k,\ldots,k$. Since
+\[
+ \cos(2\pi kt/M)=\cos((\pi-\alpha)t)=(-1)^t\cos(\alpha t),
+\]
+it follows that $X_t=1+A(-1)^t\cos(\alpha t)$. For odd $|t|$, $X_t$ is the local minimum and $j_t=0$. At the origin, $j_0=A(1+\cos\alpha)$. For even $|t|>0$, the smaller neighboring value is at the site with absolute index $|t|-1$, so
+\begin{equation}\label{eq:jprofile}
+ j_t=A\{\cos(|t|\alpha)+\cos((|t|-1)\alpha)\}.
+\end{equation}
+Thus $j$ is real and even. With $L=\lfloor(M-1)/4\rfloor$, its Fourier coefficients are
+\begin{equation}\label{eq:fourierfinite}
+ \widehat j_r=\frac1M\left(j_0+2\sum_{u=1}^{L}j_{2u}\cos(4\pi ru/M)\right).
+\end{equation}
+
+For $1\leq u\leq L$, the adjacent cosines combine to
+\[
+ j_{2u}=2A\cos(\alpha/2)\cos((4u-1)\alpha/2),
+ \qquad j_0=2A\cos^2(\alpha/2).
+\]
+Consequently
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}M B_r,
+ \quad B_r=\cos(\alpha/2)+2\sum_{u=1}^L
+ \cos((4u-1)\alpha/2)\cos(4ru\alpha).
+\]
+The product-to-sum identity converts this into two finite arithmetic progressions:
+\[
+ B_r=\cos(\alpha/2)+\sum_{u=1}^{L}\cos\!\left(\left[2(2r+1)u-\tfrac12\right]\alpha\right)
+ +\sum_{u=1}^{L}\cos\!\left(\left[2(2r-1)u+\tfrac12\right]\alpha\right).
+\]
+Their sum follows from the geometric-series identity
+\[
+ \sum_{u=1}^L\cos(ud+\beta)=
+ \frac{\sin(Ld/2)}{\sin(d/2)}
+ \cos\left(\beta+\frac{(L+1)d}{2}\right).
+\]
+For clarity, the residue-class substitutions are
+\[
+ (L\alpha,(L+1)\alpha)=
+ \begin{cases}
+ (\pi/4-3\alpha/4,\,\pi/4+\alpha/4),&M=4L+3,\\
+ (\pi/4-\alpha/4,\,\pi/4+3\alpha/4),&M=4L+1.
+ \end{cases}
+\]
+Before collecting terms over the common denominator, put $u=(2r-1)\alpha$ and $v=(2r+1)\alpha$. Product-to-sum gives
+\begin{align*}
+ 2D_rB_r={}&2D_r\cos(\alpha/2)
+ +\sin u\{\sin((2L+1)v-\alpha/2)-\sin(v-\alpha/2)\}\\
+ &+\sin v\{\sin((2L+1)u+\alpha/2)-\sin(u+\alpha/2)\}.
+\end{align*}
+Substituting the cases above and using $2\sin x\cos y=\sin(x+y)+\sin(x-y)$ gives, for
+$D_r=\sin((2r-1)\alpha)\sin((2r+1)\alpha)$,
+\begin{align*}
+ D_rB_r&=-\frac{\sin(2\alpha)}2
+ \left[(-1)^r\cos(r\alpha)+\sin(\alpha/2)\right],&&M=4L+3,\\
+ D_rB_r&=-\sin\alpha
+ \left[(-1)^r\cos(r\alpha)\cos(2r\alpha)
+ +\cos\alpha\sin(\alpha/2)\right],&&M=4L+1.
+\end{align*}
+This supplies the finite-sum reduction used below.
+
+\section{Nonvanishing of the required Fourier coefficients}
+\begin{lemma}\label{lem:nonzero}
+For every odd $M\geq9$, $\widehat j_r\neq0$ for each integer $0\leq r<k$.
+\end{lemma}
+\begin{proof}
+Finite trigonometric summation in \eqref{eq:fourierfinite} gives the following expressions. The denominators displayed below are nonzero for $0\leq r<k$.
+
+If $M=4L+3$, then
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}{M}B_r,\quad
+ B_r=-\frac{\sin(2\alpha)\{(-1)^r\cos(r\alpha)+\sin(\alpha/2)\}}
+ {2\sin((2r-1)\alpha)\sin((2r+1)\alpha)}.
+\]
+For even $r$ the brace is positive. For odd $r$,
+\[
+ r\alpha\leq(k-1)\alpha=\frac\pi2-\frac{3\alpha}{2},
+ \qquad \cos(r\alpha)\geq\sin(3\alpha/2)>\sin(\alpha/2),
+\]
+so the brace is strictly negative. Hence $B_r\neq0$.
+
+If $M=4L+1$, then $k=2L$ and
+\[
+ \widehat j_r=\frac{2A\cos(\alpha/2)}{M}B_r,\quad
+ B_r=-\frac{\sin\alpha\{(-1)^r\cos(r\alpha)\cos(2r\alpha)+c\}}
+ {\sin((2r-1)\alpha)\sin((2r+1)\alpha)},
+ \qquad c=\cos\alpha\sin(\alpha/2).
+\]
+A zero would require $|\cos(r\alpha)\cos(2r\alpha)|=c$. The three cases below exclude equality.
+
+For $0\leq r\leq L-1$, $f(x)=\cos x\cos2x$ is strictly decreasing on $[0,\pi/4)$, because
+\[
+ f'(x)=-\sin x\{\cos(2x)+4\cos^2x\}<0.
+\]
+It follows that
+\[
+ |\cos(r\alpha)\cos(2r\alpha)|\geq
+ \cos(\pi/4-5\alpha/4)\sin(5\alpha/2)
+ >\frac{5\alpha}{\pi\sqrt2}>\frac\alpha2>c.
+\]
+Here $\alpha\leq\pi/9$, $\sin x\geq2x/\pi$ for $0\leq x\leq\pi/2$, and $c<\alpha/2$.
+
+At $r=L$, the absolute product is $\cos(L\alpha)\sin(\alpha/2)<c$, since $L\alpha=\pi/4-\alpha/4>\alpha$ and cosine decreases on this interval.
+
+For $L+1\leq r\leq2L-1$, set $s=2L-r$ and $t=(s+1/2)\alpha$. Then the absolute product is $h(t)=\sin t\cos2t$ on
+\[
+ 3\alpha/2\leq t\leq\pi/4-3\alpha/4.
+\]
+Since $h'(t)=\cos t(1-6\sin^2t)$, its only possible interior critical point is a maximum; its minimum occurs at an endpoint. At the lower endpoint,
+\[
+ \frac{h(3\alpha/2)}c
+ =\frac{(1+2\cos\alpha)\cos3\alpha}{\cos\alpha}>1,
+\]
+because $\cos3\alpha\geq1/2$. At the upper endpoint,
+\[
+ \frac{h(\pi/4-3\alpha/4)}c
+ =\sin(\pi/4-3\alpha/4)\frac{1+2\cos\alpha}{\cos\alpha}>1,
+\]
+because $\sin(\pi/4-3\alpha/4)\geq1/2$. Thus the absolute product is greater than $c$ throughout this range.
+
+The ranges cover all $0\leq r<2L$. The strict inequalities exclude equality with $c$, proving the assertion for $M\equiv1\pmod4$ and completing the lemma.
+\end{proof}
+
+\section{Rank before and after the stencil}
+\begin{proof}[Proof of Theorem~\ref{thm:rank}]
+An odd ring has $k+1$ reflection orbits. Since one orbit is inactive, $p\leq k$. If $p=0$, then $W=V=0$ and the claim is immediate. Otherwise choose one representative $i_s$ from each active orbit, and set $x_s=\cos(2\pi i_s/M)$. These $p$ numbers are distinct: equality of cosines on the cyclic grid implies equality of the corresponding reflection orbits.
+
+The first $p$ pre-stencil channel columns, indexed by $r=0,\ldots,p-1$, have nonzero Fourier scales by Lemma~\ref{lem:nonzero}. Restrict them to the $p$ orbit representatives. After removing nonzero row and column factors, the resulting matrix is $[T_r(x_s)]_{0\leq r,s<p}$, where $T_r$ is the Chebyshev polynomial of degree $r$. Its determinant is a nonzero constant times $\prod_{i<j}(x_j-x_i)$, so the columns are independent and $\operatorname{rank}(W)\geq p$.
+
+Every column is reflection-even and vanishes on inactive sites. The vector space of reflection-even functions supported on the $p$ active orbits has dimension $p$, so $\operatorname{rank}(W)\leq p$. Hence $\operatorname{rank}(W)=p$.
+
+The multiplier $s_q$ vanishes only for $q=0$ in $\mathbb Z_M$, so $\ker S$ consists of constant vectors. Every vector in $\operatorname{span}(W)$ vanishes at an inactive site. Thus $\ker S\cap\operatorname{span}(W)=\{0\}$, and $S$ is injective on this span. Therefore $\operatorname{rank}(V)=\operatorname{rank}(W)=p$.
+\end{proof}
+
+\section{Relation to prior work and scope}
+Circulant rank is classical; see Ingleton~\cite{ingleton}. Delvaux and Van Barel study rank-deficient Fourier submatrices of prime-power order~\cite{delvauxvanbarel}, rather than the profile-generated, reflection-masked cosine-channel map considered here. The present theorem uses a specific nearest-neighbor profile, a reflection-symmetric binary mask, a real cosine-channel matrix, and a constant-kernel circulant difference operator. Its rank argument relies on standard finite Fourier analysis and polynomial interpolation; any possible new contribution lies in verifying the nonvanishing factors for this particular profile and assembling the ingredients for this exact construction. These comparisons do not establish novelty or a general circulant-rank theorem.
+
+The theorem does not imply a universal fixed-tolerance channel-subset cardinality, multi-step dynamics, or a microscopic physical law. The separate finite subset-search benchmarks are not used in this proof.
+
+\section*{Reproducibility and evidence boundary}
+The rank theorem has an analytic proof independent of finite computations. The three historical verifier programs were rerun on 10 October 2026, preserving their finite rank conclusions. A retained OSF-labeled v1.2 verifier matches its frozen digest and output; the \href{https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/blob/89aadb0fca3733b0156efc3c21d523f43a496e5/odd-ring-rank-theorem/v1.2/verify_lrsc_odd_ring_rank_v1_2.py}{GitHub copy} differs only by comments. The v1.2.2 historical output fails its own manifest hash, although its replay preserves rank conclusions. The unresolved digest and minor SVD roundoff changes are documented in the supplementary provenance note. The frozen theorem has \href{https://doi.org/10.17605/OSF.IO/NM5BW}{OSF DOI 10.17605/OSF.IO/NM5BW}; live OSF bytes were not reverified. AI-assisted tools contributed to exposition, proof-review discussions, literature searches, and finite numerical checking. They are not authors; the named author retains responsibility for the mathematics, citations, and final approval before dissemination.
+
+\bibliographystyle{plain}
+\bibliography{lrsc_references}
+\end{document}

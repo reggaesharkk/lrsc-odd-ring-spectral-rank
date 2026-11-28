@@ -18,7 +18,7 @@ flowchart LR
   G --> S2
 ```
 
-[Historical experiment directory](compression/README.md) · [Original mathematical archives](OSF_LINKS.md)
+[Historical experiment directory](compression/README.md) · [Original mathematical archives](OSF_LINKS.md) · [P10-M4 code and complete derived result tables](compression/p10_m4/README.md) · [Ubuntu P2AC and P0–P8 records](compression/wsl-p2ac/README.md)
 
 ## Verified Compression Wins
 
@@ -35,8 +35,11 @@ At joint relative L2 and range-normalized maximum error ≤ 0.001, four syntheti
 
 The affine and short-tail streams encoded zero curvature blocks. The architecture can select anchors and raw tails as well as curvature impulses. The [50 winning signal/gate/tolerance comparisons](compression/synthetic/wins.csv) include baseline errors, both size ratios, header, descriptor, CRC, anchors, coefficients and raw bytes. Recalculate them with `python compression/synthetic/compare.py` from the [M2a](compression/synthetic/P10_M2A_CASES.csv), [spectral and shuffle](compression/synthetic/P10_M2B1_CASES.csv) and [native](compression/synthetic/native.csv) records. To regenerate M2a with NumPy installed, run `python compression/p10_m2a/run_m2a.py --output fresh-m2a` using a new output directory.
 
+The separate [historical development results](compression/HISTORICAL_DEVELOPMENT_WINS.md) collect additional P2B/P2C, P2F, P2Q/P2S, Ubuntu P2AC, and P10-M2b2 native-codec outcomes outside that grid. They are clearly marked as synthetic, fixture-only, or real-series-derived development results. This archive does not change the 50 comparisons or the negative M3b/M4 conclusions. [Reviewed research-history files](compression/research_history/README.md) and [Ubuntu cross-platform evidence](compression/wsl-p2ac/README.md) preserve the corresponding source and provenance.
+
 | Historical experiment | Accounting unit and outcome |
 |---|---|
+| [P2AC I1-R2 / P5–P6](compression/wsl-p2ac/README.md) | Injected-fixture integration saved 569 bytes against dense FP16 plus zlib with selection overhead excluded. P5 and P6 masked-policy experiments tied their controls. |
 | [P2M](compression/LOCAL_VALIDATION.json) | 142 derived operator outputs, 16,524 → 12,251 bytes (25.86%). The reconstruction target was the derived output. |
 | [P7](compression/P7_SCIENTIFIC_DECISION.md) | Generic support coding, 4,126 → 3,536 bytes (14.30%). The fixed LRSC mask cost 63 more bytes than generic coding. The rotated mask also captured a share near its coverage. |
 | [P8](compression/P8_RESEARCH_DECISION.md) | Repacking 117 sparse and 25 dense streams, 12,251 → 11,125 bytes (9.19%) with unchanged reconstructed binary64 values. |

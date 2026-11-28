@@ -1,0 +1,110 @@
+{
+  "research_scope": "experimental conventional Fourier coder; not original LRSC K11 channel certificate",
+  "input": "99 finite float64 samples per signal",
+  "tolerance": 0.001,
+  "results": [
+    {
+      "signal": "zeros",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 16,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 14,
+      "lrcl_mode": "spectral32",
+      "lrcl_bytes": 21,
+      "ratio_vs_raw_float64": 37.7143,
+      "observed_relative_l2": 0.0
+    },
+    {
+      "signal": "constant",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 21,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 17,
+      "lrcl_mode": "spectral32",
+      "lrcl_bytes": 21,
+      "ratio_vs_raw_float64": 37.7143,
+      "observed_relative_l2": 0.0
+    },
+    {
+      "signal": "one-tone",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 585,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 307,
+      "lrcl_mode": "spectral32",
+      "lrcl_bytes": 30,
+      "ratio_vs_raw_float64": 26.4,
+      "observed_relative_l2": 1.2223153213212883e-16
+    },
+    {
+      "signal": "near-nyquist",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 597,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 307,
+      "lrcl_mode": "spectral32",
+      "lrcl_bytes": 30,
+      "ratio_vs_raw_float64": 26.4,
+      "observed_relative_l2": 2.045324738339351e-16
+    },
+    {
+      "signal": "two-tone",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 469,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 152,
+      "lrcl_mode": "spectral32",
+      "lrcl_bytes": 39,
+      "ratio_vs_raw_float64": 20.3077,
+      "observed_relative_l2": 3.943092823215358e-09
+    },
+    {
+      "signal": "impulse",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 20,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 18,
+      "lrcl_mode": "zlib32",
+      "lrcl_bytes": 34,
+      "ratio_vs_raw_float64": 23.2941,
+      "observed_relative_l2": 0.0
+    },
+    {
+      "signal": "random",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 803,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 407,
+      "lrcl_mode": "float32",
+      "lrcl_bytes": 412,
+      "ratio_vs_raw_float64": 1.9223,
+      "observed_relative_l2": 2.226644688148963e-08
+    },
+    {
+      "signal": "alternating",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 25,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 21,
+      "lrcl_mode": "zlib32",
+      "lrcl_bytes": 37,
+      "ratio_vs_raw_float64": 21.4054,
+      "observed_relative_l2": 0.0
+    },
+    {
+      "signal": "LRSC-fixed-target",
+      "float64_bytes": 792,
+      "zlib_float64_bytes": 532,
+      "float32_bytes": 396,
+      "zlib_float32_bytes": 278,
+      "lrcl_mode": "zlib32",
+      "lrcl_bytes": 294,
+      "ratio_vs_raw_float64": 2.6939,
+      "observed_relative_l2": 2.1838699156186292e-08
+    }
+  ],
+  "runtime": {
+    "python_version": "3.13.5",
+    "platform": "linux"
+  }
+}

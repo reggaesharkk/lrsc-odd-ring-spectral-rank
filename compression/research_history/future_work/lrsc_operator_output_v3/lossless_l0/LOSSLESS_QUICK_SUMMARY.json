@@ -1,0 +1,46 @@
+{
+  "algorithm": "raw/delta/xor/shuffle8 + zstd 6 with full header counted",
+  "claim": "Byte-exact SHA-256 reconstruction; no guarantee of improvement over reference zstd",
+  "no_new_network_requests": true,
+  "not_a_holdout_test": true,
+  "not_p2m": true,
+  "not_prospective": true,
+  "rows": [
+    {
+      "bytes_preserved_exactly": true,
+      "candidate_bytes": 8197,
+      "candidate_encoding_ms_single_run": 14.458,
+      "candidate_gain_vs_zstd_bytes": -14,
+      "candidate_gain_vs_zstd_percent": -0.171,
+      "candidate_mode": "raw_zstd",
+      "candidate_reduction_from_original_percent": 64.341,
+      "compressed_files": {
+        "candidate": "/mnt/data/lrsc_lossless_casefile_demo/p2f_cases.csv.lrsc_l0",
+        "gzip": "/mnt/data/lrsc_lossless_casefile_demo/p2f_cases.csv.gzip",
+        "zstd": "/mnt/data/lrsc_lossless_casefile_demo/p2f_cases.csv.zst"
+      },
+      "compressed_sha256": {
+        "candidate": "299be13b5d34913174076dc590473aef79f46e99059ca4ec838646128f21da86",
+        "gzip": "e34866916ce3b6154b937665bb51576bb5672cd9802dad2260af618f7c9abc4b",
+        "zstd": "664a57eaf738785a3e8d50fb8164d9c7ad5565789d2c5a628c378de01205a773"
+      },
+      "file": "p2f_cases.csv",
+      "gzip_bytes": 9118,
+      "input_bytes": 22987,
+      "input_path": "/mnt/data/p2f_cases.csv",
+      "input_sha256": "1e63b496dcde4fbb34e499e34aae074434f5dae860aeaa62e9903902e595ceca",
+      "known_p2f_source_sha256_matched": null,
+      "zstd_bytes": 8183
+    }
+  ],
+  "status": "EXPLORATORY_LOSSLESS_NOT_LRSC_SPECIFIC",
+  "totals": {
+    "candidate_bytes": 8197,
+    "candidate_gain_vs_zstd_bytes": -14,
+    "candidate_reduction_from_original_percent": 64.341,
+    "gzip_bytes": 9118,
+    "input_bytes": 22987,
+    "zstd_bytes": 8183
+  },
+  "zstd_backend": "zstd command-line executable"
+}

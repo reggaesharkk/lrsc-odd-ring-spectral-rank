@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "blocks": 58,
+  "series": 10,
+  "tau": 0.001,
+  "criterion_for_scalar_affine_and_selected_curvature_diagnostics": "joint relative-L2 plus range-normalized maximum error",
+  "block_size": 256,
+  "elapsed_seconds": 0.955262399998901,
+  "pre_outcome": true,
+  "diagnostic_only_second_difference": true
+}

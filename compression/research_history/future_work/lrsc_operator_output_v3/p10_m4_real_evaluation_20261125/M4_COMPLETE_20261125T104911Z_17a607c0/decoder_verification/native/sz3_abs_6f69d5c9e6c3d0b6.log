@@ -1,0 +1,2 @@
+Running as unit: run-p40465-i40786.scope; invocation ID: 293a57cb087d49cdac37ddefcc10c404
+{"decoded_bytes": 32768, "decoded_sha256": "302496233f5e1aa8e66bf3f7e63f237b57f9543581abc1495f02c68ebe559f4c", "m2b2_parameter": "0.019577055947813848", "method": "sz3_abs", "samples": 4096, "status": "PASS"}

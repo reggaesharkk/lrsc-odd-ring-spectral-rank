@@ -1,0 +1,65 @@
+{
+  "candidate_source_modified": false,
+  "corruption_rejections": 672,
+  "final_preregistration_frozen": false,
+  "fixture_slots": 96,
+  "fixture_sources": 3,
+  "frozen_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "locked_comparator_sha256": {
+    "P2Q_PROTOCOL.md": "4e076df4667a0782c0e21406e7b69436628357add4b3814c47a6196e72b084c3",
+    "README.md": "828859763a5bfd0922c58ff61d63bbe9a84094bdd3b60897758e98501ae17d15",
+    "RUN_P2Q.ps1": "2daa1655a73c7fa9428208b333412545c162fd6af98b289bf23605d79522f265",
+    "p2q/__init__.py": "d3cd866c161fcc449f4423ab71d1b511b4c697d00edac7a670bca868ea2c31b4",
+    "p2q/decoder.py": "055deeb4727e61c12253a7d2e0780cb4e678725add6743575ee3743016134e47",
+    "p2q/encoder.py": "77603b6d870057287a83f803eb61472fd2d8fc7d476a65e8dd9845c31d8b5518",
+    "p2q/experiment.py": "db6b57d1e3addf000b11fb26dc13c9490a6fd66a63a16c342fdb5e7f51c7c61f",
+    "p2q/run_p2q.py": "6fdf72ff90fd85342fd9dcb7ec26327ad825628897b3411b2e7027da10e698dc",
+    "p2q/zstd_backend.py": "008ff81b4644e87d7cac748e12b462787f24d249bc925974e116b238663eac23",
+    "tests/test_p2q.py": "926a87093df35c768b0cdaa5d2d389b0dfc93d2bae61391843f3716c2270357a"
+  },
+  "locked_ingest_sha256": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "method_byte_totals": {
+    "dense_fp16_zlib": 17686,
+    "dense_fp16_zstd": 18335,
+    "generic_identity_sparse": 20691,
+    "generic_support_matched": 38169,
+    "p2m_frozen": 11802,
+    "raw_fp32": 39360,
+    "raw_fp64": 77376
+  },
+  "methods": [
+    "p2m_frozen",
+    "raw_fp64",
+    "raw_fp32",
+    "dense_fp16_zlib",
+    "dense_fp16_zstd",
+    "generic_identity_sparse",
+    "generic_support_matched"
+  ],
+  "next_step": "Finalize verified acquisition endpoints, fixed runner hash and source acquisition log before first prospective observation.",
+  "numpy_version": "2.5.5",
+  "p2o_manifest_reverified": 170,
+  "p2p_manifest_reverified": 5,
+  "p2q_manifest_reverified": 675,
+  "p2r_manifest_reverified": 8,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "prospective_data_downloaded": false,
+  "prospective_source_observations_read": false,
+  "python_version": "3.12.10",
+  "research_limit": "Synthetic interface test only; not new-data rate-distortion evidence.",
+  "reserved_final_holdouts_accessed": false,
+  "status": "P2S_SYNTHETIC_RUNNER_PREFLIGHT_NOT_FINAL_PREREGISTRATION",
+  "streams_saved": 672,
+  "synthetic_archive_sha256": {
+    "appliance_energy_374": "20a330fcc08ccb8b0a2190331e6989395b4adfd8b506dcfae25aa81380476459",
+    "bike_hourly_275": "fd52b0c00821dfc1b54324e72570373c106d6a7b7408c74dcaab13434fc7f7cf",
+    "metro_traffic_492": "2215e696b8cccb31fe4aa49762e3b5c1b6c6549f29e029c683a6864222711ec5"
+  },
+  "target_relative_l2": 0.001,
+  "unit_tests_passed": 12,
+  "zero_target_slots": 3,
+  "zstd_backend": {
+    "backend": "python-zstandard",
+    "version": "0.25.0"
+  }
+}

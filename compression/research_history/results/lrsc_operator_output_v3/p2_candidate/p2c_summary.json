@@ -1,0 +1,42 @@
+{
+  "status": "V3_P2C_DEVELOPMENT_PILOT",
+  "development_cases": 96,
+  "final_cases_evaluated": 0,
+  "relative_l2_tolerance": 0.001,
+  "baseline_total_bytes": 11038,
+  "best_without_run_mode_bytes": 10910,
+  "best_with_run_mode_bytes": 10681,
+  "additional_run_savings_bytes": 229,
+  "cross_codec_dispatch_overhead_included": false,
+  "source_sha256": "094ab7147f567e672b1f2b6134d80f609c605105f2dd31b2e8892f482ca97ea7",
+  "decoder_sha256": "e4daf073bdd4c3b849cf4005645e7c66f5b17a6e9eadcae925c54ec7708fdff9",
+  "development_data_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "baseline_cases_sha256": "16e96847528889c210356e748a23c996a432ce95adee2edcf4d5b1f0a7f24260",
+  "families": {
+    "lrsc_sparse": {
+      "cases": 32,
+      "passing_index": 32,
+      "passing_runs": 32,
+      "run_wins_beyond_baseline_and_index": 32,
+      "baseline_total_bytes": 2127,
+      "additional_run_savings_bytes": 229
+    },
+    "generic_sparse": {
+      "cases": 32,
+      "passing_index": 32,
+      "passing_runs": 32,
+      "run_wins_beyond_baseline_and_index": 0,
+      "baseline_total_bytes": 2127,
+      "additional_run_savings_bytes": 0
+    },
+    "lrsc_rough": {
+      "cases": 32,
+      "passing_index": 0,
+      "passing_runs": 0,
+      "run_wins_beyond_baseline_and_index": 0,
+      "baseline_total_bytes": 6784,
+      "additional_run_savings_bytes": 0
+    }
+  },
+  "limitations": "Run-length support coding is a generic sparse representation. Any result is development-only. A benefit on the synthetic LRSC family does not establish uniqueness to the LRSC theorem."
+}

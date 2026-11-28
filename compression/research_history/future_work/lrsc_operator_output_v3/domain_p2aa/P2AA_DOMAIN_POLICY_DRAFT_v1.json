@@ -1,0 +1,18 @@
+{
+  "identifier": "LRSC_V3_P2AA_DOMAIN_POLICY_DRAFT_v1",
+  "status": "PROPOSED_OFFLINE_DOMAIN_REVIEW_NOT_FINAL_PREREGISTRATION",
+  "parent_policy": "P2Z_POLICY_DRAFT_v1 (unchanged and SHA-locked)",
+  "sources": {
+    "appliance_energy_374": {"selected_column": "Appliances", "domain": "finite and nonnegative real consumption", "negative_values": "exclude fixed slot", "fractional_values": "permit"},
+    "bike_hourly_275": {"selected_column": "cnt", "domain": "nonnegative integer bicycle rental count", "negative_values": "exclude fixed slot", "fractional_values": "exclude fixed slot"},
+    "metro_traffic_492": {"selected_column": "traffic_volume", "domain": "nonnegative integer vehicle count", "negative_values": "exclude fixed slot", "fractional_values": "exclude fixed slot"}
+  },
+  "frozen_transform": "P2R make_target unchanged",
+  "frozen_ingestion": "P2X via P2Z unchanged; additional source-value filter only on P2Z-valid samples",
+  "semantics": "Never move, impute or replace slots. Preserve 32 fixed windows of 99 consecutive readings per source.",
+  "sentinels": "P2Z -999 and -99.99 semantics remain provisional and unchanged",
+  "scientific_caveat": "Source-specific domain restrictions are scientifically reasonable but still require independent documentary review and explicit preregistration signoff before first GET",
+  "acquisition_authorized": false,
+  "historical_holdouts_authorized": false,
+  "final_preregistration_frozen": false
+}

@@ -1,0 +1,66 @@
+{
+  "status": "experimental_not_certified",
+  "total_cases": 112,
+  "seed": 2111,
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "codec_sha256": "9afd073962d9099d77072b20bbbbdb4df65a4dc4aa394c9f68e0e765bf8ca747",
+  "summary": {
+    "constructed_11channel": {
+      "cases": 16,
+      "mode_counts": {
+        "lrsc_channels_fp16": 16
+      },
+      "mean_encoded_bytes": 59.0,
+      "max_relative_l2_error": 0.0003660908845822712
+    },
+    "random_control": {
+      "cases": 16,
+      "mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_encoded_bytes": 426.0,
+      "max_relative_l2_error": 2.9052261452432843e-08
+    },
+    "shifted_lrsc_target": {
+      "cases": 16,
+      "mode_counts": {
+        "zlib_fp32": 16
+      },
+      "mean_encoded_bytes": 358.4375,
+      "max_relative_l2_error": 2.841848348609141e-08
+    },
+    "smooth_multitone": {
+      "cases": 16,
+      "mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_encoded_bytes": 426.0,
+      "max_relative_l2_error": 3.1083798184310595e-08
+    },
+    "target_noise_0.02pct": {
+      "cases": 16,
+      "mode_counts": {
+        "parameter_model": 16
+      },
+      "mean_encoded_bytes": 30.0,
+      "max_relative_l2_error": 0.00020000549156705996
+    },
+    "target_noise_0.3pct": {
+      "cases": 16,
+      "mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_encoded_bytes": 426.0,
+      "max_relative_l2_error": 3.1274036853760425e-08
+    },
+    "target_noise_3pct": {
+      "cases": 16,
+      "mode_counts": {
+        "raw_fp32": 16
+      },
+      "mean_encoded_bytes": 426.0,
+      "max_relative_l2_error": 2.857145971852432e-08
+    }
+  }
+}

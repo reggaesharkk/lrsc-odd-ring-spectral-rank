@@ -1,0 +1,5 @@
+{
+  "decode_stderr": "",
+  "encode_stderr": "",
+  "final_decode_command": "/mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/native_codecs/bin/sz3 -d -z /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_verify__jezrvl3/native_payload.bin -o /mnt/d/2111/future_work/lrsc_operator_output_v3/p10_m2b2/temp/p10_m2b2_verify__jezrvl3/final_decode.f64 -1 1025"
+}

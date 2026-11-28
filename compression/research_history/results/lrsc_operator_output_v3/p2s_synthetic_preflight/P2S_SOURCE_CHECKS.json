@@ -1,0 +1,24 @@
+{
+  "candidate_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "comparator_source_sha256": {
+    "P2Q_PROTOCOL.md": "4e076df4667a0782c0e21406e7b69436628357add4b3814c47a6196e72b084c3",
+    "README.md": "828859763a5bfd0922c58ff61d63bbe9a84094bdd3b60897758e98501ae17d15",
+    "RUN_P2Q.ps1": "2daa1655a73c7fa9428208b333412545c162fd6af98b289bf23605d79522f265",
+    "p2q/__init__.py": "d3cd866c161fcc449f4423ab71d1b511b4c697d00edac7a670bca868ea2c31b4",
+    "p2q/decoder.py": "055deeb4727e61c12253a7d2e0780cb4e678725add6743575ee3743016134e47",
+    "p2q/encoder.py": "77603b6d870057287a83f803eb61472fd2d8fc7d476a65e8dd9845c31d8b5518",
+    "p2q/experiment.py": "db6b57d1e3addf000b11fb26dc13c9490a6fd66a63a16c342fdb5e7f51c7c61f",
+    "p2q/run_p2q.py": "6fdf72ff90fd85342fd9dcb7ec26327ad825628897b3411b2e7027da10e698dc",
+    "p2q/zstd_backend.py": "008ff81b4644e87d7cac748e12b462787f24d249bc925974e116b238663eac23",
+    "tests/test_p2q.py": "926a87093df35c768b0cdaa5d2d389b0dfc93d2bae61391843f3716c2270357a"
+  },
+  "p2o_manifest_sha256": "09d455d70458479db67a004d9046dc435f56fa130590a14248b03344db2797f6",
+  "p2p_manifest_sha256": "34e470523988b05443dbbdeba620838984fa06adfcf78a38f35b6c3ae828cfb2",
+  "p2q_manifest_sha256": "80461efbf8622af0f38a3567e9a5fbf17fc8e0e3eda8c8d7fe91c07c257d24c3",
+  "p2r_acquisition_spec_sha256": "3b4dec6c00bdc563f304305c671c7cec992e8b7cfab493732bc156743cfb7a22",
+  "p2r_ingest_source_sha256": "352dd34b0a51a1dc52f0a3aa53136e47947a4b1a643656ea0e6c739c41ebd62e",
+  "p2r_manifest_sha256": "c28019e240e039fc97adc3051facdda22d8e2ae0f0508228cea8c913942cc351",
+  "stage_script_sha256": "cead31677ed551f41aa9f14f45b74b3fb3aa502de4316151f3ac7c7a5464023e",
+  "status": "P2S_OFFLINE_SOURCE_INTEGRATION_CHECK",
+  "synthetic_runner_sha256": "304ac7714b8785c13fcb697c6aa81199f25187d5aba49818e8a7011d257c52a8"
+}

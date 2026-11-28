@@ -1,0 +1,35 @@
+{
+  "status": "REPAIRED_AND_PRESERVED",
+  "scope": "synthetic-only harness setup/debug attempts; no dataset data",
+  "attempts": [
+    {
+      "run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T084807Z_f82574f0",
+      "failure": "Frozen classical runner attempted to create streams/per_method before its streams parent existed.",
+      "repair": "Added _prepare_engine_output_dirs() to the M4 harness before invoking either runner.",
+      "category": "harness_output_directory_initialization"
+    },
+    {
+      "run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T084844Z_91c1af73",
+      "failure": "M4 selector composition referenced error_metrics without importing it.",
+      "repair": "Imported the existing M4 error_metrics function; no metric definition changed.",
+      "category": "harness_import"
+    },
+    {
+      "run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T084924Z_c084845e",
+      "failure": "Windows rejected a decoder-verification filename containing the selector label C*.",
+      "repair": "Use a filesystem-safe Cstar/Dstar stem while retaining C*/D* labels in result records.",
+      "category": "windows_path_portability"
+    },
+    {
+      "run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T091931Z_78e42110",
+      "failure": "The tool sandbox denied the WSL worker launch with Wsl/E_ACCESSDENIED before any benchmark cases ran.",
+      "repair": "Reran the instrumented synthetic smoke with the already approved elevated tool path; the WSL worker stayed inside its configured cgroup scope and all cases passed.",
+      "category": "execution_sandbox",
+      "diagnostic_artifacts": ["P10_M4_WINDOWS_JOB_SMOKE_V3.json", "P10_M4_BLOSC2_WORKER_DIAGNOSTIC.json"]
+    }
+  ],
+  "prior_successful_run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T085006Z_1e7ef4c4",
+  "successful_run_directory": "synthetic_smoke/M4_SYNTHETIC_20261125T092034Z_9aff7dee",
+  "all_failed_attempt_artifacts_retained": true,
+  "historical_files_modified": false
+}

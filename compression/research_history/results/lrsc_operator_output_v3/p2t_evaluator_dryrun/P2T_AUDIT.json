@@ -1,0 +1,82 @@
+{
+  "candidate_modified": false,
+  "corruption_rejections": 672,
+  "excluded_slots": 0,
+  "final_holdouts_evaluated": 0,
+  "final_preregistration_frozen": false,
+  "method_byte_totals": {
+    "dense_fp16_zlib": 17686,
+    "dense_fp16_zstd": 18335,
+    "generic_identity_sparse": 20691,
+    "generic_support_matched": 38169,
+    "p2m_frozen": 11802,
+    "raw_fp32": 39360,
+    "raw_fp64": 77376
+  },
+  "methods": [
+    "p2m_frozen",
+    "raw_fp64",
+    "raw_fp32",
+    "dense_fp16_zlib",
+    "dense_fp16_zstd",
+    "generic_identity_sparse",
+    "generic_support_matched"
+  ],
+  "next_gate": "P2U immutable UCI source-acquisition and finalized evaluation protocol review; no new observations accessed in P2T",
+  "numpy_version": "2.5.5",
+  "p2s_report_sha256": "548954dab8562bf822c03af7355ffd907dc155144b5ac56517fb06fa2295c1f3",
+  "p2s_streams_reproduced_byte_exact": 672,
+  "paired_saving_bytes": 5884,
+  "primary_comparison": "paired complete stream bytes: frozen P2M vs dense FP16+zlib",
+  "prior_hashes_verified": {
+    "P2O": 170,
+    "P2P": 5,
+    "P2Q": 675,
+    "P2R": 8,
+    "P2S": 676
+  },
+  "production_approved": false,
+  "prospective_data_downloaded": false,
+  "prospective_observations_evaluated": 0,
+  "python_version": "3.12.10",
+  "research_limit": "Synthetic fixture ONLY. Generic comparators are not a matched synthesis-dictionary ablation.",
+  "source_slots": 96,
+  "source_summaries": {
+    "appliance_energy_374": {
+      "excluded_slots": 0,
+      "losses": 0,
+      "p2m_vs_zlib_paired_saving_bytes": 1919,
+      "target_slots": 32,
+      "ties": 0,
+      "valid_slots": 32,
+      "wins": 32
+    },
+    "bike_hourly_275": {
+      "excluded_slots": 0,
+      "losses": 0,
+      "p2m_vs_zlib_paired_saving_bytes": 1972,
+      "target_slots": 32,
+      "ties": 0,
+      "valid_slots": 32,
+      "wins": 32
+    },
+    "metro_traffic_492": {
+      "excluded_slots": 0,
+      "losses": 0,
+      "p2m_vs_zlib_paired_saving_bytes": 1993,
+      "target_slots": 32,
+      "ties": 0,
+      "valid_slots": 32,
+      "wins": 32
+    }
+  },
+  "status": "P2T_SYNTHETIC_PROSPECTIVE_EVALUATOR_REHEARSAL_NOT_FINAL",
+  "streams": 672,
+  "tests_passed": 10,
+  "valid_slots": 96,
+  "zero_target_slots": 3,
+  "zstd_backend": {
+    "backend": "python-zstandard",
+    "version": "0.25.0"
+  }
+}

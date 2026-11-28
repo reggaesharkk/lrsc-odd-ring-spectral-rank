@@ -1,0 +1,149 @@
+{
+  "binary_streams_saved": 672,
+  "candidate_source_modified": false,
+  "corruption_rejections": 672,
+  "final_holdouts_evaluated": 0,
+  "final_preregistration_frozen": false,
+  "frozen_p2m_encoder_sha256": "35d6f038792f2aa0af655c90e5aebd30d48dac1204452d767e602f4861873aff",
+  "historical_development_cases": 96,
+  "limits": [
+    "Reuses previously explored 96 development windows",
+    "No prospective data, no blind measurements, no timing claims",
+    "All baseline fallbacks serialized and counted",
+    "Zstd implementation/version recorded; reproducing exact zstd bytes across versions is not assumed"
+  ],
+  "matched_sparse_control_limitation": "Generic identity-basis support K is borrowed from P2C inverse-Laplacian preimage candidate, where present. This is a control, not proof of LRSC-specific superiority. Different synthesis dictionary.",
+  "methods": {
+    "dense_fp16_zlib": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 14225,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 0.0003010884584970066,
+      "selected_modes": {
+        "dense_fp16_zlib": 96
+      }
+    },
+    "dense_fp16_zstd": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 14548,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 0.0003010884584970066,
+      "selected_modes": {
+        "dense_fp16_zstd": 96
+      }
+    },
+    "generic_identity_sparse": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 17058,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 0.0009468740818603084,
+      "selected_modes": {
+        "generic_identity_sparse_K10": 5,
+        "generic_identity_sparse_K12": 2,
+        "generic_identity_sparse_K13": 1,
+        "generic_identity_sparse_K14": 1,
+        "generic_identity_sparse_K16": 2,
+        "generic_identity_sparse_K18": 2,
+        "generic_identity_sparse_K20": 5,
+        "generic_identity_sparse_K22": 1,
+        "generic_identity_sparse_K23": 1,
+        "generic_identity_sparse_K24": 2,
+        "generic_identity_sparse_K26": 2,
+        "generic_identity_sparse_K28": 1,
+        "generic_identity_sparse_K30": 2,
+        "generic_identity_sparse_K31": 1,
+        "generic_identity_sparse_K32": 3,
+        "generic_identity_sparse_K33": 3,
+        "generic_identity_sparse_K34": 1,
+        "generic_identity_sparse_K35": 2,
+        "generic_identity_sparse_K36": 2,
+        "generic_identity_sparse_K39": 2,
+        "generic_identity_sparse_K42": 3,
+        "generic_identity_sparse_K43": 1,
+        "generic_identity_sparse_K44": 2,
+        "generic_identity_sparse_K46": 1,
+        "generic_identity_sparse_K47": 1,
+        "generic_identity_sparse_K48": 1,
+        "generic_identity_sparse_K49": 1,
+        "generic_identity_sparse_K50": 2,
+        "generic_identity_sparse_K53": 1,
+        "generic_identity_sparse_K54": 1,
+        "generic_identity_sparse_K55": 1,
+        "generic_identity_sparse_K58": 1,
+        "generic_identity_sparse_K59": 1,
+        "generic_identity_sparse_K62": 1,
+        "generic_identity_sparse_K63": 1,
+        "generic_identity_sparse_K64": 1,
+        "generic_identity_sparse_K67": 1,
+        "generic_identity_sparse_K70": 1,
+        "generic_identity_sparse_K71": 1,
+        "generic_identity_sparse_K92": 1,
+        "generic_identity_sparse_K93": 1,
+        "generic_identity_sparse_K94": 4,
+        "generic_identity_sparse_K95": 10,
+        "generic_identity_sparse_K96": 5,
+        "generic_identity_sparse_K97": 6,
+        "generic_identity_sparse_K98": 3,
+        "generic_identity_sparse_K99": 2
+      }
+    },
+    "generic_support_matched": {
+      "cases": 96,
+      "direct_candidate_valid": 0,
+      "encoded_bytes": 39360,
+      "fallback_cases": 96,
+      "maximum_relative_l2": 3.8885306871867575e-08,
+      "selected_modes": {
+        "raw_fp32": 96
+      }
+    },
+    "p2m_frozen": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 11262,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 0.0008229751801723974,
+      "selected_modes": {
+        "P2B:dense_fp16_zlib": 32,
+        "P2C:index": 64
+      }
+    },
+    "raw_fp32": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 39360,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 3.8885306871867575e-08,
+      "selected_modes": {
+        "raw_fp32": 96
+      }
+    },
+    "raw_fp64": {
+      "cases": 96,
+      "direct_candidate_valid": 96,
+      "encoded_bytes": 77376,
+      "fallback_cases": 0,
+      "maximum_relative_l2": 0.0,
+      "selected_modes": {
+        "raw_fp64": 96
+      }
+    }
+  },
+  "numpy_version": "2.5.5",
+  "p2o_manifest_verified": 170,
+  "p2p_manifest_verified": 5,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "prospective_source_observations_read": false,
+  "python_version": "3.12.10",
+  "source_data_sha256": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168",
+  "status": "P2Q_COMPARATORS_DEVELOPMENT_ONLY_NOT_FINAL_PREREGISTRATION",
+  "target_tolerance": 0.001,
+  "unit_tests_passed": 30,
+  "zstd_backend": {
+    "backend": "python-zstandard",
+    "version": "0.25.0"
+  }
+}

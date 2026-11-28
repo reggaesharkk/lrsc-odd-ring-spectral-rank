@@ -1,0 +1,108 @@
+{
+  "eligible_sparse_cases": 64,
+  "final_holdouts_accessed": false,
+  "frozen_code_hashes": {
+    "lrsc_p5_model.py": "804a387770f4cefac34f4a9b2e40483da450534bc162e097f9c0c7553a36401e",
+    "p2c_benchmark.py": "094ab7147f567e672b1f2b6134d80f609c605105f2dd31b2e8892f482ca97ea7",
+    "p2c_decoder.py": "e4daf073bdd4c3b849cf4005645e7c66f5b17a6e9eadcae925c54ec7708fdff9"
+  },
+  "global_valid_sparse_method_bytes": {
+    "generic": 3536,
+    "lrsc_mask": 3599,
+    "original_p2c_index": 4126,
+    "rotated_mask": 3601
+  },
+  "id": "LRSC_P7_SOURCE_PINNED_DEVELOPMENT_SUPPORT_CODING_2026_11_23",
+  "mask_nodes": 81,
+  "mode_definitions": {
+    "0": "generic_enumerative",
+    "1": "lrsc_mask_enumerative",
+    "2": "matched_rotated_mask_enumerative"
+  },
+  "notes": [
+    "Only 64 generated development vectors are support-sparse (<49). Rough family does not satisfy P2C sparse eligibility.",
+    "LRSC mask has 81/99 active positions; a same-cardinality cyclic rotation is the matched support predictor control.",
+    "New modes use self-delimiting framed combinadic ranks and sorted FP16 values, CRC32, and independent decoding. No free support hints.",
+    "The original P2C mode 0 uses one-byte support indexes; new generic enumerative mode removes that overhead without using LRSC.",
+    "No entropy claim follows from the 96 already-explored development vectors; no prospective observations or final holdouts accessed.",
+    "Predictor mask is fixed public code; shared model code distribution bytes are not charged; wins on this short stream benchmark still would not show product superiority."
+  ],
+  "output_vectors": 96,
+  "package_hashes_verified": 6,
+  "preregistration_frozen": false,
+  "prospective_get_authorized": false,
+  "rotated_control_mask_nodes": 81,
+  "source_family_byte_totals_and_wins": {
+    "generic_sparse": {
+      "generic_bytes": 1768,
+      "generic_enumerative_best": 32,
+      "generic_enumerative_passing": 32,
+      "lrsc_bytes": 1803,
+      "lrsc_less_than_generic": 0,
+      "lrsc_less_than_rotated": 6,
+      "lrsc_mask_enumerative_passing": 32,
+      "matched_rotated_mask_enumerative_passing": 32,
+      "p2c_index_bytes": 2063,
+      "rotated_bytes": 1803
+    },
+    "lrsc_sparse": {
+      "generic_bytes": 1768,
+      "generic_enumerative_best": 32,
+      "generic_enumerative_passing": 32,
+      "lrsc_bytes": 1796,
+      "lrsc_less_than_generic": 0,
+      "lrsc_less_than_rotated": 9,
+      "lrsc_mask_enumerative_passing": 32,
+      "matched_rotated_mask_enumerative_passing": 32,
+      "p2c_index_bytes": 2063,
+      "rotated_bytes": 1798
+    }
+  },
+  "source_family_counts": {
+    "generic_sparse": 32,
+    "lrsc_rough": 32,
+    "lrsc_sparse": 32
+  },
+  "source_hashes": {
+    "development_index.json": "4da31d575e36f975545c6fb5aa1399f1e6fa990e7ee5a804e906b6700ec7ecba",
+    "development_outputs.npy": "369f9149e367020fd5b9c8a1022f7fbf7a96586cd9f183b94e2e0bf745587168"
+  },
+  "status": "OFFLINE_HYPOTHESIS_FALSIFICATION_NOT_PREREGISTERED",
+  "support_membership": {
+    "generic_sparse": {
+      "lrsc_mask_support": 443,
+      "rotated_mask_support": 442,
+      "support_size_total": 549
+    },
+    "lrsc_rough": {
+      "lrsc_mask_support": 2569,
+      "rotated_mask_support": 2569,
+      "support_size_total": 3136
+    },
+    "lrsc_sparse": {
+      "lrsc_mask_support": 454,
+      "rotated_mask_support": 464,
+      "support_size_total": 549
+    }
+  },
+  "support_sizes": {
+    "12": 10,
+    "14": 2,
+    "16": 2,
+    "18": 6,
+    "20": 4,
+    "21": 2,
+    "22": 2,
+    "23": 2,
+    "24": 4,
+    "26": 6,
+    "28": 4,
+    "30": 2,
+    "32": 2,
+    "6": 10,
+    "8": 4,
+    "9": 2,
+    "98": 32
+  },
+  "tolerance": 0.001
+}
